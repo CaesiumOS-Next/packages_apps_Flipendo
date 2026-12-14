@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="FlipendoMainTheme" parent="@style/Theme.SubSettingsBase"></style>
+    <style name="FlipendoOnboardingTheme" parent="@style/Theme.SubSettingsBase">
+        <item name="android:clipChildren">true</item>
+        <item name="android:clipToPadding">true</item>
+        <item name="preferenceFragmentCompatStyle">@style/OnboardingPreferenceFragmentStyle</item>
+    </style>
+    <style name="FlipendoOnboardingTheme.Expressive" parent="@style/Theme.SubSettingsBase.Expressive">
+        <item name="android:clipChildren">true</item>
+        <item name="android:clipToPadding">true</item>
+        <item name="preferenceFragmentCompatStyle">@style/OnboardingPreferenceFragmentStyle</item>
+</style>
+</resources>

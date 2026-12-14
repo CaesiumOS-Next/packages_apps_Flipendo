@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+                                      android:title="@string/extreme_battery_saver_label"
+                                      android:key="allowed_app_list">
+    <com.android.settingslib.widget.TopIntroPreference
+            android:title="@string/allowed_app_list_information_header"
+            android:selectable="false"
+            android:key="@string/allowed_app_list_information_header_key"/>
+    <com.android.settingslib.widget.UntitledPreferenceCategory android:key="allowed_app_list_apps">
+        <androidx.preference.PreferenceCategory
+                android:title="@string/allowed_app_list_essential_apps"
+                android:key="allowed_app_list_essential_apps"
+                android:order="0"/>
+        <androidx.preference.PreferenceCategory
+                android:title="@string/allowed_app_list_non_essential_apps"
+                android:key="allowed_app_list_non_essential_apps"
+                android:order="1000"/>
+        <com.android.settingslib.widget.SettingsSpinnerPreference
+                android:key="filter_spinner"
+                android:order="1001"/>
+    </com.android.settingslib.widget.UntitledPreferenceCategory>
+</androidx.preference.PreferenceScreen>
