@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="icon_launcher_setting_color">@android:color/accessibility_autoclick_background</color>
+</resources>
