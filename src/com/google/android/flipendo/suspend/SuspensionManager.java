@@ -1,5 +1,6 @@
 package com.google.android.flipendo.suspend;
 
+import android.hardware.google.pixel.vendor.PixelAtoms;
 import android.app.AlarmManager;
 import android.app.PendingIntent;
 import android.content.Context;
@@ -7,8 +8,6 @@ import android.content.Intent;
 import android.content.pm.ApplicationInfo;
 import android.content.pm.PackageManager;
 import android.content.pm.SuspendDialogInfo;
-import android.hardware.google.pixel.vendor.PixelAtoms$FlipendoAppUnsuspended$Type;
-import android.hardware.google.pixel.vendor.PixelAtoms$FlipendoWorkProfileTurnedOff$Type;
 import android.os.UserHandle;
 import android.os.UserManager;
 import android.util.ArrayMap;
@@ -291,7 +290,7 @@ public final class SuspensionManager {
         } else {
             Log.i("SuspensionManager", "Turning off work profile now");
             this.mWorkProfileManager.turnOffWorkProfile();
-            WestworldLogger.logWorkProfileTurnedOff(PixelAtoms$FlipendoWorkProfileTurnedOff$Type.RIGHT_AWAY);
+            WestworldLogger.logWorkProfileTurnedOff(PixelAtoms.FlipendoWorkProfileTurnedOff.Type.RIGHT_AWAY);
         }
     }
 
@@ -304,7 +303,7 @@ public final class SuspensionManager {
             Log.i("SuspensionManager", "Work profile warning already posted");
             cancelWorkProfilePause();
             this.mWorkProfileManager.turnOffWorkProfile();
-            WestworldLogger.logWorkProfileTurnedOff(PixelAtoms$FlipendoWorkProfileTurnedOff$Type.AFTER_DELAY);
+            WestworldLogger.logWorkProfileTurnedOff(PixelAtoms.FlipendoWorkProfileTurnedOff.Type.AFTER_DELAY);
             return;
         }
         Log.i("SuspensionManager", "Showing work profile warning");
@@ -387,7 +386,7 @@ public final class SuspensionManager {
 
     public void keepAppUnpaused(String str) {
         cancelResuspend(str);
-        WestworldLogger.logFlipendoAppUnsuspended(str, this.mContext, PixelAtoms$FlipendoAppUnsuspended$Type.KEPT_UNPAUSED_FOR_SESSION);
+        WestworldLogger.logFlipendoAppUnsuspended(str, this.mContext, PixelAtoms.FlipendoAppUnsuspended.Type.KEPT_UNPAUSED_FOR_SESSION);
     }
 
     public void keepWorkProfileUnpaused() {
@@ -398,7 +397,7 @@ public final class SuspensionManager {
         if (getWorkProfilePauseTimestamp().isPresent()) {
             cancelWorkProfilePause();
             this.mInternalStateController.setTurnedOffWorkProfile(true);
-            WestworldLogger.logWorkProfileTurnedOff(PixelAtoms$FlipendoWorkProfileTurnedOff$Type.MANUALLY);
+            WestworldLogger.logWorkProfileTurnedOff(PixelAtoms.FlipendoWorkProfileTurnedOff.Type.MANUALLY);
         }
     }
 
@@ -427,7 +426,7 @@ public final class SuspensionManager {
         }
         getWorkProfilePauseTimestamp().ifPresent((obj) -> {
             this.mWorkProfileManager.turnOffWorkProfile();
-            WestworldLogger.logWorkProfileTurnedOff(PixelAtoms$FlipendoWorkProfileTurnedOff$Type.AFTER_DELAY);
+            WestworldLogger.logWorkProfileTurnedOff(PixelAtoms.FlipendoWorkProfileTurnedOff.Type.AFTER_DELAY);
         });
         cancelWorkProfilePause();
     }

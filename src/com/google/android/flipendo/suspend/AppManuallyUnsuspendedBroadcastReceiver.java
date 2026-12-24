@@ -1,9 +1,9 @@
 package com.google.android.flipendo.suspend;
 
+import android.hardware.google.pixel.vendor.PixelAtoms;
 import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
-import android.hardware.google.pixel.vendor.PixelAtoms$FlipendoAppUnsuspended$Type;
 import android.util.Log;
 import com.google.android.flipendo.logging.WestworldLogger;
 import com.google.common.base.Preconditions;
@@ -21,7 +21,7 @@ public final class AppManuallyUnsuspendedBroadcastReceiver extends BroadcastRece
             Log.w("AppManuallyUnsuspended", "No package name specified");
             return;
         }
-        WestworldLogger.logFlipendoAppUnsuspended(stringExtra, context, PixelAtoms$FlipendoAppUnsuspended$Type.UNSUSPENDED);
+        WestworldLogger.logFlipendoAppUnsuspended(stringExtra, context, PixelAtoms.FlipendoAppUnsuspended.Type.UNSUSPENDED);
         Log.i("AppManuallyUnsuspended", "Manually unsuspended ".concat(stringExtra));
         Preconditions.checkArgument(true);
         SuspensionManager.getInstance(context).queueResuspend(stringExtra);

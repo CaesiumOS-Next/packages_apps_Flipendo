@@ -106,41 +106,24 @@ public final class BatterySaverManager {
                 disable(jElapsedRealtime, zIsPowerSaveMode, str, z);
                 return Futures.immediateFuture(null);
             }
-            int i = AnonymousClass1.$SwitchMap$com$google$android$flipendo$settings$SettingsController$SavingsMode[this.mSettingsController.getSavedSavingsMode().ordinal()];
-            if (i != 1) {
-                if (i == 2) {
+            switch (this.mSettingsController.getSavedSavingsMode()) {
+                case ASK:
+                    if (!this.mInternalStateController.isFlipendoEnabled()) {
+                        BatterySaverUtils.sendUpdateIntent(this.mContext, zIsPowerSaveMode, false);
+                    }
+                    break;
+                case MILD:
                     disable(jElapsedRealtime, zIsPowerSaveMode, str, z);
-                } else if (i == 3) {
+                    break;
+                case AGGRESSIVE:
                     enable(jElapsedRealtime, str);
-                }
-            } else if (!this.mInternalStateController.isFlipendoEnabled()) {
-                BatterySaverUtils.sendUpdateIntent(this.mContext, zIsPowerSaveMode, false);
+                    break;
+                default:
+                    break;
             }
             return Futures.immediateFuture(null);
         }, sSequentialExecutor);
     }
-
-    abstract /* synthetic */ class AnonymousClass1 {
-        static final /* synthetic */ int[] $SwitchMap$com$google$android$flipendo$settings$SettingsController$SavingsMode;
-
-        static {
-            int[] iArr = new int[SettingsController.SavingsMode.values().length];
-            $SwitchMap$com$google$android$flipendo$settings$SettingsController$SavingsMode = iArr;
-            try {
-                iArr[SettingsController.SavingsMode.ASK.ordinal()] = 1;
-            } catch (NoSuchFieldError unused) {
-            }
-            try {
-                $SwitchMap$com$google$android$flipendo$settings$SettingsController$SavingsMode[SettingsController.SavingsMode.MILD.ordinal()] = 2;
-            } catch (NoSuchFieldError unused2) {
-            }
-            try {
-                $SwitchMap$com$google$android$flipendo$settings$SettingsController$SavingsMode[SettingsController.SavingsMode.AGGRESSIVE.ordinal()] = 3;
-            } catch (NoSuchFieldError unused3) {
-            }
-        }
-    }
-
     public void recoverFlipendo(final String str) {
         final long jElapsedRealtime = SystemClock.elapsedRealtime();
         sSequentialExecutor.execute(() -> {

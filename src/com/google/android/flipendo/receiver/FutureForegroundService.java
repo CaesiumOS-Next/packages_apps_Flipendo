@@ -1,11 +1,10 @@
 package com.google.android.flipendo.receiver;
 
+import android.hardware.google.pixel.vendor.PixelAtoms;
 import android.app.Notification;
 import android.app.Service;
 import android.content.Context;
 import android.content.Intent;
-import android.hardware.google.pixel.vendor.PixelAtoms$FlipendoUIElementAction$Action;
-import android.hardware.google.pixel.vendor.PixelAtoms$FlipendoUIElementAction$UIElement;
 import android.os.IBinder;
 import android.util.Log;
 import com.android.settingslib.fuelgauge.BatteryUtils;
@@ -31,7 +30,7 @@ public final class FutureForegroundService extends Service {
     @Override // android.app.Service
     public int onStartCommand(Intent intent, int i, int i2) {
         startForeground(R.id.service_notification_id, buildForegroundNotification(), 1024);
-        WestworldLogger.logFlipendoUIElementAction(PixelAtoms$FlipendoUIElementAction$UIElement.NOTIFICATION_SETTINGS_UPDATE, PixelAtoms$FlipendoUIElementAction$Action.SHOWN);
+        WestworldLogger.logFlipendoUIElementAction(PixelAtoms.FlipendoUIElementAction.UIElement.NOTIFICATION_SETTINGS_UPDATE, PixelAtoms.FlipendoUIElementAction.Action.SHOWN);
         String action = intent.getAction();
         if ("stop_service".equals(action)) {
             Log.d("FutureFgSvc", "Stopping service...");

@@ -69,38 +69,17 @@ public final class InternalStateController {
         this.mResuspendStateSharedPreferences.edit().clear().commit();
         this.mResuspendTimestampsSharedPreferences.edit().clear().commit();
     }
-
-    abstract /* synthetic */ class AnonymousClass1 {
-        static final /* synthetic */ int[] $SwitchMap$com$google$android$flipendo$InternalState;
-
-        static {
-            int[] iArr = new int[InternalState.values().length];
-            $SwitchMap$com$google$android$flipendo$InternalState = iArr;
-            try {
-                iArr[InternalState.UNKNOWN.ordinal()] = 1;
-            } catch (NoSuchFieldError unused) {
-            }
-            try {
-                $SwitchMap$com$google$android$flipendo$InternalState[InternalState.DISABLED.ordinal()] = 2;
-            } catch (NoSuchFieldError unused2) {
-            }
-            try {
-                $SwitchMap$com$google$android$flipendo$InternalState[InternalState.ENABLED.ordinal()] = 3;
-            } catch (NoSuchFieldError unused3) {
-            }
-        }
-    }
-
     public boolean isFlipendoEnabled() {
         InternalState state = getState();
-        int i = AnonymousClass1.$SwitchMap$com$google$android$flipendo$InternalState[state.ordinal()];
-        if (i == 1 || i == 2) {
-            return false;
+        switch (state) {
+            case UNKNOWN:
+            case DISABLED:
+                return false;
+            case ENABLED:
+                return true;
+            default:
+                throw new AssertionError("Unexpected state: " + state);
         }
-        if (i == 3) {
-            return true;
-        }
-        throw new AssertionError("Unexpected state: " + state);
     }
 
     public boolean shouldTurnWorkProfileBackOn() {

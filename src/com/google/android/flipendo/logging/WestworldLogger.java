@@ -1,5 +1,6 @@
 package com.google.android.flipendo.logging;
 
+import android.hardware.google.pixel.vendor.PixelAtoms;
 import android.content.Context;
 import android.content.pm.ApplicationInfo;
 import android.content.pm.PackageManager;
@@ -9,14 +10,6 @@ import android.frameworks.stats.AnnotationValue;
 import android.frameworks.stats.IStats;
 import android.frameworks.stats.VendorAtom;
 import android.frameworks.stats.VendorAtomValue;
-import android.hardware.google.pixel.vendor.PixelAtoms$FlipendoAppUnsuspended$Type;
-import android.hardware.google.pixel.vendor.PixelAtoms$FlipendoEnabled$State;
-import android.hardware.google.pixel.vendor.PixelAtoms$FlipendoEnabled$Type;
-import android.hardware.google.pixel.vendor.PixelAtoms$FlipendoEssentialAppsChange$Type;
-import android.hardware.google.pixel.vendor.PixelAtoms$FlipendoUIElementAction$Action;
-import android.hardware.google.pixel.vendor.PixelAtoms$FlipendoUIElementAction$UIElement;
-import android.hardware.google.pixel.vendor.PixelAtoms$FlipendoUpdateTimeElapsed$Type;
-import android.hardware.google.pixel.vendor.PixelAtoms$FlipendoWorkProfileTurnedOff$Type;
 import android.os.RemoteException;
 import android.os.ServiceManager;
 import android.provider.Settings;
@@ -34,17 +27,17 @@ public abstract class WestworldLogger {
     }
 
     public static void logFlipendoEnabledAtom(boolean z, FlipendoEnabledType flipendoEnabledType) {
-        PixelAtoms$FlipendoEnabled$Type pixelAtoms$FlipendoEnabled$Type;
-        PixelAtoms$FlipendoEnabled$State pixelAtoms$FlipendoEnabled$State = z ? PixelAtoms$FlipendoEnabled$State.ON : PixelAtoms$FlipendoEnabled$State.OFF;
+        PixelAtoms.FlipendoEnabled.Type flipendoEnabledType;
+        PixelAtoms.FlipendoEnabled.State flipendoEnabledState = z ? PixelAtoms.FlipendoEnabled.State.ON : PixelAtoms.FlipendoEnabled.State.OFF;
         int iOrdinal = flipendoEnabledType.ordinal();
         if (iOrdinal == 0) {
-            pixelAtoms$FlipendoEnabled$Type = PixelAtoms$FlipendoEnabled$Type.BOOT_COMPLETED;
+            flipendoEnabledType = PixelAtoms.FlipendoEnabled.Type.BOOT_COMPLETED;
         } else if (iOrdinal == 1) {
-            pixelAtoms$FlipendoEnabled$Type = PixelAtoms$FlipendoEnabled$Type.NORMAL;
+            flipendoEnabledType = PixelAtoms.FlipendoEnabled.Type.NORMAL;
         } else {
-            pixelAtoms$FlipendoEnabled$Type = PixelAtoms$FlipendoEnabled$Type.UNKNOWN_TYPE;
+            flipendoEnabledType = PixelAtoms.FlipendoEnabled.Type.UNKNOWN_TYPE;
         }
-        reportVendorAtom(createVendorAtomWithValues(100032, createVendorAtomIntValue(pixelAtoms$FlipendoEnabled$State.getNumber()), createVendorAtomIntValue(pixelAtoms$FlipendoEnabled$Type.getNumber())));
+        reportVendorAtom(createVendorAtomWithValues(100032, createVendorAtomIntValue(flipendoEnabledState.getNumber()), createVendorAtomIntValue(flipendoEnabledType.getNumber())));
     }
 
     public static void logWorkProfilePreferenceChange(boolean z) {
@@ -52,18 +45,18 @@ public abstract class WestworldLogger {
     }
 
     public static void logFlipendoEssentialAppsChange(boolean z, String str, Context context, int i) {
-        PixelAtoms$FlipendoEssentialAppsChange$Type pixelAtoms$FlipendoEssentialAppsChange$Type;
+        PixelAtoms.FlipendoEssentialAppsChange.Type flipendoEssentialAppsChangeType;
         try {
             ApplicationInfo applicationInfo = context.getPackageManager().getApplicationInfo(str, 0);
             if (isSideLoaded(applicationInfo, context)) {
                 Log.i("WestworldLogger", "Not logging side-loaded app: " + str);
             } else {
                 if (z) {
-                    pixelAtoms$FlipendoEssentialAppsChange$Type = PixelAtoms$FlipendoEssentialAppsChange$Type.WHITELISTED;
+                    flipendoEssentialAppsChangeType = PixelAtoms.FlipendoEssentialAppsChange.Type.WHITELISTED;
                 } else {
-                    pixelAtoms$FlipendoEssentialAppsChange$Type = PixelAtoms$FlipendoEssentialAppsChange$Type.NOT_WHITELISTED;
+                    flipendoEssentialAppsChangeType = PixelAtoms.FlipendoEssentialAppsChange.Type.NOT_WHITELISTED;
                 }
-                VendorAtom vendorAtomCreateVendorAtomWithValues = createVendorAtomWithValues(100033, createVendorAtomIntValue(applicationInfo.uid), createVendorAtomIntValue(pixelAtoms$FlipendoEssentialAppsChange$Type.getNumber()), createVendorAtomIntValue(i));
+                VendorAtom vendorAtomCreateVendorAtomWithValues = createVendorAtomWithValues(100033, createVendorAtomIntValue(applicationInfo.uid), createVendorAtomIntValue(flipendoEssentialAppsChangeType.getNumber()), createVendorAtomIntValue(i));
                 vendorAtomCreateVendorAtomWithValues.valuesAnnotations = new AnnotationSet[]{createVendorAtomUidAnnotation(0)};
                 reportVendorAtom(vendorAtomCreateVendorAtomWithValues);
             }
@@ -72,13 +65,13 @@ public abstract class WestworldLogger {
         }
     }
 
-    public static void logFlipendoAppUnsuspended(String str, Context context, PixelAtoms$FlipendoAppUnsuspended$Type pixelAtoms$FlipendoAppUnsuspended$Type) {
+    public static void logFlipendoAppUnsuspended(String str, Context context, PixelAtoms.FlipendoAppUnsuspended.Type flipendoAppUnsuspendedType) {
         try {
             ApplicationInfo applicationInfo = context.getPackageManager().getApplicationInfo(str, 0);
             if (isSideLoaded(applicationInfo, context)) {
                 Log.i("WestworldLogger", "Not logging side-loaded app: " + str);
             } else {
-                VendorAtom vendorAtomCreateVendorAtomWithValues = createVendorAtomWithValues(100035, createVendorAtomIntValue(applicationInfo.uid), createVendorAtomIntValue(DeviceConfigUtils.getResuspendDelayMinutes() * 60), createVendorAtomIntValue(pixelAtoms$FlipendoAppUnsuspended$Type.getNumber()));
+                VendorAtom vendorAtomCreateVendorAtomWithValues = createVendorAtomWithValues(100035, createVendorAtomIntValue(applicationInfo.uid), createVendorAtomIntValue(DeviceConfigUtils.getResuspendDelayMinutes() * 60), createVendorAtomIntValue(flipendoAppUnsuspendedType.getNumber()));
                 vendorAtomCreateVendorAtomWithValues.valuesAnnotations = new AnnotationSet[]{createVendorAtomUidAnnotation(0)};
                 reportVendorAtom(vendorAtomCreateVendorAtomWithValues);
             }
@@ -87,22 +80,22 @@ public abstract class WestworldLogger {
         }
     }
 
-    public static void logWorkProfileTurnedOff(PixelAtoms$FlipendoWorkProfileTurnedOff$Type pixelAtoms$FlipendoWorkProfileTurnedOff$Type) {
-        reportVendorAtom(createVendorAtomWithValues(100049, createVendorAtomIntValue(pixelAtoms$FlipendoWorkProfileTurnedOff$Type.getNumber())));
+    public static void logWorkProfileTurnedOff(PixelAtoms.FlipendoWorkProfileTurnedOff.Type flipendoWorkProfileTurnedOffType) {
+        reportVendorAtom(createVendorAtomWithValues(100049, createVendorAtomIntValue(flipendoWorkProfileTurnedOffType.getNumber())));
     }
 
-    public static void logFlipendoUIElementAction(PixelAtoms$FlipendoUIElementAction$UIElement pixelAtoms$FlipendoUIElementAction$UIElement, PixelAtoms$FlipendoUIElementAction$Action pixelAtoms$FlipendoUIElementAction$Action) {
-        reportVendorAtom(createVendorAtomWithValues(100041, createVendorAtomIntValue(pixelAtoms$FlipendoUIElementAction$UIElement.getNumber()), createVendorAtomIntValue(pixelAtoms$FlipendoUIElementAction$Action.getNumber())));
+    public static void logFlipendoUIElementAction(PixelAtoms.FlipendoUIElementAction.UIElement flipendoUIElementActionUIElement, PixelAtoms.FlipendoUIElementAction.Action flipendoUIElementActionAction) {
+        reportVendorAtom(createVendorAtomWithValues(100041, createVendorAtomIntValue(flipendoUIElementActionUIElement.getNumber()), createVendorAtomIntValue(flipendoUIElementActionAction.getNumber())));
     }
 
     public static void logFlipendoUpdateTimeElapsed(boolean z, long j) {
-        PixelAtoms$FlipendoUpdateTimeElapsed$Type pixelAtoms$FlipendoUpdateTimeElapsed$Type;
+        PixelAtoms.FlipendoUpdateTimeElapsed.Type flipendoUpdateTimeElapsedType;
         if (z) {
-            pixelAtoms$FlipendoUpdateTimeElapsed$Type = PixelAtoms$FlipendoUpdateTimeElapsed$Type.ENABLED;
+            flipendoUpdateTimeElapsedType = PixelAtoms.FlipendoUpdateTimeElapsed.Type.ENABLED;
         } else {
-            pixelAtoms$FlipendoUpdateTimeElapsed$Type = PixelAtoms$FlipendoUpdateTimeElapsed$Type.DISABLED;
+            flipendoUpdateTimeElapsedType = PixelAtoms.FlipendoUpdateTimeElapsed.Type.DISABLED;
         }
-        reportVendorAtom(createVendorAtomWithValues(100043, createVendorAtomIntValue(pixelAtoms$FlipendoUpdateTimeElapsed$Type.getNumber()), createVendorAtomLongValue(j)));
+        reportVendorAtom(createVendorAtomWithValues(100043, createVendorAtomIntValue(flipendoUpdateTimeElapsedType.getNumber()), createVendorAtomLongValue(j)));
     }
 
     public static void storeFlipendoSavingsMode(Context context, SettingsController.SavingsMode savingsMode) {

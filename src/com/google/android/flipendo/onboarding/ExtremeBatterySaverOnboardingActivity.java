@@ -1,9 +1,8 @@
 package com.google.android.flipendo.onboarding;
 
+import android.hardware.google.pixel.vendor.PixelAtoms;
 import android.content.Context;
 import android.content.Intent;
-import android.hardware.google.pixel.vendor.PixelAtoms$FlipendoUIElementAction$Action;
-import android.hardware.google.pixel.vendor.PixelAtoms$FlipendoUIElementAction$UIElement;
 import android.os.AsyncTask;
 import android.os.Bundle;
 import android.provider.Settings;
@@ -30,7 +29,7 @@ public class ExtremeBatterySaverOnboardingActivity extends FragmentActivity {
         @Override // androidx.activity.OnBackPressedCallback
         public void handleOnBackPressed() {
             ExtremeBatterySaverOnboardingActivity.this.sendBroadcast(ExtremeBatterySaverOnboardingActivity.getStartSaverConfirmationIntent(), "com.google.android.flipendo.START_SAVER_CONFIRMATION");
-            WestworldLogger.logFlipendoUIElementAction(PixelAtoms$FlipendoUIElementAction$UIElement.ONBOARDING_ALLOW_APPS, PixelAtoms$FlipendoUIElementAction$Action.CANCEL_CLICKED);
+            WestworldLogger.logFlipendoUIElementAction(PixelAtoms.FlipendoUIElementAction.UIElement.ONBOARDING_ALLOW_APPS, PixelAtoms.FlipendoUIElementAction.Action.CANCEL_CLICKED);
             setEnabled(false);
             ExtremeBatterySaverOnboardingActivity.this.getOnBackPressedDispatcher().onBackPressed();
         }
@@ -79,7 +78,7 @@ public class ExtremeBatterySaverOnboardingActivity extends FragmentActivity {
             BatterySaverManager.getInstance(getApplicationContext()).ifPresent(obj -> ((BatterySaverManager) obj).updateFlipendoMode(1));
             BatterySaverUtils.setPowerSaveMode(getApplicationContext(), true, false, 1);
             setBatterySaverConfirmationAcknowledged();
-            WestworldLogger.logFlipendoUIElementAction(PixelAtoms$FlipendoUIElementAction$UIElement.ONBOARDING_ALLOW_APPS, PixelAtoms$FlipendoUIElementAction$Action.TURN_ON_CLICKED);
+            WestworldLogger.logFlipendoUIElementAction(PixelAtoms.FlipendoUIElementAction.UIElement.ONBOARDING_ALLOW_APPS, PixelAtoms.FlipendoUIElementAction.Action.TURN_ON_CLICKED);
         });
         finish();
     }
