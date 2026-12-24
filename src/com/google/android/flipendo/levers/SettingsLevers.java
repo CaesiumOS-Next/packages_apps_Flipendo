@@ -9,7 +9,6 @@ import java.util.function.BooleanSupplier;
 import java.util.function.Predicate;
 import java.util.function.Supplier;
 
-
 public final class SettingsLevers {
     private static SettingsLevers sSingleton;
     private final ImmutableList mLevers;
@@ -27,54 +26,11 @@ public final class SettingsLevers {
 
     private SettingsLevers(Context context) {
         SharedPreferences sharedPreferences = getSharedPreferences(context);
-        Predicate predicateBooleanSupplierToPredicate = SettingsLever.booleanSupplierToPredicate(new BooleanSupplier() { // from class: com.google.android.flipendo.levers.SettingsLevers$$ExternalSyntheticLambda0
-            @Override // java.util.function.BooleanSupplier
-            public final boolean getAsBoolean() {
-                return DeviceConfigUtils.getDisableBleScanningLeverEnabled();
-            }
-        });
-        Supplier supplier = new Supplier() { // from class: com.google.android.flipendo.levers.SettingsLevers$$ExternalSyntheticLambda1
-            @Override // java.util.function.Supplier
-            public final Object get() {
-                return SettingsLevers.m220$r8$lambda$cD8LSDcwXk4o3qobDXGuhTKUW4();
-            }
-        };
+        Predicate predicateBooleanSupplierToPredicate = SettingsLever.booleanSupplierToPredicate(() -> DeviceConfigUtils.getDisableBleScanningLeverEnabled());
+        Supplier supplier = () -> "0";
         SettingsLever.Namespace namespace = SettingsLever.Namespace.GLOBAL;
         SettingsLever.OriginalLocation originalLocation = SettingsLever.OriginalLocation.FLIPENDO_SETTINGS;
-        this.mLevers = ImmutableList.of((Object) new SettingsLever(context, "ble_scan_always_enabled", predicateBooleanSupplierToPredicate, supplier, namespace, originalLocation, sharedPreferences), (Object) new SettingsLever(context, "wifi_scan_always_enabled", SettingsLever.booleanSupplierToPredicate(new BooleanSupplier() { // from class: com.google.android.flipendo.levers.SettingsLevers$$ExternalSyntheticLambda2
-            @Override // java.util.function.BooleanSupplier
-            public final boolean getAsBoolean() {
-                return DeviceConfigUtils.getDisableWifiScanningLeverEnabled();
-            }
-        }), new Supplier() { // from class: com.google.android.flipendo.levers.SettingsLevers$$ExternalSyntheticLambda3
-            @Override // java.util.function.Supplier
-            public final Object get() {
-                return SettingsLevers.m221$r8$lambda$ozzU6j1yzOJFrIO4WUgAWgkgPY();
-            }
-        }, namespace, originalLocation, sharedPreferences), (Object) new SettingsLever(context, "screen_off_timeout", SettingsLever.booleanSupplierToPredicate(new BooleanSupplier() { // from class: com.google.android.flipendo.levers.SettingsLevers$$ExternalSyntheticLambda4
-            @Override // java.util.function.BooleanSupplier
-            public final boolean getAsBoolean() {
-                return DeviceConfigUtils.getReduceScreenOffTimeoutEnabled();
-            }
-        }).and(SettingsLever.checkGreaterThanPredicate(new Supplier() { // from class: com.google.android.flipendo.levers.SettingsLevers$$ExternalSyntheticLambda5
-            @Override // java.util.function.Supplier
-            public final Object get() {
-                return DeviceConfigUtils.getScreenOffTimeoutMillis();
-            }
-        })), new Supplier() { // from class: com.google.android.flipendo.levers.SettingsLevers$$ExternalSyntheticLambda5
-            @Override // java.util.function.Supplier
-            public final Object get() {
-                return DeviceConfigUtils.getScreenOffTimeoutMillis();
-            }
-        }, SettingsLever.Namespace.SYSTEM, SettingsLever.OriginalLocation.DEVICE_SETTINGS, sharedPreferences));
-    }
-
-    public static /* synthetic */ String m220$r8$lambda$cD8LSDcwXk4o3qobDXGuhTKUW4() {
-        return "0";
-    }
-
-    public static /* synthetic */ String m221$r8$lambda$ozzU6j1yzOJFrIO4WUgAWgkgPY() {
-        return "0";
+        this.mLevers = ImmutableList.of((Object) new SettingsLever(context, "ble_scan_always_enabled", predicateBooleanSupplierToPredicate, supplier, namespace, originalLocation, sharedPreferences), (Object) new SettingsLever(context, "wifi_scan_always_enabled", SettingsLever.booleanSupplierToPredicate(() -> DeviceConfigUtils.getDisableWifiScanningLeverEnabled()), () -> "0", namespace, originalLocation, sharedPreferences), (Object) new SettingsLever(context, "screen_off_timeout", SettingsLever.booleanSupplierToPredicate(() -> DeviceConfigUtils.getReduceScreenOffTimeoutEnabled()).and(SettingsLever.checkGreaterThanPredicate(() -> DeviceConfigUtils.getScreenOffTimeoutMillis())), () -> DeviceConfigUtils.getScreenOffTimeoutMillis(), SettingsLever.Namespace.SYSTEM, SettingsLever.OriginalLocation.DEVICE_SETTINGS, sharedPreferences));
     }
 
     public void enableLowPower() {

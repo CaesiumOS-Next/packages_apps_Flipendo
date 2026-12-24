@@ -48,7 +48,6 @@ import java.util.function.IntFunction;
 import java.util.function.Predicate;
 import java.util.stream.Collectors;
 
-
 public final class SuspensionManager {
     private static SuspensionManager sInstance;
     static Duration sUnsuspendDuration;
@@ -184,11 +183,7 @@ public final class SuspensionManager {
                 arrayList.removeAll(immutableListCopyOf);
             }
         }
-        arrayList.forEach((obj) -> SuspensionManager.this.lambda$suspend$4((String) obj));
-    }
-
-    public /* synthetic */ void lambda$suspend$4(String str) {
-        getInstance(this.mContext).keepAppUnpaused(str);
+        arrayList.forEach((obj) -> getInstance(this.mContext).keepAppUnpaused((String) obj));
     }
 
     private void suspendForWork(Set set, final boolean z) {
@@ -430,14 +425,11 @@ public final class SuspensionManager {
         while (it.hasNext()) {
             suspend((String) it.next());
         }
-        getWorkProfilePauseTimestamp().ifPresent((obj) -> SuspensionManager.this.lambda$cleanUpMissedResuspensionTriggers$7((Long) obj));
+        getWorkProfilePauseTimestamp().ifPresent((obj) -> {
+            this.mWorkProfileManager.turnOffWorkProfile();
+            WestworldLogger.logWorkProfileTurnedOff(PixelAtoms$FlipendoWorkProfileTurnedOff$Type.AFTER_DELAY);
+        });
         cancelWorkProfilePause();
-    }
-
-
-    public /* synthetic */ void lambda$cleanUpMissedResuspensionTriggers$7(Long l) {
-        this.mWorkProfileManager.turnOffWorkProfile();
-        WestworldLogger.logWorkProfileTurnedOff(PixelAtoms$FlipendoWorkProfileTurnedOff$Type.AFTER_DELAY);
     }
 
     private void queueResuspend(String str, long j) {

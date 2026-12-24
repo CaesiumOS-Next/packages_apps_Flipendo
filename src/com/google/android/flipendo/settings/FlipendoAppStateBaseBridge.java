@@ -9,7 +9,6 @@ import java.util.ArrayList;
 import java.util.function.Consumer;
 import java.util.function.Predicate;
 
-
 abstract class FlipendoAppStateBaseBridge implements ApplicationsState.Callbacks {
     protected final ApplicationsState.Session mAppSession;
     protected final ApplicationsState mAppState;
@@ -127,29 +126,12 @@ abstract class FlipendoAppStateBaseBridge implements ApplicationsState.Callbacks
                 }
                 final String str = (String) message.obj;
                 final int i2 = message.arg1;
-                FlipendoAppStateBaseBridge.this.mAppSession.getAllApps().stream().filter(new Predicate() { // from class: com.google.android.flipendo.settings.FlipendoAppStateBaseBridge$BackgroundHandler$$ExternalSyntheticLambda0
-                    @Override // java.util.function.Predicate
-                    public final boolean test(Object obj) {
-                        return FlipendoAppStateBaseBridge.BackgroundHandler.$r8$lambda$fqldjKtMGZCY2zMHa78R6n81HuA(i2, str, (ApplicationsState.AppEntry) obj);
-                    }
-                }).forEach(new Consumer() { // from class: com.google.android.flipendo.settings.FlipendoAppStateBaseBridge$BackgroundHandler$$ExternalSyntheticLambda1
-                    @Override // java.util.function.Consumer
-                    public final void accept(Object obj) {
-                        FlipendoAppStateBaseBridge.this.lambda$handleMessage$1(str, i2, (ApplicationsState.AppEntry) obj);
-                    }
-                });
+                FlipendoAppStateBaseBridge.this.mAppSession.getAllApps().stream().filter(obj -> {
+                    ApplicationInfo info = ((ApplicationsState.AppEntry) obj).info;
+                    return info.uid == i2 && str.equals(info.packageName);
+                }).forEach(objValue -> FlipendoAppStateBaseBridge.this.updateExtraInfo((ApplicationsState.AppEntry) objValue, str, i2));
                 FlipendoAppStateBaseBridge.this.mMainHandler.sendEmptyMessage(1);
             }
-        }
-
-        public static /* synthetic */ boolean $r8$lambda$fqldjKtMGZCY2zMHa78R6n81HuA(int i, String str, ApplicationsState.AppEntry appEntry) {
-            ApplicationInfo applicationInfo = appEntry.info;
-            return applicationInfo.uid == i && str.equals(applicationInfo.packageName);
-        }
-
-    
-        public /* synthetic */ void lambda$handleMessage$1(String str, int i, ApplicationsState.AppEntry appEntry) {
-            FlipendoAppStateBaseBridge.this.updateExtraInfo(appEntry, str, i);
         }
     }
 }

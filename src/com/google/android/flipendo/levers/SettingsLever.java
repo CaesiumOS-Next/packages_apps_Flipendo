@@ -11,7 +11,6 @@ import java.util.function.BooleanSupplier;
 import java.util.function.Predicate;
 import java.util.function.Supplier;
 
-
 final class SettingsLever {
     static final String ORIGINAL_SUFFIX = "_original";
     private final ContentResolver mContentResolver;
@@ -106,7 +105,6 @@ final class SettingsLever {
         Log.v("SettingsLever", String.format("User has changed lever %s without ContentObserver firing; skipping restore.", str));
     }
 
-
     public String getSettingValue() {
         int iOrdinal = this.mNamespace.ordinal();
         if (iOrdinal == 0) {
@@ -171,7 +169,6 @@ final class SettingsLever {
         }
     }
 
-
     public void putSettingOriginalValue(String str) {
         String str2 = this.mSetting + ORIGINAL_SUFFIX;
         int iOrdinal = this.mOriginalSettingLocation.ordinal();
@@ -197,24 +194,11 @@ final class SettingsLever {
     }
 
     static Predicate booleanSupplierToPredicate(final BooleanSupplier booleanSupplier) {
-        return new Predicate() { // from class: com.google.android.flipendo.levers.SettingsLever$$ExternalSyntheticLambda0
-            @Override // java.util.function.Predicate
-            public final boolean test(Object obj) {
-                return booleanSupplier.getAsBoolean();
-            }
-        };
+        return obj -> booleanSupplier.getAsBoolean();
     }
 
     static Predicate checkGreaterThanPredicate(final Supplier supplier) {
-        return new Predicate() { // from class: com.google.android.flipendo.levers.SettingsLever$$ExternalSyntheticLambda1
-            @Override // java.util.function.Predicate
-            public final boolean test(Object obj) {
-                return SettingsLever.$r8$lambda$0uxWr2xDSlLSnqUwZrjYE4Iyw8c(supplier, (String) obj);
-            }
-        };
+        return obj -> Integer.parseInt((String) obj) > Integer.parseInt((String) supplier.get());
     }
 
-    public static /* synthetic */ boolean $r8$lambda$0uxWr2xDSlLSnqUwZrjYE4Iyw8c(Supplier supplier, String str) {
-        return Integer.parseInt(str) > Integer.parseInt((String) supplier.get());
-    }
 }

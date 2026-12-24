@@ -11,16 +11,10 @@ import com.google.android.flipendo.BatterySaverManager;
 import com.google.android.flipendo.bugreport.HistoricalLogUtil;
 import com.google.android.flipendo.settings.SettingsInjector;
 
-
 public final class PowerSaveModeChangedBroadcastReceiver extends BroadcastReceiver {
     @Override // android.content.BroadcastReceiver
     public void onReceive(final Context context, final Intent intent) {
-        AsyncTask.execute(new Runnable() { // from class: com.google.android.flipendo.receiver.PowerSaveModeChangedBroadcastReceiver$$ExternalSyntheticLambda0
-            @Override // java.lang.Runnable
-            public final void run() {
-                HistoricalLogUtil.logIntent(context, intent);
-            }
-        });
+        AsyncTask.execute(() -> HistoricalLogUtil.logIntent(context, intent));
         if (!"android.os.action.POWER_SAVE_MODE_CHANGED".equals(intent.getAction())) {
             Log.e("PowerSaveModeChangedBR", "Unknown action for PowerSaveModeChangedBroadcastReceiver: " + intent.getAction());
             return;

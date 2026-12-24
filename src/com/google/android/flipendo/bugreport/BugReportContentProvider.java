@@ -13,7 +13,6 @@ import java.io.FileDescriptor;
 import java.io.PrintWriter;
 import java.util.function.Consumer;
 
-
 public final class BugReportContentProvider extends ContentProvider {
     private static final String TAG = "BugReportCP";
 
@@ -38,12 +37,7 @@ public final class BugReportContentProvider extends ContentProvider {
         }
         printWriter.println("Flipendo state...");
         printWriter.println("\tCurrent:");
-        BatterySaverManager.getInstance(context).ifPresent(new Consumer() { // from class: com.google.android.flipendo.bugreport.BugReportContentProvider$$ExternalSyntheticLambda0
-            @Override // java.util.function.Consumer
-            public final void accept(Object obj) {
-                ((BatterySaverManager) obj).dump(printWriter);
-            }
-        });
+        BatterySaverManager.getInstance(context).ifPresent(obj -> ((BatterySaverManager) obj).dump(printWriter));
         HistoricalLogUtil.printHistoricalLog(context, printWriter);
         SuspensionManager.getInstance(context).dump(printWriter);
         printWriter.println();

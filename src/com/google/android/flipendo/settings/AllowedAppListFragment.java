@@ -26,7 +26,6 @@ import com.google.android.setupdesign.GlifPreferenceLayout;
 import java.util.ArrayList;
 import java.util.Comparator;
 
-
 public class AllowedAppListFragment extends SettingsBasePreferenceFragment implements ApplicationsState.Callbacks, FlipendoAppStateBaseBridge.Callback, AdapterView.OnItemSelectedListener {
     private AllowedListController mAllowedListController;
     private ApplicationsState mApplicationsState;
@@ -294,24 +293,16 @@ public class AllowedAppListFragment extends SettingsBasePreferenceFragment imple
         if (allAppsEntriesNotLoaded()) {
             Log.d("AllowedAppListFragment", "Do not rebuild the list since all app entries not ready");
         } else {
-            ThreadUtils.postOnBackgroundThread(new Runnable() { // from class: com.google.android.flipendo.settings.AllowedAppListFragment$$ExternalSyntheticLambda0
-                @Override // java.lang.Runnable
-                public final void run() {
-                    AllowedAppListFragment.this.lambda$rebuild$0();
+            ThreadUtils.postOnBackgroundThread(() -> {
+                ApplicationsState.AppFilter appFilter;
+                if (getFilterType() == 1) {
+                    appFilter = FlipendoAppStateRecentlyUsedBridge.FILTER_APP_BATTERY_USAGE;
+                } else {
+                    appFilter = FlipendoAppStateRecentlyUsedBridge.FILTER_APP_LAUNCH_COUNTS;
                 }
+                this.mSession.rebuild(new ApplicationsState.CompoundFilter(new ApplicationsState.CompoundFilter(new ApplicationsState.CompoundFilter(appFilter, ApplicationsState.FILTER_DOWNLOADED_AND_LAUNCHER), ApplicationsState.FILTER_NOT_HIDE), this.mIsWorkProfileTab ? ApplicationsState.FILTER_WORK : ApplicationsState.FILTER_PERSONAL), getAppEntryComparator(), false);
             });
         }
-    }
-
-
-    public /* synthetic */ void lambda$rebuild$0() {
-        ApplicationsState.AppFilter appFilter;
-        if (getFilterType() == 1) {
-            appFilter = FlipendoAppStateRecentlyUsedBridge.FILTER_APP_BATTERY_USAGE;
-        } else {
-            appFilter = FlipendoAppStateRecentlyUsedBridge.FILTER_APP_LAUNCH_COUNTS;
-        }
-        this.mSession.rebuild(new ApplicationsState.CompoundFilter(new ApplicationsState.CompoundFilter(new ApplicationsState.CompoundFilter(appFilter, ApplicationsState.FILTER_DOWNLOADED_AND_LAUNCHER), ApplicationsState.FILTER_NOT_HIDE), this.mIsWorkProfileTab ? ApplicationsState.FILTER_WORK : ApplicationsState.FILTER_PERSONAL), getAppEntryComparator(), false);
     }
 
     private boolean allAppsEntriesNotLoaded() {

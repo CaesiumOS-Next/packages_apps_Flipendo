@@ -11,7 +11,6 @@ import java.util.Collection;
 import java.util.HashSet;
 import java.util.Set;
 
-
 public final class AppColorManager {
     private static AppColorManager sSingleton;
     private ColorDisplayManager mColorDisplayManager;
@@ -71,22 +70,14 @@ public final class AppColorManager {
         }
         Log.i("AppColorManager", "Clearing grayscale for app " + str);
         this.mGrayscaleApps.remove(str);
-        this.mHandler.postDelayed(new Runnable() { // from class: com.google.android.flipendo.suspend.AppColorManager$$ExternalSyntheticLambda0
-            @Override // java.lang.Runnable
-            public final void run() {
-                AppColorManager.this.lambda$unsetAppGrayscale$0(str);
+        this.mHandler.postDelayed(() -> {
+            if (!this.mGrayscaleApps.contains(str)) {
+                Log.i("AppColorManager", "Clearing grayscale for app " + str + " - in handler");
+                this.mColorDisplayManager.setAppSaturationLevel(str, 100);
+                return;
             }
+            Log.i("AppColorManager", "Grayscale re-set for app " + str + " - not clearing grayscale");
         }, (long) i);
-    }
-
-
-    public /* synthetic */ void lambda$unsetAppGrayscale$0(String str) {
-        if (!this.mGrayscaleApps.contains(str)) {
-            Log.i("AppColorManager", "Clearing grayscale for app " + str + " - in handler");
-            this.mColorDisplayManager.setAppSaturationLevel(str, 100);
-            return;
-        }
-        Log.i("AppColorManager", "Grayscale re-set for app " + str + " - not clearing grayscale");
     }
 
     public void unsetAllAppGrayscale() {

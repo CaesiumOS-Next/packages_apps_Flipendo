@@ -8,7 +8,6 @@ import com.google.android.flipendo.R;
 import com.google.android.flipendo.backup.BackupManagerWrapper;
 import com.google.android.flipendo.utils.DeviceConfigUtils;
 
-
 public final class SettingsController {
     private static SettingsController sSingleton;
     private final String mAggressiveKey;
@@ -41,17 +40,7 @@ public final class SettingsController {
         this.mTerminatorEnabledKey = context.getString(R.string.terminator_enabled_key);
         SharedPreferences sharedPreferences = getSharedPreferences(context);
         this.mSharedPreferences = sharedPreferences;
-        sharedPreferences.registerOnSharedPreferenceChangeListener(new SharedPreferences.OnSharedPreferenceChangeListener() { // from class: com.google.android.flipendo.settings.SettingsController$$ExternalSyntheticLambda0
-            @Override // android.content.SharedPreferences.OnSharedPreferenceChangeListener
-            public final void onSharedPreferenceChanged(SharedPreferences sharedPreferences2, String str) {
-                SettingsController.this.lambda$new$0(sharedPreferences2, str);
-            }
-        });
-    }
-
-
-    public /* synthetic */ void lambda$new$0(SharedPreferences sharedPreferences, String str) {
-        BackupManagerWrapper.getInstance(this.mContext).dataChanged();
+        sharedPreferences.registerOnSharedPreferenceChangeListener((sharedPreferences2, str) -> BackupManagerWrapper.getInstance(this.mContext).dataChanged());
     }
 
     public SavingsMode getSavedSavingsMode() {

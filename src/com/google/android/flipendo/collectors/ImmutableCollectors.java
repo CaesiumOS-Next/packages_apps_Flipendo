@@ -10,33 +10,12 @@ import java.util.function.Supplier;
 import java.util.stream.Collector;
 import java.util.stream.Collectors;
 
-
 public abstract class ImmutableCollectors {
     public static Collector toImmutableSet() {
-        return Collectors.collectingAndThen(Collectors.toCollection(new Supplier() { // from class: com.google.android.flipendo.collectors.ImmutableCollectors$$ExternalSyntheticLambda0
-            @Override // java.util.function.Supplier
-            public final Object get() {
-                return new HashSet();
-            }
-        }), new Function() { // from class: com.google.android.flipendo.collectors.ImmutableCollectors$$ExternalSyntheticLambda1
-            @Override // java.util.function.Function
-            public final Object apply(Object obj) {
-                return ImmutableSet.copyOf((Collection) obj);
-            }
-        });
+        return Collectors.collectingAndThen(Collectors.toCollection(() -> new HashSet()), obj -> ImmutableSet.copyOf((Collection) obj));
     }
 
     public static Collector toImmutableList() {
-        return Collectors.collectingAndThen(Collectors.toCollection(new Supplier() { // from class: com.google.android.flipendo.collectors.ImmutableCollectors$$ExternalSyntheticLambda2
-            @Override // java.util.function.Supplier
-            public final Object get() {
-                return new ArrayList();
-            }
-        }), new Function() { // from class: com.google.android.flipendo.collectors.ImmutableCollectors$$ExternalSyntheticLambda3
-            @Override // java.util.function.Function
-            public final Object apply(Object obj) {
-                return ImmutableList.copyOf((Collection) obj);
-            }
-        });
+        return Collectors.collectingAndThen(Collectors.toCollection(() -> new ArrayList()), obj -> ImmutableList.copyOf((Collection) obj));
     }
 }

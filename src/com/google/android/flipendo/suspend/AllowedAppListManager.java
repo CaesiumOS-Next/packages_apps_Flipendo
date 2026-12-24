@@ -15,7 +15,6 @@ import java.util.Iterator;
 import java.util.function.Function;
 import java.util.stream.Collectors;
 
-
 public final class AllowedAppListManager {
     private static AllowedAppListManager sInstance;
     private final Context mContext;
@@ -81,14 +80,8 @@ public final class AllowedAppListManager {
     }
 
     private static ArraySet getInstalledAppsAsUser(PackageManager packageManager, final int i) {
-        return (ArraySet) packageManager.getInstalledApplications(0).stream().map(new Function() { // from class: com.google.android.flipendo.suspend.AllowedAppListManager$$ExternalSyntheticLambda0
-            @Override // java.util.function.Function
-            public final Object apply(Object obj) {
-                return AllowedAppListManager.getKey(i, ((ApplicationInfo) obj).packageName);
-            }
-        }).collect(Collectors.toCollection(() -> new ArraySet()));
+        return (ArraySet) packageManager.getInstalledApplications(0).stream().map(obj -> AllowedAppListManager.getKey(i, ((ApplicationInfo) obj).packageName)).collect(Collectors.toCollection(() -> new ArraySet()));
     }
-
 
     public static String getKey(int i, String str) {
         if (i == 0) {

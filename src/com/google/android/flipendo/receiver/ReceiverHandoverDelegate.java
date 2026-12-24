@@ -13,7 +13,6 @@ import java.util.concurrent.ScheduledExecutorService;
 import java.util.concurrent.ScheduledFuture;
 import java.util.concurrent.TimeUnit;
 
-
 public final class ReceiverHandoverDelegate {
     static final Duration DELAY_TO_STARTING_SERVICE = Duration.ofSeconds(6);
     private BroadcastReceiver.PendingResult mPendingResult;
@@ -44,26 +43,17 @@ public final class ReceiverHandoverDelegate {
                 throw new RuntimeException(th);
             }
         }, MoreExecutors.directExecutor());
-        this.mScheduledFuture = this.mExecutor.schedule(new Runnable() { // from class: com.google.android.flipendo.receiver.ReceiverHandoverDelegate$$ExternalSyntheticLambda0
-            @Override // java.lang.Runnable
-            public final void run() {
-                ReceiverHandoverDelegate.this.lambda$onReceive$0(context);
+        this.mScheduledFuture = this.mExecutor.schedule((Runnable) () -> {
+            if (this.mWorkToDo.isDone() || this.mWorkToDo.isCancelled()) {
+                Log.d("ReceiverDelegate", "Future already completed, not handing over.");
+                finishReceiverAsync();
+            } else {
+                Log.d("ReceiverDelegate", "Future in progress, handing over to service.");
+                FutureForegroundService.handOverFuture(context, this.mWorkToDo);
+                finishReceiverAsync();
             }
         }, DELAY_TO_STARTING_SERVICE.getSeconds(), TimeUnit.SECONDS);
     }
-
-
-    public /* synthetic */ void lambda$onReceive$0(Context context) {
-        if (this.mWorkToDo.isDone() || this.mWorkToDo.isCancelled()) {
-            Log.d("ReceiverDelegate", "Future already completed, not handing over.");
-            finishReceiverAsync();
-        } else {
-            Log.d("ReceiverDelegate", "Future in progress, handing over to service.");
-            FutureForegroundService.handOverFuture(context, this.mWorkToDo);
-            finishReceiverAsync();
-        }
-    }
-
 
     public void finishReceiverAsync() {
         synchronized (this.mPendingResultLock) {
@@ -79,7 +69,6 @@ public final class ReceiverHandoverDelegate {
             }
         }
     }
-
 
     public void cancelScheduledFuture() {
         ScheduledFuture scheduledFuture = this.mScheduledFuture;

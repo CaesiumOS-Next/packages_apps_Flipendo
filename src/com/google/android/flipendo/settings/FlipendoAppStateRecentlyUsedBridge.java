@@ -41,7 +41,6 @@ import java.util.function.Function;
 import java.util.function.IntFunction;
 import java.util.function.Predicate;
 
-
 class FlipendoAppStateRecentlyUsedBridge extends FlipendoAppStateBaseBridge {
     private final Context mContext;
     private final ImmutableList mExemptionPackages;
@@ -79,17 +78,47 @@ class FlipendoAppStateRecentlyUsedBridge extends FlipendoAppStateBaseBridge {
             return recentlyUsedState != null && recentlyUsedState.mBatteryUsage >= 0.0d;
         }
     };
-    static final Comparator LAUNCH_COUNTS_COMPARATOR = new Comparator() { // from class: com.google.android.flipendo.settings.FlipendoAppStateRecentlyUsedBridge$$ExternalSyntheticLambda2
-        @Override // java.util.Comparator
-        public final int compare(Object obj, Object obj2) {
-            return FlipendoAppStateRecentlyUsedBridge.$r8$lambda$rdVHsVZGBZqS7da7KrbR22h3DlI((ApplicationsState.AppEntry) obj, (ApplicationsState.AppEntry) obj2);
+    static final Comparator LAUNCH_COUNTS_COMPARATOR = (obj, obj2) -> {
+        RecentlyUsedState recentlyUsedState = getRecentlyUsedState((ApplicationsState.AppEntry) obj);
+        RecentlyUsedState recentlyUsedState2 = getRecentlyUsedState((ApplicationsState.AppEntry) obj2);
+        if (recentlyUsedState == null && recentlyUsedState2 != null) {
+            return -1;
         }
+        if (recentlyUsedState != null && recentlyUsedState2 == null) {
+            return 1;
+        }
+        if (recentlyUsedState != null && recentlyUsedState2 != null) {
+            int i = recentlyUsedState.mLaunchCount;
+            int i2 = recentlyUsedState2.mLaunchCount;
+            if (i < i2) {
+                return 1;
+            }
+            if (i > i2) {
+                return -1;
+            }
+        }
+        return ApplicationsState.ALPHA_COMPARATOR.compare((ApplicationsState.AppEntry) obj, (ApplicationsState.AppEntry) obj2);
     };
-    static final Comparator BATTERY_USAGE_COMPARATOR = new Comparator() { // from class: com.google.android.flipendo.settings.FlipendoAppStateRecentlyUsedBridge$$ExternalSyntheticLambda3
-        @Override // java.util.Comparator
-        public final int compare(Object obj, Object obj2) {
-            return FlipendoAppStateRecentlyUsedBridge.$r8$lambda$XsSKC8wnqIEDP9tIr89egsi6IxE((ApplicationsState.AppEntry) obj, (ApplicationsState.AppEntry) obj2);
+    static final Comparator BATTERY_USAGE_COMPARATOR = (obj, obj2) -> {
+        RecentlyUsedState recentlyUsedState = getRecentlyUsedState((ApplicationsState.AppEntry) obj);
+        RecentlyUsedState recentlyUsedState2 = getRecentlyUsedState((ApplicationsState.AppEntry) obj2);
+        if (recentlyUsedState == null && recentlyUsedState2 != null) {
+            return -1;
         }
+        if (recentlyUsedState != null && recentlyUsedState2 == null) {
+            return 1;
+        }
+        if (recentlyUsedState != null && recentlyUsedState2 != null) {
+            double d = recentlyUsedState.mBatteryUsage;
+            double d2 = recentlyUsedState2.mBatteryUsage;
+            if (d < d2) {
+                return 1;
+            }
+            if (d > d2) {
+                return -1;
+            }
+        }
+        return ApplicationsState.ALPHA_COMPARATOR.compare((ApplicationsState.AppEntry) obj, (ApplicationsState.AppEntry) obj2);
     };
 
     FlipendoAppStateRecentlyUsedBridge(Context context, ApplicationsState applicationsState, FlipendoAppStateBaseBridge.Callback callback, boolean z) {
@@ -140,31 +169,16 @@ class FlipendoAppStateRecentlyUsedBridge extends FlipendoAppStateBaseBridge {
             arraySet.addAll(queryForUnsuspendablePackages(allApps, iIntValue));
             this.mUnsuspendable.put(num, arraySet);
         }
-        allApps.stream().filter(new Predicate() { // from class: com.google.android.flipendo.settings.FlipendoAppStateRecentlyUsedBridge$$ExternalSyntheticLambda5
-            @Override // java.util.function.Predicate
-            public final boolean test(Object obj) {
-                return FlipendoAppStateRecentlyUsedBridge.this.lambda$loadAllExtraInfo$0((ApplicationsState.AppEntry) obj);
-            }
-        }).forEach(new Consumer() { // from class: com.google.android.flipendo.settings.FlipendoAppStateRecentlyUsedBridge$$ExternalSyntheticLambda6
-            @Override // java.util.function.Consumer
-            public final void accept(Object obj) {
-                FlipendoAppStateRecentlyUsedBridge.this.lambda$loadAllExtraInfo$1(usageEvents, (ApplicationsState.AppEntry) obj);
-            }
-        });
-    }
-
-
-    public /* synthetic */ boolean lambda$loadAllExtraInfo$0(ApplicationsState.AppEntry appEntry) {
-        return !isSystemAppWithoutLauncherIntent(appEntry.info);
+        allApps.stream().filter(obj -> !isSystemAppWithoutLauncherIntent(((ApplicationsState.AppEntry) obj).info)).forEach(objValue -> FlipendoAppStateRecentlyUsedBridge.this.updateRecentlyUsedState(usageEvents, (ApplicationsState.AppEntry) objValue));
     }
 
     @Override // com.google.android.flipendo.settings.FlipendoAppStateBaseBridge
     protected void updateExtraInfo(ApplicationsState.AppEntry appEntry, String str, int i) {
         Log.d("EBSRecentlyUsedBridge", "updateExtraInfo...");
-        lambda$loadAllExtraInfo$1(appEntry, getUsageEvents(new ArrayList(List.of(Integer.valueOf(UserHandle.getUserId(appEntry.info.uid)))), appEntry.info.packageName));
+        updateRecentlyUsedState(appEntry, getUsageEvents(new ArrayList(List.of(Integer.valueOf(UserHandle.getUserId(appEntry.info.uid)))), appEntry.info.packageName));
     }
 
-    public void lambda$loadAllExtraInfo$1(ApplicationsState.AppEntry appEntry, Map map) {
+    public void updateRecentlyUsedState(ApplicationsState.AppEntry appEntry, Map map) {
         int userId = UserHandle.getUserId(appEntry.info.uid);
         RecentlyUsedState recentlyUsedState = (RecentlyUsedState) map.get(getKey(userId, appEntry.info.packageName));
         if (recentlyUsedState == null) {
@@ -238,17 +252,7 @@ class FlipendoAppStateRecentlyUsedBridge extends FlipendoAppStateBaseBridge {
                 }
                 long j3 = j2;
                 if (list2 != null && !list2.isEmpty()) {
-                    list2.stream().filter(new Predicate() { // from class: com.google.android.flipendo.settings.FlipendoAppStateRecentlyUsedBridge$$ExternalSyntheticLambda0
-                        @Override // java.util.function.Predicate
-                        public final boolean test(Object obj) {
-                            return FlipendoAppStateRecentlyUsedBridge.$r8$lambda$Ppiv9uXZZOQMijZiQfo212BgYsg(iIntValue, (BatteryUsageData) obj);
-                        }
-                    }).forEach(new Consumer() { // from class: com.google.android.flipendo.settings.FlipendoAppStateRecentlyUsedBridge$$ExternalSyntheticLambda1
-                        @Override // java.util.function.Consumer
-                        public final void accept(Object obj) {
-                            FlipendoAppStateRecentlyUsedBridge.this.lambda$getUsageEvents$3(arrayMap, iIntValue, (BatteryUsageData) obj);
-                        }
-                    });
+                    list2.stream().filter(obj -> ((BatteryUsageData) obj).mUserId == ((long) iIntValue)).forEach(objValue -> FlipendoAppStateRecentlyUsedBridge.this.addBatteryUsage(arrayMap, (BatteryUsageData) objValue, iIntValue));
                 }
                 j2 = j3;
             }
@@ -257,11 +261,7 @@ class FlipendoAppStateRecentlyUsedBridge extends FlipendoAppStateBaseBridge {
         return arrayMap;
     }
 
-    public static /* synthetic */ boolean $r8$lambda$Ppiv9uXZZOQMijZiQfo212BgYsg(int i, BatteryUsageData batteryUsageData) {
-        return batteryUsageData.mUserId == ((long) i);
-    }
-
-    public void lambda$getUsageEvents$3(Map map, BatteryUsageData batteryUsageData, int i) {
+    public void addBatteryUsage(Map map, BatteryUsageData batteryUsageData, int i) {
         String key = getKey(i, batteryUsageData.mPackageName);
         RecentlyUsedState recentlyUsedState = (RecentlyUsedState) map.get(key);
         if (recentlyUsedState == null) {
@@ -297,27 +297,7 @@ class FlipendoAppStateRecentlyUsedBridge extends FlipendoAppStateBaseBridge {
 
     private List queryForUnsuspendablePackages(List list, final int i) {
         final List exemptionPackages = getExemptionPackages(i);
-        String[] strArr = (String[]) list.stream().filter(new Predicate() { // from class: com.google.android.flipendo.settings.FlipendoAppStateRecentlyUsedBridge$$ExternalSyntheticLambda7
-            @Override // java.util.function.Predicate
-            public final boolean test(Object obj) {
-                return FlipendoAppStateRecentlyUsedBridge.$r8$lambda$AIXXHxAq1T741Vx_yunujvWCE7g(i, (ApplicationsState.AppEntry) obj);
-            }
-        }).map(new Function() { // from class: com.google.android.flipendo.settings.FlipendoAppStateRecentlyUsedBridge$$ExternalSyntheticLambda8
-            @Override // java.util.function.Function
-            public final Object apply(Object obj) {
-                return ((ApplicationsState.AppEntry) obj).info.packageName;
-            }
-        }).filter(new Predicate() { // from class: com.google.android.flipendo.settings.FlipendoAppStateRecentlyUsedBridge$$ExternalSyntheticLambda9
-            @Override // java.util.function.Predicate
-            public final boolean test(Object obj) {
-                return FlipendoAppStateRecentlyUsedBridge.m230$r8$lambda$fxOJ5lZBBdoC3rUsPpTvJpoPqU(exemptionPackages, (String) obj);
-            }
-        }).toArray(new IntFunction() { // from class: com.google.android.flipendo.settings.FlipendoAppStateRecentlyUsedBridge$$ExternalSyntheticLambda10
-            @Override // java.util.function.IntFunction
-            public final Object apply(int i2) {
-                return FlipendoAppStateRecentlyUsedBridge.$r8$lambda$V90bNnv0XhAqnthiCeiVk_hE8IA(i2);
-            }
-        });
+        String[] strArr = (String[]) list.stream().filter(obj -> UserHandle.getUserId(((ApplicationsState.AppEntry) obj).info.uid) == i).map(objValue -> ((ApplicationsState.AppEntry) objValue).info.packageName).filter(objValue -> !exemptionPackages.contains((String) objValue)).toArray(i2 -> new String[i2]);
         ArrayList arrayList = new ArrayList();
         Context contextAsUser = AllowedAppsUtils.getContextAsUser(this.mContext, i);
         Map map = this.mInjectUnsuspendablePackages;
@@ -329,31 +309,9 @@ class FlipendoAppStateRecentlyUsedBridge extends FlipendoAppStateBaseBridge {
         return arrayList;
     }
 
-    public static /* synthetic */ boolean $r8$lambda$AIXXHxAq1T741Vx_yunujvWCE7g(int i, ApplicationsState.AppEntry appEntry) {
-        return UserHandle.getUserId(appEntry.info.uid) == i;
-    }
-
-    public static /* synthetic */ boolean m230$r8$lambda$fxOJ5lZBBdoC3rUsPpTvJpoPqU(List list, String str) {
-        return !list.contains(str);
-    }
-
-    public static /* synthetic */ String[] $r8$lambda$V90bNnv0XhAqnthiCeiVk_hE8IA(int i) {
-        return new String[i];
-    }
-
-
-    public /* synthetic */ boolean lambda$getOnPreferenceClickListener$8(ApplicationsState.AppEntry appEntry, AllowedListAppPreference allowedListAppPreference, int i, Preference preference) {
-        return updateStateAndSharedPreference(appEntry, allowedListAppPreference, i);
-    }
-
     Preference.OnPreferenceClickListener getOnPreferenceClickListener(final ApplicationsState.AppEntry appEntry, final AllowedListAppPreference allowedListAppPreference, final int i) {
         if (appEntry != null) {
-            return new Preference.OnPreferenceClickListener() { // from class: com.google.android.flipendo.settings.FlipendoAppStateRecentlyUsedBridge$$ExternalSyntheticLambda4
-                @Override // androidx.preference.Preference.OnPreferenceClickListener
-                public final boolean onPreferenceClick(Preference preference) {
-                    return FlipendoAppStateRecentlyUsedBridge.this.lambda$getOnPreferenceClickListener$8(appEntry, allowedListAppPreference, i, preference);
-                }
-            };
+            return preference -> updateStateAndSharedPreference(appEntry, allowedListAppPreference, i);
         }
         return null;
     }
@@ -445,50 +403,6 @@ class FlipendoAppStateRecentlyUsedBridge extends FlipendoAppStateBaseBridge {
             return getKey(UserHandle.getUserId(appEntry.info.uid), appEntry.info.packageName);
         }
         return appEntry.info.packageName;
-    }
-
-    public static /* synthetic */ int $r8$lambda$rdVHsVZGBZqS7da7KrbR22h3DlI(ApplicationsState.AppEntry appEntry, ApplicationsState.AppEntry appEntry2) {
-        RecentlyUsedState recentlyUsedState = getRecentlyUsedState(appEntry);
-        RecentlyUsedState recentlyUsedState2 = getRecentlyUsedState(appEntry2);
-        if (recentlyUsedState == null && recentlyUsedState2 != null) {
-            return -1;
-        }
-        if (recentlyUsedState != null && recentlyUsedState2 == null) {
-            return 1;
-        }
-        if (recentlyUsedState != null && recentlyUsedState2 != null) {
-            int i = recentlyUsedState.mLaunchCount;
-            int i2 = recentlyUsedState2.mLaunchCount;
-            if (i < i2) {
-                return 1;
-            }
-            if (i > i2) {
-                return -1;
-            }
-        }
-        return ApplicationsState.ALPHA_COMPARATOR.compare(appEntry, appEntry2);
-    }
-
-    public static /* synthetic */ int $r8$lambda$XsSKC8wnqIEDP9tIr89egsi6IxE(ApplicationsState.AppEntry appEntry, ApplicationsState.AppEntry appEntry2) {
-        RecentlyUsedState recentlyUsedState = getRecentlyUsedState(appEntry);
-        RecentlyUsedState recentlyUsedState2 = getRecentlyUsedState(appEntry2);
-        if (recentlyUsedState == null && recentlyUsedState2 != null) {
-            return -1;
-        }
-        if (recentlyUsedState != null && recentlyUsedState2 == null) {
-            return 1;
-        }
-        if (recentlyUsedState != null && recentlyUsedState2 != null) {
-            double d = recentlyUsedState.mBatteryUsage;
-            double d2 = recentlyUsedState2.mBatteryUsage;
-            if (d < d2) {
-                return 1;
-            }
-            if (d > d2) {
-                return -1;
-            }
-        }
-        return ApplicationsState.ALPHA_COMPARATOR.compare(appEntry, appEntry2);
     }
 
     final class RecentlyUsedState {

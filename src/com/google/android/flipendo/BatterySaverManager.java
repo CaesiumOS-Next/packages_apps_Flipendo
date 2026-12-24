@@ -86,45 +86,38 @@ public final class BatterySaverManager {
             Log.w("BatterySaverManager", "updateState not called from main thread. Current thread: " + Thread.currentThread().getName());
         }
         Preconditions.checkState(!WorkProfileManager.isWorkProfile(this.mContext));
-        return Futures.submitAsync(new AsyncCallable() { // from class: com.google.android.flipendo.BatterySaverManager$$ExternalSyntheticLambda1
-            @Override // com.google.common.util.concurrent.AsyncCallable
-            public final ListenableFuture call() {
-                return BatterySaverManager.this.lambda$updateState$0(jElapsedRealtime, str, z);
+        return Futures.submitAsync(() -> {
+            if (this.mSettingsController.isTerminatorModeEnabled()) {
+                return Futures.immediateFuture(null);
             }
+            if (this.mForceEnableFlipendo.get()) {
+                enable(jElapsedRealtime, str);
+                return Futures.immediateFuture(null);
+            }
+            boolean zIsPowerSaveMode = this.mPowerManager.isPowerSaveMode();
+            if (!SettingsInjector.isSettingsComponentEnabled(this.mContext)) {
+                Log.v("BatterySaverManager", "Flipendo settings injection is disabled");
+                disable(jElapsedRealtime, zIsPowerSaveMode, str, z);
+                return Futures.immediateFuture(null);
+            }
+            Log.v("BatterySaverManager", "Power save mode enabled = " + zIsPowerSaveMode);
+            Log.v("BatterySaverManager", "Settings mode = " + this.mSettingsController.getSavedSavingsMode());
+            if (!zIsPowerSaveMode) {
+                disable(jElapsedRealtime, zIsPowerSaveMode, str, z);
+                return Futures.immediateFuture(null);
+            }
+            int i = AnonymousClass1.$SwitchMap$com$google$android$flipendo$settings$SettingsController$SavingsMode[this.mSettingsController.getSavedSavingsMode().ordinal()];
+            if (i != 1) {
+                if (i == 2) {
+                    disable(jElapsedRealtime, zIsPowerSaveMode, str, z);
+                } else if (i == 3) {
+                    enable(jElapsedRealtime, str);
+                }
+            } else if (!this.mInternalStateController.isFlipendoEnabled()) {
+                BatterySaverUtils.sendUpdateIntent(this.mContext, zIsPowerSaveMode, false);
+            }
+            return Futures.immediateFuture(null);
         }, sSequentialExecutor);
-    }
-
-    public /* synthetic */ ListenableFuture lambda$updateState$0(long j, String str, boolean z) {
-        if (this.mSettingsController.isTerminatorModeEnabled()) {
-            return Futures.immediateFuture(null);
-        }
-        if (this.mForceEnableFlipendo.get()) {
-            enable(j, str);
-            return Futures.immediateFuture(null);
-        }
-        boolean zIsPowerSaveMode = this.mPowerManager.isPowerSaveMode();
-        if (!SettingsInjector.isSettingsComponentEnabled(this.mContext)) {
-            Log.v("BatterySaverManager", "Flipendo settings injection is disabled");
-            disable(j, zIsPowerSaveMode, str, z);
-            return Futures.immediateFuture(null);
-        }
-        Log.v("BatterySaverManager", "Power save mode enabled = " + zIsPowerSaveMode);
-        Log.v("BatterySaverManager", "Settings mode = " + this.mSettingsController.getSavedSavingsMode());
-        if (!zIsPowerSaveMode) {
-            disable(j, zIsPowerSaveMode, str, z);
-            return Futures.immediateFuture(null);
-        }
-        int i = AnonymousClass1.$SwitchMap$com$google$android$flipendo$settings$SettingsController$SavingsMode[this.mSettingsController.getSavedSavingsMode().ordinal()];
-        if (i != 1) {
-            if (i == 2) {
-                disable(j, zIsPowerSaveMode, str, z);
-            } else if (i == 3) {
-                enable(j, str);
-            }
-        } else if (!this.mInternalStateController.isFlipendoEnabled()) {
-            BatterySaverUtils.sendUpdateIntent(this.mContext, zIsPowerSaveMode, false);
-        }
-        return Futures.immediateFuture(null);
     }
 
     abstract /* synthetic */ class AnonymousClass1 {
@@ -150,22 +143,14 @@ public final class BatterySaverManager {
 
     public void recoverFlipendo(final String str) {
         final long jElapsedRealtime = SystemClock.elapsedRealtime();
-        sSequentialExecutor.execute(new Runnable() { // from class: com.google.android.flipendo.BatterySaverManager$$ExternalSyntheticLambda0
-            @Override // java.lang.Runnable
-            public final void run() {
-                BatterySaverManager.this.lambda$recoverFlipendo$1(str, jElapsedRealtime);
-            }
+        sSequentialExecutor.execute(() -> {
+            this.mSuspensionManager.recoverSuspendAppsFromTerminatorMode();
+            HistoricalLogUtil.writeLog(this.mContext, InternalState.ENABLED, str);
+            WestworldLogger.logFlipendoEnabledAtom(true, WestworldLogger.FlipendoEnabledType.NORMAL);
+            this.mContext.getContentResolver().notifyChange(FlipendoStateApiContract.IS_FLIPENDO_ENABLED_OBSERVABLE_URI, (ContentObserver) null, 32768);
+            BatterySaverUtils.sendUpdateIntent(this.mContext, true, true);
+            endTimerAndLog(true, jElapsedRealtime);
         });
-    }
-
-
-    public /* synthetic */ void lambda$recoverFlipendo$1(String str, long j) {
-        this.mSuspensionManager.recoverSuspendAppsFromTerminatorMode();
-        HistoricalLogUtil.writeLog(this.mContext, InternalState.ENABLED, str);
-        WestworldLogger.logFlipendoEnabledAtom(true, WestworldLogger.FlipendoEnabledType.NORMAL);
-        this.mContext.getContentResolver().notifyChange(FlipendoStateApiContract.IS_FLIPENDO_ENABLED_OBSERVABLE_URI, (ContentObserver) null, 32768);
-        BatterySaverUtils.sendUpdateIntent(this.mContext, true, true);
-        endTimerAndLog(true, j);
     }
 
     public void dump(PrintWriter printWriter) {

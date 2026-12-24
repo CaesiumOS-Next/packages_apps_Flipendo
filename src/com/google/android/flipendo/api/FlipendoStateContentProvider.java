@@ -17,7 +17,6 @@ import java.security.AccessControlException;
 import java.util.Set;
 import java.util.function.Consumer;
 
-
 public class FlipendoStateContentProvider extends ContentProvider {
     private static final Set AVAILABLE_METHODS = ImmutableSet.of((Object) "get_flipendo_state", (Object) "force_enable_flipendo_method", (Object) "update_flipendo_mode_method", (Object) "update_terminator_mode_method");
     private static final String TAG = "FlipendoStateCP";
@@ -138,12 +137,7 @@ public class FlipendoStateContentProvider extends ContentProvider {
     private Bundle updateFlipendoMode(Bundle bundle) {
         if (bundle != null) {
             final int i = bundle.getInt("update_flipendo_mode", 0);
-            BatterySaverManager.getInstance(getContext()).ifPresent(new Consumer() { // from class: com.google.android.flipendo.api.FlipendoStateContentProvider$$ExternalSyntheticLambda0
-                @Override // java.util.function.Consumer
-                public final void accept(Object obj) {
-                    ((BatterySaverManager) obj).updateFlipendoMode(i);
-                }
-            });
+            BatterySaverManager.getInstance(getContext()).ifPresent(obj -> ((BatterySaverManager) obj).updateFlipendoMode(i));
         }
         return Bundle.EMPTY;
     }

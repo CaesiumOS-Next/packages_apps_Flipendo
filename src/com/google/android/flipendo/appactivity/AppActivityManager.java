@@ -18,17 +18,12 @@ import java.util.Map;
 import java.util.function.Function;
 import java.util.stream.Collectors;
 
-
 public final class AppActivityManager {
     private static AppActivityManager sSingleton;
     private final ActivityManager mActivityManager;
     private final Context mContext;
     private Map mUserToForegroundPackages;
     private Map mUserToRunningTasks;
-
-    public static /* synthetic */ ActivityManager.RunningTaskInfo m213$r8$lambda$R6dtQ1WaG2S6NAw1ug0_GDWUr4(ActivityManager.RunningTaskInfo runningTaskInfo) {
-        return runningTaskInfo;
-    }
 
     public static synchronized AppActivityManager getInstance(Context context) {
         try {
@@ -76,16 +71,7 @@ public final class AppActivityManager {
         } else {
             immutableSetOf = ImmutableSet.of();
         }
-        return ImmutableSet.copyOf((Collection) Sets.filter(Sets.union(Sets.intersection(immutableSet, getPackagesWithVisibleActivities(immutableList)), immutableSetOf), new Predicate() { // from class: com.google.android.flipendo.appactivity.AppActivityManager$$ExternalSyntheticLambda0
-            @Override // com.google.common.base.Predicate
-            public final boolean apply(Object obj) {
-                return AppActivityManager.$r8$lambda$347zsF9KPmCSZCSGkQgQ8WpD5iE((String) obj);
-            }
-        }));
-    }
-
-    public static /* synthetic */ boolean $r8$lambda$347zsF9KPmCSZCSGkQgQ8WpD5iE(String str) {
-        return !"com.google.android.googlequicksearchbox".equals(str);
+        return ImmutableSet.copyOf((Collection) Sets.filter(Sets.union(Sets.intersection(immutableSet, getPackagesWithVisibleActivities(immutableList)), immutableSetOf), obj -> !"com.google.android.googlequicksearchbox".equals((String) obj)));
     }
 
     private Map loadForegroundPackages() {
@@ -94,22 +80,7 @@ public final class AppActivityManager {
             Log.w("AppActivityManager", "Couldn't get running processes");
             return ImmutableMap.of();
         }
-        return (Map) runningAppProcesses.stream().filter(new java.util.function.Predicate() { // from class: com.google.android.flipendo.appactivity.AppActivityManager$$ExternalSyntheticLambda3
-            @Override // java.util.function.Predicate
-            public final boolean test(Object obj) {
-                return AppActivityManager.isForegroundPackagesImportant((ActivityManager.RunningAppProcessInfo) obj);
-            }
-        }).collect(Collectors.groupingBy(new Function() { // from class: com.google.android.flipendo.appactivity.AppActivityManager$$ExternalSyntheticLambda4
-            @Override // java.util.function.Function
-            public final Object apply(Object obj) {
-                return Integer.valueOf(UserHandle.getUserId(((ActivityManager.RunningAppProcessInfo) obj).uid));
-            }
-        }, Collectors.flatMapping(new Function() { // from class: com.google.android.flipendo.appactivity.AppActivityManager$$ExternalSyntheticLambda5
-            @Override // java.util.function.Function
-            public final Object apply(Object obj) {
-                return Arrays.stream(((ActivityManager.RunningAppProcessInfo) obj).pkgList);
-            }
-        }, ImmutableCollectors.toImmutableSet())));
+        return (Map) runningAppProcesses.stream().filter(obj -> AppActivityManager.isForegroundPackagesImportant((ActivityManager.RunningAppProcessInfo) obj)).collect(Collectors.groupingBy(objValue -> Integer.valueOf(UserHandle.getUserId(((ActivityManager.RunningAppProcessInfo) objValue).uid)), Collectors.flatMapping(objValue -> Arrays.stream(((ActivityManager.RunningAppProcessInfo) objValue).pkgList), ImmutableCollectors.toImmutableSet())));
     }
 
     private Map loadRunningTasks() {
@@ -118,17 +89,7 @@ public final class AppActivityManager {
             Log.w("AppActivityManager", "Couldn't get running tasks");
             return ImmutableMap.of();
         }
-        return (Map) runningTasks.stream().collect(Collectors.groupingBy(new Function() { // from class: com.google.android.flipendo.appactivity.AppActivityManager$$ExternalSyntheticLambda9
-            @Override // java.util.function.Function
-            public final Object apply(Object obj) {
-                return Integer.valueOf(AppActivityManager.getUserId((ActivityManager.RunningTaskInfo) obj));
-            }
-        }, Collectors.mapping(new Function() { // from class: com.google.android.flipendo.appactivity.AppActivityManager$$ExternalSyntheticLambda10
-            @Override // java.util.function.Function
-            public final Object apply(Object obj) {
-                return AppActivityManager.m213$r8$lambda$R6dtQ1WaG2S6NAw1ug0_GDWUr4((ActivityManager.RunningTaskInfo) obj);
-            }
-        }, ImmutableCollectors.toImmutableList())));
+        return (Map) runningTasks.stream().collect(Collectors.groupingBy(obj -> Integer.valueOf(AppActivityManager.getUserId((ActivityManager.RunningTaskInfo) obj)), Collectors.mapping(objValue -> (ActivityManager.RunningTaskInfo) objValue, ImmutableCollectors.toImmutableList())));
     }
 
     private ImmutableSet getPackagesWithVisibleActivities(List list) {
@@ -136,27 +97,11 @@ public final class AppActivityManager {
             Log.d("AppActivityManager", "Couldn't get running tasks");
             return ImmutableSet.of();
         }
-        return (ImmutableSet) list.stream().filter(new java.util.function.Predicate() { // from class: com.google.android.flipendo.appactivity.AppActivityManager$$ExternalSyntheticLambda1
-            @Override // java.util.function.Predicate
-            public final boolean test(Object obj) {
-                return AppActivityManager.m214$r8$lambda$f5CvvrReIGsBIXflJsYuIcOGiA((ActivityManager.RunningTaskInfo) obj);
-            }
-        }).map(new Function() { // from class: com.google.android.flipendo.appactivity.AppActivityManager$$ExternalSyntheticLambda2
-            @Override // java.util.function.Function
-            public final Object apply(Object obj) {
-                return AppActivityManager.$r8$lambda$iqFmnPQ6p2KGmbNVaVR9vl0EL2Q((ActivityManager.RunningTaskInfo) obj);
-            }
+        return (ImmutableSet) list.stream().filter(obj -> ((ActivityManager.RunningTaskInfo) obj).topActivity != null).map(objValue -> {
+            String packageName = ((ActivityManager.RunningTaskInfo) objValue).topActivity.getPackageName();
+            Log.v("AppActivityManager", packageName + " has a topActivity in a recent task");
+            return packageName;
         }).collect(ImmutableCollectors.toImmutableSet());
-    }
-
-    public static /* synthetic */ boolean m214$r8$lambda$f5CvvrReIGsBIXflJsYuIcOGiA(ActivityManager.RunningTaskInfo runningTaskInfo) {
-        return runningTaskInfo.topActivity != null;
-    }
-
-    public static /* synthetic */ String $r8$lambda$iqFmnPQ6p2KGmbNVaVR9vl0EL2Q(ActivityManager.RunningTaskInfo runningTaskInfo) {
-        String packageName = runningTaskInfo.topActivity.getPackageName();
-        Log.v("AppActivityManager", packageName + " has a topActivity in a recent task");
-        return packageName;
     }
 
     private ImmutableSet getPackagesWithOpenChromeCustomTabs(List list) {
@@ -164,32 +109,11 @@ public final class AppActivityManager {
             Log.d("AppActivityManager", "Couldn't get running tasks");
             return ImmutableSet.of();
         }
-        return (ImmutableSet) list.stream().filter(new java.util.function.Predicate() { // from class: com.google.android.flipendo.appactivity.AppActivityManager$$ExternalSyntheticLambda6
-            @Override // java.util.function.Predicate
-            public final boolean test(Object obj) {
-                return "org.chromium.chrome.browser.customtabs.CustomTabActivity".equals(((ActivityManager.RunningTaskInfo) obj).topActivity.getClassName());
-            }
-        }).filter(new java.util.function.Predicate() { // from class: com.google.android.flipendo.appactivity.AppActivityManager$$ExternalSyntheticLambda7
-            @Override // java.util.function.Predicate
-            public final boolean test(Object obj) {
-                return AppActivityManager.$r8$lambda$IIfK_gbBfeTKrLqh4d6CddK7av0((ActivityManager.RunningTaskInfo) obj);
-            }
-        }).map(new Function() { // from class: com.google.android.flipendo.appactivity.AppActivityManager$$ExternalSyntheticLambda8
-            @Override // java.util.function.Function
-            public final Object apply(Object obj) {
-                return AppActivityManager.$r8$lambda$h02Es4NHrCpz9G3PwmDSMXj3lyI((ActivityManager.RunningTaskInfo) obj);
-            }
+        return (ImmutableSet) list.stream().filter(obj -> "org.chromium.chrome.browser.customtabs.CustomTabActivity".equals(((ActivityManager.RunningTaskInfo) obj).topActivity.getClassName())).filter(objValue -> ((ActivityManager.RunningTaskInfo) objValue).baseActivity != null).map(objValue -> {
+            String packageName = ((ActivityManager.RunningTaskInfo) objValue).baseActivity.getPackageName();
+            Log.v("AppActivityManager", packageName + " started a recent task with a Chrome Custom Tab topActivity");
+            return packageName;
         }).collect(ImmutableCollectors.toImmutableSet());
-    }
-
-    public static /* synthetic */ boolean $r8$lambda$IIfK_gbBfeTKrLqh4d6CddK7av0(ActivityManager.RunningTaskInfo runningTaskInfo) {
-        return runningTaskInfo.baseActivity != null;
-    }
-
-    public static /* synthetic */ String $r8$lambda$h02Es4NHrCpz9G3PwmDSMXj3lyI(ActivityManager.RunningTaskInfo runningTaskInfo) {
-        String packageName = runningTaskInfo.baseActivity.getPackageName();
-        Log.v("AppActivityManager", packageName + " started a recent task with a Chrome Custom Tab topActivity");
-        return packageName;
     }
 
     public void killBackgroundProcesses(String str) {
@@ -200,7 +124,6 @@ public final class AppActivityManager {
         this.mUserToForegroundPackages = null;
         this.mUserToRunningTasks = null;
     }
-
 
     public static boolean isForegroundPackagesImportant(ActivityManager.RunningAppProcessInfo runningAppProcessInfo) {
         int i;

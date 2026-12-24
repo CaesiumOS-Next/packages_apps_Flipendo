@@ -22,7 +22,6 @@ import java.util.List;
 import java.util.Locale;
 import java.util.function.Consumer;
 
-
 public abstract class HistoricalLogUtil {
     public static final String DEFAULT_FILE_NAME = "historical_logs";
     static final int MAX_ENTRIES = 20;
@@ -149,12 +148,7 @@ public abstract class HistoricalLogUtil {
         if (logEntryList.isEmpty()) {
             printWriter.println("   No past logs.");
         } else {
-            logEntryList.forEach(new Consumer() { // from class: com.google.android.flipendo.bugreport.HistoricalLogUtil$$ExternalSyntheticLambda0
-                @Override // java.util.function.Consumer
-                public final void accept(Object obj) {
-                    printWriter.println(HistoricalLogUtil.toString((HistoricalLogEntry) obj));
-                }
-            });
+            logEntryList.forEach(obj -> printWriter.println(HistoricalLogUtil.toString((HistoricalLogEntry) obj)));
         }
         printWriter.println("\tIntents:");
         printEvent(sharedPreferences, printWriter, "android.intent.action.BOOT_COMPLETED");

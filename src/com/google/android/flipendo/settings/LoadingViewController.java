@@ -4,17 +4,11 @@ import android.os.Handler;
 import android.os.Looper;
 import android.view.View;
 
-
 class LoadingViewController {
     private final View mContentView;
     private final View mLoadingView;
     private final Handler mMainHandler = new Handler(Looper.getMainLooper());
-    private final Runnable mShowLoadingContainerRunnable = new Runnable() { // from class: com.google.android.flipendo.settings.LoadingViewController$$ExternalSyntheticLambda0
-        @Override // java.lang.Runnable
-        public final void run() {
-            LoadingViewController.this.showLoadingView();
-        }
-    };
+    private final Runnable mShowLoadingContainerRunnable = () -> LoadingViewController.this.showLoadingView();
 
     LoadingViewController(View view, View view2) {
         this.mLoadingView = view;
