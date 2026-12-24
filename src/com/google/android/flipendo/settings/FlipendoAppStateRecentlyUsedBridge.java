@@ -143,12 +143,12 @@ class FlipendoAppStateRecentlyUsedBridge extends FlipendoAppStateBaseBridge {
         allApps.stream().filter(new Predicate() { // from class: com.google.android.flipendo.settings.FlipendoAppStateRecentlyUsedBridge$$ExternalSyntheticLambda5
             @Override // java.util.function.Predicate
             public final boolean test(Object obj) {
-                return this.f$0.lambda$loadAllExtraInfo$0((ApplicationsState.AppEntry) obj);
+                return FlipendoAppStateRecentlyUsedBridge.this.lambda$loadAllExtraInfo$0((ApplicationsState.AppEntry) obj);
             }
         }).forEach(new Consumer() { // from class: com.google.android.flipendo.settings.FlipendoAppStateRecentlyUsedBridge$$ExternalSyntheticLambda6
             @Override // java.util.function.Consumer
             public final void accept(Object obj) {
-                this.f$0.lambda$loadAllExtraInfo$1(usageEvents, (ApplicationsState.AppEntry) obj);
+                FlipendoAppStateRecentlyUsedBridge.this.lambda$loadAllExtraInfo$1(usageEvents, (ApplicationsState.AppEntry) obj);
             }
         });
     }
@@ -246,7 +246,7 @@ class FlipendoAppStateRecentlyUsedBridge extends FlipendoAppStateBaseBridge {
                     }).forEach(new Consumer() { // from class: com.google.android.flipendo.settings.FlipendoAppStateRecentlyUsedBridge$$ExternalSyntheticLambda1
                         @Override // java.util.function.Consumer
                         public final void accept(Object obj) {
-                            this.f$0.lambda$getUsageEvents$3(arrayMap, iIntValue, (BatteryUsageData) obj);
+                            FlipendoAppStateRecentlyUsedBridge.this.lambda$getUsageEvents$3(arrayMap, iIntValue, (BatteryUsageData) obj);
                         }
                     });
                 }
@@ -351,7 +351,7 @@ class FlipendoAppStateRecentlyUsedBridge extends FlipendoAppStateBaseBridge {
             return new Preference.OnPreferenceClickListener() { // from class: com.google.android.flipendo.settings.FlipendoAppStateRecentlyUsedBridge$$ExternalSyntheticLambda4
                 @Override // androidx.preference.Preference.OnPreferenceClickListener
                 public final boolean onPreferenceClick(Preference preference) {
-                    return this.f$0.lambda$getOnPreferenceClickListener$8(appEntry, allowedListAppPreference, i, preference);
+                    return FlipendoAppStateRecentlyUsedBridge.this.lambda$getOnPreferenceClickListener$8(appEntry, allowedListAppPreference, i, preference);
                 }
             };
         }

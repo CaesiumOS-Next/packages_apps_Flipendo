@@ -24,7 +24,7 @@ public final class BootCompletedBroadcastReceiver extends BroadcastReceiver {
         Log.v("BootCompletedBR", "Received android.intent.action.BOOT_COMPLETED");
         HistoricalLogUtil.logIntent(context, intent);
         SettingsInjector.tryToUpdateSettingsInjection(context);
-        BatterySaverManager.getInstance(context).ifPresent(new BootCompletedBroadcastReceiver$$ExternalSyntheticLambda0());
+        BatterySaverManager.getInstance(context).ifPresent(manager -> ((BatterySaverManager) manager).removeAskSavingModeIfNeeded());
         if (BatteryUtils.isAdditionalProfile(context)) {
             Log.v("BootCompletedBR", "Triggered inside an additional profile, no-op ... ");
             return;

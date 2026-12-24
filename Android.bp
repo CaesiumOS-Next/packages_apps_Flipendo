@@ -1,0 +1,25 @@
+android_app {
+    name: "Flipendo",
+    srcs: ["src/**/*.java"],
+    resource_dirs: ["res"],
+    manifest: "AndroidManifest.xml",
+    platform_apis: true,
+    certificate: "platform",
+    privileged: true,
+    system_ext_specific: true,
+    static_libs: [
+        "SettingsLib",
+        "setupcompat",
+        "setupdesign",
+        "androidx.activity_activity",
+        "androidx.core_core",
+        "androidx.fragment_fragment",
+        "androidx.preference_preference",
+        "androidx.recyclerview_recyclerview",
+        "guava",
+        "libprotobuf-java-lite",
+    ],
+    optimize: {
+        enabled: false,
+    },
+}

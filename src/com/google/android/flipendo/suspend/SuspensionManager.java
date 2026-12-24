@@ -114,31 +114,12 @@ public final class SuspensionManager {
     public void recoverSuspendAppsFromTerminatorMode() {
         ImmutableSet terminatorModePackagesToSuspend = this.mAppListFetcher.getTerminatorModePackagesToSuspend();
         final ImmutableSet allPackagesToSuspend = this.mAppListFetcher.getAllPackagesToSuspend();
-        Set set = (Set) terminatorModePackagesToSuspend.stream().filter(new Predicate() { // from class: com.google.android.flipendo.suspend.SuspensionManager$$ExternalSyntheticLambda10
-            @Override // java.util.function.Predicate
-            public final boolean test(Object obj) {
-                return SuspensionManager.m238$r8$lambda$soc9j3yLR0T3Y8lTe4DeCgu2G4(allPackagesToSuspend, (String) obj);
-            }
-        }).collect(Collectors.toSet());
+        Set set = (Set) terminatorModePackagesToSuspend.stream().filter((obj) -> !allPackagesToSuspend.contains((String) obj)).collect(Collectors.toSet());
         if (set.isEmpty()) {
             return;
         }
-        unsuspend(this.mContext, (String[]) set.toArray(new IntFunction() { // from class: com.google.android.flipendo.suspend.SuspensionManager$$ExternalSyntheticLambda11
-            @Override // java.util.function.IntFunction
-            public final Object apply(int i) {
-                return SuspensionManager.m237$r8$lambda$ccc756lvxhxiXHvCNI2BRNeUF4(i);
-            }
-        }), false);
+        unsuspend(this.mContext, (String[]) set.toArray((i) -> new String[i]), false);
     }
-
-    public static /* synthetic */ boolean m238$r8$lambda$soc9j3yLR0T3Y8lTe4DeCgu2G4(Set set, String str) {
-        return !set.contains(str);
-    }
-
-    public static /* synthetic */ String[] m237$r8$lambda$ccc756lvxhxiXHvCNI2BRNeUF4(int i) {
-        return new String[i];
-    }
-
     public void suspend(String str) {
         suspend(str, true, false);
     }
@@ -172,17 +153,13 @@ public final class SuspensionManager {
         final ImmutableSet foregroundPackages = this.mAppActivityManager.getForegroundPackages();
         Log.d("SuspensionManager", "packagesWithProcessInForeground = " + foregroundPackages);
         final ArrayList arrayList = new ArrayList();
-        String[] strArr = (String[]) set.stream().filter(new Predicate() { // from class: com.google.android.flipendo.suspend.SuspensionManager$$ExternalSyntheticLambda2
-            @Override // java.util.function.Predicate
-            public final boolean test(Object obj) {
-                return SuspensionManager.$r8$lambda$LpeIXRAkjumWb4x6PWu9Qz7IYc0(z, foregroundPackages, arrayList, (String) obj);
+        String[] strArr = (String[]) set.stream().filter((obj) -> {
+            boolean z2 = z || !foregroundPackages.contains((String) obj);
+            if (!z2) {
+            arrayList.add((String) obj);
             }
-        }).toArray(new IntFunction() { // from class: com.google.android.flipendo.suspend.SuspensionManager$$ExternalSyntheticLambda3
-            @Override // java.util.function.IntFunction
-            public final Object apply(int i) {
-                return SuspensionManager.$r8$lambda$Yf9Er9m3RPWKX4x9czZUKwR_YDo(i);
-            }
-        });
+            return z2;
+        }).toArray((i) -> new String[i]);
         Log.d("SuspensionManager", "Suspending apps ...");
         LogUtils.logLongMessage(3, "SuspensionManager", Arrays.toString(strArr));
         String[] packagesSuspended = this.mPackageManager.setPackagesSuspended(strArr, true, null, null, getSuspendDialogInfo());
@@ -207,26 +184,8 @@ public final class SuspensionManager {
                 arrayList.removeAll(immutableListCopyOf);
             }
         }
-        arrayList.forEach(new Consumer() { // from class: com.google.android.flipendo.suspend.SuspensionManager$$ExternalSyntheticLambda4
-            @Override // java.util.function.Consumer
-            public final void accept(Object obj) {
-                this.f$0.lambda$suspend$4((String) obj);
-            }
-        });
+        arrayList.forEach((obj) -> SuspensionManager.this.lambda$suspend$4((String) obj));
     }
-
-    public static /* synthetic */ boolean $r8$lambda$LpeIXRAkjumWb4x6PWu9Qz7IYc0(boolean z, ImmutableSet immutableSet, List list, String str) {
-        boolean z2 = z || !immutableSet.contains(str);
-        if (!z2) {
-            list.add(str);
-        }
-        return z2;
-    }
-
-    public static /* synthetic */ String[] $r8$lambda$Yf9Er9m3RPWKX4x9czZUKwR_YDo(int i) {
-        return new String[i];
-    }
-
 
     public /* synthetic */ void lambda$suspend$4(String str) {
         getInstance(this.mContext).keepAppUnpaused(str);
@@ -246,17 +205,7 @@ public final class SuspensionManager {
         HistoricalLogUtil.logSuspendState(this.mContext, true);
         final ImmutableSet foregroundPackages = this.mAppActivityManager.getForegroundPackages(managedProfile.getIdentifier());
         Log.d("SuspensionManager", "packagesWithProcessInForegroundForWork = " + foregroundPackages);
-        String[] strArr = (String[]) set.stream().filter(new Predicate() { // from class: com.google.android.flipendo.suspend.SuspensionManager$$ExternalSyntheticLambda0
-            @Override // java.util.function.Predicate
-            public final boolean test(Object obj) {
-                return SuspensionManager.$r8$lambda$RedEgSq5CAiFOn20LGdzpzqOKv8(z, foregroundPackages, (String) obj);
-            }
-        }).toArray(new IntFunction() { // from class: com.google.android.flipendo.suspend.SuspensionManager$$ExternalSyntheticLambda1
-            @Override // java.util.function.IntFunction
-            public final Object apply(int i) {
-                return SuspensionManager.$r8$lambda$sI1un6jNa_lz7e4DpEDDYUKtftg(i);
-            }
-        });
+        String[] strArr = (String[]) set.stream().filter((obj) -> z || !foregroundPackages.contains((String) obj)).toArray((i) -> new String[i]);
         Log.d("SuspensionManager", "Suspending work apps ...");
         LogUtils.logLongMessage(3, "SuspensionManager", Arrays.toString(strArr));
         String[] packagesSuspended = getContextAsUser(managedProfile.getIdentifier()).getPackageManager().setPackagesSuspended(strArr, true, null, null, getSuspendDialogInfo());
@@ -266,15 +215,6 @@ public final class SuspensionManager {
         }
         this.mAppActivityManager.resetForegroundPackagesMaps();
     }
-
-    public static /* synthetic */ boolean $r8$lambda$RedEgSq5CAiFOn20LGdzpzqOKv8(boolean z, ImmutableSet immutableSet, String str) {
-        return z || !immutableSet.contains(str);
-    }
-
-    public static /* synthetic */ String[] $r8$lambda$sI1un6jNa_lz7e4DpEDDYUKtftg(int i) {
-        return new String[i];
-    }
-
     public void unsuspendAllApps(Context context) {
         boolean zIsUserUnlocked = ((UserManager) context.getSystemService(UserManager.class)).isUserUnlocked();
         boolean z = !zIsUserUnlocked;
@@ -478,7 +418,7 @@ public final class SuspensionManager {
             updateCleanupTimer();
             return;
         }
-        if (this.mClock.elapsedRealtime() < Math.max(((Long) immutableMapCopyOf.values().stream().max(new SuspensionManager$$ExternalSyntheticLambda8()).orElse(0L)).longValue(), ((Long) getWorkProfilePauseTimestamp().orElse(0L)).longValue())) {
+        if (this.mClock.elapsedRealtime() < Math.max(((Long) immutableMapCopyOf.values().stream().max((a, b) -> ((Long) a).compareTo((Long) b)).orElse(0L)).longValue(), ((Long) getWorkProfilePauseTimestamp().orElse(0L)).longValue())) {
             Log.w("SuspensionManager", "cleanUpMissedResuspensionTriggers triggered early.");
             updateCleanupTimer();
             return;
@@ -490,12 +430,7 @@ public final class SuspensionManager {
         while (it.hasNext()) {
             suspend((String) it.next());
         }
-        getWorkProfilePauseTimestamp().ifPresent(new Consumer() { // from class: com.google.android.flipendo.suspend.SuspensionManager$$ExternalSyntheticLambda9
-            @Override // java.util.function.Consumer
-            public final void accept(Object obj) {
-                this.f$0.lambda$cleanUpMissedResuspensionTriggers$7((Long) obj);
-            }
-        });
+        getWorkProfilePauseTimestamp().ifPresent((obj) -> SuspensionManager.this.lambda$cleanUpMissedResuspensionTriggers$7((Long) obj));
         cancelWorkProfilePause();
     }
 
@@ -541,18 +476,13 @@ public final class SuspensionManager {
     private void updateCleanupTimer() {
         Log.i("SuspensionManager", "updateCleanupTimer");
         final HashSet hashSet = new HashSet(this.mInternalStateController.getAllResuspendTimestamps().values());
-        getWorkProfilePauseTimestamp().ifPresent(new Consumer() { // from class: com.google.android.flipendo.suspend.SuspensionManager$$ExternalSyntheticLambda7
-            @Override // java.util.function.Consumer
-            public final void accept(Object obj) {
-                hashSet.add((Long) obj);
-            }
-        });
+        getWorkProfilePauseTimestamp().ifPresent((obj) -> hashSet.add((Long) obj));
         if (hashSet.isEmpty()) {
             Log.i("SuspensionManager", "cancelling cleanup timer");
             cancelCleanupTimer();
             return;
         }
-        long jLongValue = ((Long) hashSet.stream().max(new SuspensionManager$$ExternalSyntheticLambda8()).get()).longValue() + CLEANUP_DELAY.toMillis();
+        long jLongValue = ((Long) hashSet.stream().max((a, b) -> ((Long) a).compareTo((Long) b)).get()).longValue() + CLEANUP_DELAY.toMillis();
         Log.i("SuspensionManager", "setting cleanup timer for " + jLongValue);
         this.mAlarmManager.setExactAndAllowWhileIdle(3, jLongValue, getCleanupIntent());
     }
@@ -642,23 +572,8 @@ public final class SuspensionManager {
     }
 
     private static String[] getInstalledApplications(Context context) {
-        return (String[]) context.getPackageManager().getInstalledApplications(0).stream().map(new Function() { // from class: com.google.android.flipendo.suspend.SuspensionManager$$ExternalSyntheticLambda5
-            @Override // java.util.function.Function
-            public final Object apply(Object obj) {
-                return ((ApplicationInfo) obj).packageName;
-            }
-        }).toArray(new IntFunction() { // from class: com.google.android.flipendo.suspend.SuspensionManager$$ExternalSyntheticLambda6
-            @Override // java.util.function.IntFunction
-            public final Object apply(int i) {
-                return SuspensionManager.m236$r8$lambda$ZghmJ6mKT2mnmIEfluXKwTfG7g(i);
-            }
-        });
+        return (String[]) context.getPackageManager().getInstalledApplications(0).stream().map((obj) -> ((ApplicationInfo) obj).packageName).toArray((i) -> new String[i]);
     }
-
-    public static /* synthetic */ String[] m236$r8$lambda$ZghmJ6mKT2mnmIEfluXKwTfG7g(int i) {
-        return new String[i];
-    }
-
     private Context getContextAsUser(int i) {
         Context context = (Context) this.mUserToContextMap.get(Integer.valueOf(i));
         if (context != null) {

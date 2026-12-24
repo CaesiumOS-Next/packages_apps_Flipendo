@@ -63,14 +63,14 @@ public final class AppListFetcher {
         return (ImmutableSet) getInstalledApplications(this.mContext).stream().filter(new Predicate() { // from class: com.google.android.flipendo.suspend.AppListFetcher$$ExternalSyntheticLambda0
             @Override // java.util.function.Predicate
             public final boolean test(Object obj) {
-                return this.f$0.lambda$getAllPackagesToSuspend$0((ApplicationInfo) obj);
+                return AppListFetcher.this.lambda$getAllPackagesToSuspend$0((ApplicationInfo) obj);
             }
         }).map(new Function() { // from class: com.google.android.flipendo.suspend.AppListFetcher$$ExternalSyntheticLambda1
             @Override // java.util.function.Function
             public final Object apply(Object obj) {
                 return ((ApplicationInfo) obj).packageName;
             }
-        }).filter(new AppListFetcher$$ExternalSyntheticLambda2(this)).filter(new Predicate() { // from class: com.google.android.flipendo.suspend.AppListFetcher$$ExternalSyntheticLambda3
+        }).filter(obj -> shouldSuspendPackage((String) obj)).filter(new Predicate() { // from class: com.google.android.flipendo.suspend.AppListFetcher$$ExternalSyntheticLambda3
             @Override // java.util.function.Predicate
             public final boolean test(Object obj) {
                 return AppListFetcher.$r8$lambda$SxONlly2Cr2f9KH7IsYkpDlpP70(a11yPackageNames, (String) obj);
@@ -92,7 +92,7 @@ public final class AppListFetcher {
         return (ImmutableSet) getInstalledApplications(this.mContext).stream().filter(new Predicate() { // from class: com.google.android.flipendo.suspend.AppListFetcher$$ExternalSyntheticLambda4
             @Override // java.util.function.Predicate
             public final boolean test(Object obj) {
-                return this.f$0.lambda$getTerminatorModePackagesToSuspend$3((ApplicationInfo) obj);
+                return AppListFetcher.this.lambda$getTerminatorModePackagesToSuspend$3((ApplicationInfo) obj);
             }
         }).map(new Function() { // from class: com.google.android.flipendo.suspend.AppListFetcher$$ExternalSyntheticLambda5
             @Override // java.util.function.Function
@@ -102,7 +102,7 @@ public final class AppListFetcher {
         }).filter(new Predicate() { // from class: com.google.android.flipendo.suspend.AppListFetcher$$ExternalSyntheticLambda6
             @Override // java.util.function.Predicate
             public final boolean test(Object obj) {
-                return this.f$0.lambda$getTerminatorModePackagesToSuspend$5((String) obj);
+                return AppListFetcher.this.lambda$getTerminatorModePackagesToSuspend$5((String) obj);
             }
         }).filter(new Predicate() { // from class: com.google.android.flipendo.suspend.AppListFetcher$$ExternalSyntheticLambda7
             @Override // java.util.function.Predicate
@@ -143,12 +143,12 @@ public final class AppListFetcher {
             public final Object apply(Object obj) {
                 return AppListFetcher.getKey(workProfileUserId, ((ApplicationInfo) obj).packageName);
             }
-        }).filter(new AppListFetcher$$ExternalSyntheticLambda2(this)).map(new Function() { // from class: com.google.android.flipendo.suspend.AppListFetcher$$ExternalSyntheticLambda10
+        }).filter(obj -> shouldSuspendPackage((String) obj)).map(new Function() { // from class: com.google.android.flipendo.suspend.AppListFetcher$$ExternalSyntheticLambda10
             @Override // java.util.function.Function
             public final Object apply(Object obj) {
                 return AllowedAppsUtils.getPackageName((String) obj);
             }
-        }).collect(Collectors.toCollection(new AllowedAppListManager$$ExternalSyntheticLambda1()));
+        }).collect(Collectors.toCollection(() -> new ArraySet()));
     }
 
     public static /* synthetic */ boolean $r8$lambda$Jwtga0njAvn0lrfOLPcs7yxgDTQ(PackageManager packageManager, ApplicationInfo applicationInfo) {

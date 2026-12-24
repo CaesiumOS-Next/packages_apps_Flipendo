@@ -86,7 +86,7 @@ public final class AllowedAppListManager {
             public final Object apply(Object obj) {
                 return AllowedAppListManager.getKey(i, ((ApplicationInfo) obj).packageName);
             }
-        }).collect(Collectors.toCollection(new AllowedAppListManager$$ExternalSyntheticLambda1()));
+        }).collect(Collectors.toCollection(() -> new ArraySet()));
     }
 
 

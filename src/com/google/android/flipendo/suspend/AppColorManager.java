@@ -74,7 +74,7 @@ public final class AppColorManager {
         this.mHandler.postDelayed(new Runnable() { // from class: com.google.android.flipendo.suspend.AppColorManager$$ExternalSyntheticLambda0
             @Override // java.lang.Runnable
             public final void run() {
-                this.f$0.lambda$unsetAppGrayscale$0(str);
+                AppColorManager.this.lambda$unsetAppGrayscale$0(str);
             }
         }, (long) i);
     }

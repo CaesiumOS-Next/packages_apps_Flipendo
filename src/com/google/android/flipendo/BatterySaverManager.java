@@ -89,7 +89,7 @@ public final class BatterySaverManager {
         return Futures.submitAsync(new AsyncCallable() { // from class: com.google.android.flipendo.BatterySaverManager$$ExternalSyntheticLambda1
             @Override // com.google.common.util.concurrent.AsyncCallable
             public final ListenableFuture call() {
-                return this.f$0.lambda$updateState$0(jElapsedRealtime, str, z);
+                return BatterySaverManager.this.lambda$updateState$0(jElapsedRealtime, str, z);
             }
         }, sSequentialExecutor);
     }
@@ -153,7 +153,7 @@ public final class BatterySaverManager {
         sSequentialExecutor.execute(new Runnable() { // from class: com.google.android.flipendo.BatterySaverManager$$ExternalSyntheticLambda0
             @Override // java.lang.Runnable
             public final void run() {
-                this.f$0.lambda$recoverFlipendo$1(str, jElapsedRealtime);
+                BatterySaverManager.this.lambda$recoverFlipendo$1(str, jElapsedRealtime);
             }
         });
     }

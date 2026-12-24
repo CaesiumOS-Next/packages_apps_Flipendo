@@ -717,4 +717,18 @@
     <string name="tv_bluetooth_battery_level_untethered_left">Left %1$s</string>
     <string name="tv_bluetooth_battery_level_untethered_right">Right %1$s</string>
     <string name="unknown">Unknown</string>
+    <string name="shared_pref_historical_log_directboot_key">directboot_key</string>
+    <string name="shared_pref_historical_log_logs_key">logs_key</string>
+    <string name="shared_pref_internal_state_promo_count_key">promo_shown_count_key</string>
+    <string name="shared_pref_internal_state_state_key">state_key</string>
+    <string name="shared_pref_lever_work_profile_key">shared_pref_lever_work_profile_key</string>
+    <string name="shared_pref_resuspend_state_resuspend_warning_posted_key_prefix">warning_posted_</string>
+    <string name="shared_pref_resuspend_state_work_profile_pause_timestamp_key">work_profile_warning_pause_timestamp_key</string>
+    <string name="shared_pref_resuspend_state_work_profile_warning_posted_key">work_profile_warning_posted_key</string>
+    <string name="terminator_enabled_key">terminator_enabled_key</string>
+    <string name="terminator_request_key">terminator_request_key</string>
+    <string name="work_profile_back_on_notification_text">Your work profile was paused. Tap to turn on.</string>
+    <string name="work_profile_back_on_notification_title">Turn your work profile back on</string>
+    <string name="work_profile_entry_title">Work profile</string>
+    <string name="work_profile_key">work_profile_key</string>
 </resources>

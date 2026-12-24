@@ -12,7 +12,7 @@ class LoadingViewController {
     private final Runnable mShowLoadingContainerRunnable = new Runnable() { // from class: com.google.android.flipendo.settings.LoadingViewController$$ExternalSyntheticLambda0
         @Override // java.lang.Runnable
         public final void run() {
-            this.f$0.showLoadingView();
+            LoadingViewController.this.showLoadingView();
         }
     };
 

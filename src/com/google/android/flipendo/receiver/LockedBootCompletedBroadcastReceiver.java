@@ -23,7 +23,7 @@ public final class LockedBootCompletedBroadcastReceiver extends BroadcastReceive
         }
         Log.v("LockedBootComplete", "Received: " + intent);
         SettingsInjector.tryToUpdateSettingsInjection(context);
-        BatterySaverManager.getInstance(context).ifPresent(new BootCompletedBroadcastReceiver$$ExternalSyntheticLambda0());
+        BatterySaverManager.getInstance(context).ifPresent(manager -> ((BatterySaverManager) manager).removeAskSavingModeIfNeeded());
         if (BatteryUtils.isAdditionalProfile(context)) {
             Log.v("LockedBootComplete", "Triggered inside an additional profile, no-op ... ");
             return;

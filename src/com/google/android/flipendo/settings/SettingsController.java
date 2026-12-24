@@ -6,7 +6,6 @@ import android.util.Log;
 import com.google.android.flipendo.BatterySaverManager;
 import com.google.android.flipendo.R;
 import com.google.android.flipendo.backup.BackupManagerWrapper;
-import com.google.android.flipendo.receiver.BootCompletedBroadcastReceiver$$ExternalSyntheticLambda0;
 import com.google.android.flipendo.utils.DeviceConfigUtils;
 
 
@@ -45,7 +44,7 @@ public final class SettingsController {
         sharedPreferences.registerOnSharedPreferenceChangeListener(new SharedPreferences.OnSharedPreferenceChangeListener() { // from class: com.google.android.flipendo.settings.SettingsController$$ExternalSyntheticLambda0
             @Override // android.content.SharedPreferences.OnSharedPreferenceChangeListener
             public final void onSharedPreferenceChanged(SharedPreferences sharedPreferences2, String str) {
-                this.f$0.lambda$new$0(sharedPreferences2, str);
+                SettingsController.this.lambda$new$0(sharedPreferences2, str);
             }
         });
     }
@@ -112,7 +111,7 @@ public final class SettingsController {
         SavingsMode savingsMode4 = SavingsMode.ASK;
         editorPutBoolean2.putBoolean(savingsMode4.getKeyString(this.mContext), savingsMode.equals(savingsMode4)).apply();
         if (savingsMode.equals(savingsMode4)) {
-            BatterySaverManager.getInstance(this.mContext).ifPresent(new BootCompletedBroadcastReceiver$$ExternalSyntheticLambda0());
+            BatterySaverManager.getInstance(this.mContext).ifPresent(manager -> ((BatterySaverManager) manager).removeAskSavingModeIfNeeded());
         }
     }
 

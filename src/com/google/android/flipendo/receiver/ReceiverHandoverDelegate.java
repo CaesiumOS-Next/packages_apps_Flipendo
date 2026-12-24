@@ -47,7 +47,7 @@ public final class ReceiverHandoverDelegate {
         this.mScheduledFuture = this.mExecutor.schedule(new Runnable() { // from class: com.google.android.flipendo.receiver.ReceiverHandoverDelegate$$ExternalSyntheticLambda0
             @Override // java.lang.Runnable
             public final void run() {
-                this.f$0.lambda$onReceive$0(context);
+                ReceiverHandoverDelegate.this.lambda$onReceive$0(context);
             }
         }, DELAY_TO_STARTING_SERVICE.getSeconds(), TimeUnit.SECONDS);
     }

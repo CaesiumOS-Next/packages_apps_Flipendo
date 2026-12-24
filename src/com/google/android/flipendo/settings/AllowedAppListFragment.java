@@ -297,7 +297,7 @@ public class AllowedAppListFragment extends SettingsBasePreferenceFragment imple
             ThreadUtils.postOnBackgroundThread(new Runnable() { // from class: com.google.android.flipendo.settings.AllowedAppListFragment$$ExternalSyntheticLambda0
                 @Override // java.lang.Runnable
                 public final void run() {
-                    this.f$0.lambda$rebuild$0();
+                    AllowedAppListFragment.this.lambda$rebuild$0();
                 }
             });
         }

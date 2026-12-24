@@ -76,7 +76,7 @@ public class ExtremeBatterySaverOnboardingActivity extends FragmentActivity {
         return new FooterButton.Builder(getApplicationContext()).setText(getString(R.string.onboarding_dialog_button_enable)).setListener(new View.OnClickListener() { // from class: com.google.android.flipendo.onboarding.ExtremeBatterySaverOnboardingActivity$$ExternalSyntheticLambda1
             @Override // android.view.View.OnClickListener
             public final void onClick(View view) {
-                this.f$0.onPrimaryButtonClick(view);
+                ExtremeBatterySaverOnboardingActivity.this.onPrimaryButtonClick(view);
             }
         }).setButtonType(4).build();
     }
@@ -86,7 +86,7 @@ public class ExtremeBatterySaverOnboardingActivity extends FragmentActivity {
         AsyncTask.execute(new Runnable() { // from class: com.google.android.flipendo.onboarding.ExtremeBatterySaverOnboardingActivity$$ExternalSyntheticLambda2
             @Override // java.lang.Runnable
             public final void run() {
-                this.f$0.lambda$onPrimaryButtonClick$1();
+                ExtremeBatterySaverOnboardingActivity.this.lambda$onPrimaryButtonClick$1();
             }
         });
         finish();
@@ -115,7 +115,7 @@ public class ExtremeBatterySaverOnboardingActivity extends FragmentActivity {
         ((FooterBarMixin) glifPreferenceLayout.getMixin(FooterBarMixin.class)).setSecondaryButton(new FooterButton.Builder(getApplicationContext()).setText(getString(R.string.onboarding_dialog_button_back)).setListener(new View.OnClickListener() { // from class: com.google.android.flipendo.onboarding.ExtremeBatterySaverOnboardingActivity$$ExternalSyntheticLambda0
             @Override // android.view.View.OnClickListener
             public final void onClick(View view) {
-                this.f$0.lambda$setUpActionButton$2(view);
+                ExtremeBatterySaverOnboardingActivity.this.lambda$setUpActionButton$2(view);
             }
         }).setButtonType(2).build());
     }

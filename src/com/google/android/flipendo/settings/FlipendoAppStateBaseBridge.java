@@ -135,7 +135,7 @@ abstract class FlipendoAppStateBaseBridge implements ApplicationsState.Callbacks
                 }).forEach(new Consumer() { // from class: com.google.android.flipendo.settings.FlipendoAppStateBaseBridge$BackgroundHandler$$ExternalSyntheticLambda1
                     @Override // java.util.function.Consumer
                     public final void accept(Object obj) {
-                        this.f$0.lambda$handleMessage$1(str, i2, (ApplicationsState.AppEntry) obj);
+                        FlipendoAppStateBaseBridge.this.lambda$handleMessage$1(str, i2, (ApplicationsState.AppEntry) obj);
                     }
                 });
                 FlipendoAppStateBaseBridge.this.mMainHandler.sendEmptyMessage(1);

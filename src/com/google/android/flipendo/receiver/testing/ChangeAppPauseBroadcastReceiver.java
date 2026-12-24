@@ -5,10 +5,8 @@ import android.content.Context;
 import android.content.Intent;
 import android.os.Build;
 import android.util.Log;
-import com.airbnb.lottie.parser.JsonUtils$$ExternalSyntheticBUOutline0;
 import com.google.android.flipendo.suspend.SuspensionManager;
 import java.util.Locale;
-import okio.Buffer$$ExternalSyntheticBUOutline3;
 
 
 public final class ChangeAppPauseBroadcastReceiver extends BroadcastReceiver {
@@ -24,12 +22,10 @@ public final class ChangeAppPauseBroadcastReceiver extends BroadcastReceiver {
             return;
         }
         if (!ACTION_PAUSE.equals(intent.getAction()) && !ACTION_UNPAUSE.equals(intent.getAction())) {
-            JsonUtils$$ExternalSyntheticBUOutline0.m("Unknown action ", intent.getAction());
-            return;
+            throw new IllegalArgumentException("Unknown action " + intent.getAction());
         }
         if (intent.getStringExtra(EXTRA_PACKAGE_NAME) == null) {
-            Buffer$$ExternalSyntheticBUOutline3.m("No package specified");
-            return;
+            throw new IllegalArgumentException("No package specified");
         }
         String stringExtra = intent.getStringExtra(EXTRA_PACKAGE_NAME);
         if (ACTION_PAUSE.equals(intent.getAction())) {
