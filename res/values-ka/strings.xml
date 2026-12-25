@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">იტენება</string>
     <string name="battery_info_status_charging_fast">სწრაფად იტენება</string>
     <string name="battery_info_status_charging_fast_v2">სწრაფი დატენა</string>
-    <string name="battery_info_status_charging_on_hold">დატენვა შეჩერებულია</string>
     <string name="battery_info_status_charging_slow">ნელა იტენება</string>
     <string name="battery_info_status_charging_v2">იტენება</string>
     <string name="battery_info_status_charging_wireless">უსადენოდ დატენა</string>
     <string name="battery_info_status_discharging">არ იტენება</string>
     <string name="battery_info_status_full">დატენილია</string>
     <string name="battery_info_status_full_charged">ბოლომდე დატენილი</string>
-    <string name="battery_info_status_not_charging">დაკავშირებულია, მაგრამ არ იტენება</string>
     <string name="battery_info_status_unknown">უცნობი</string>
     <string name="blob_expires_text">ვადა ეწურება %s-ში</string>
     <string name="blob_id_text">გაზიარებულ მონაცემთა ID: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">ბატარეის უკიდურესი დამზოგის დახმარება</string>
     <string name="education_screen_title">აპების უმეტესობა დაპაუზებულია</string>
     <string name="enable_adb">USB გამართვა</string>
-    <string name="enable_adb_summary">გამართვის რეჟიმი, როდესაც USB შეერთებულია</string>
     <string name="enable_adb_wireless">შეცდომების უსადენო გამართვა</string>
     <string name="enable_adb_wireless_summary">შეცდომების გამართვის რეჟიმი დაკავშირებული Wi-Fi-ის დროს</string>
     <string name="enable_freeform_support">თავისუფალი ფორმის მქონე ფანჯრების ჩართვა</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s — სრულ დატენვამდე დარჩენილია %2$s</string>
     <string name="power_charging_duration_v2">%1$s - სრულად დატენის დრო: %2$s</string>
     <string name="power_charging_future_paused">%1$s – იტენება</string>
-    <string name="power_charging_limited">%1$s – დატენა შეჩერებულია ბატარეის დასაცავად</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s – დატენვა შეჩერებულია ბატარეის დასაცავად</string>
     <string name="power_discharge_by">უნდა იმუშაოს დაახლოებით %1$s (%2$s)-მდე</string>
     <string name="power_discharge_by_enhanced">უნდა იმუშაოს დაახლოებით %1$s, ოხმარების გათვალისწინებით (%2$s)</string>
     <string name="power_discharge_by_only">უნდა იმუშაოს დაახლოებით %1$s-მდე</string>

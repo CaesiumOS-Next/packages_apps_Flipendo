@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">جارٍ الشحن</string>
     <string name="battery_info_status_charging_fast">جارٍ الشحن سريعًا</string>
     <string name="battery_info_status_charging_fast_v2">جارٍ الشحن السريع</string>
-    <string name="battery_info_status_charging_on_hold">الشحن معلَّق</string>
     <string name="battery_info_status_charging_slow">جارٍ الشحن ببطء</string>
     <string name="battery_info_status_charging_v2">جارٍ الشحن</string>
     <string name="battery_info_status_charging_wireless">جارٍ الشحن لاسلكيًا</string>
     <string name="battery_info_status_discharging">لا يتم الشحن</string>
     <string name="battery_info_status_full">مشحونة</string>
     <string name="battery_info_status_full_charged">البطارية مشحونة بالكامل.</string>
-    <string name="battery_info_status_not_charging">الجهاز متصل ولكن لا يتم شحنه</string>
     <string name="battery_info_status_unknown">غير معروف</string>
     <string name="blob_expires_text">تنتهي صلاحيتها في %s.</string>
     <string name="blob_id_text">معرّف البيانات المشتركة: %d</string>
@@ -277,7 +275,6 @@
     <string name="education_screen_label">المساعدة بشأن ميزة \&quot;توفير البطارية العالي\&quot;</string>
     <string name="education_screen_title">تم إيقاف معظم التطبيقات مؤقتًا</string>
     <string name="enable_adb">‏تصحيح أخطاء USB</string>
-    <string name="enable_adb_summary">‏وضع تصحيح الأخطاء عند توصيل USB</string>
     <string name="enable_adb_wireless">تصحيح الأخطاء اللاسلكي</string>
     <string name="enable_adb_wireless_summary">‏بدء تصحيح الأخطاء عند الاتصال بشبكة Wi‑Fi</string>
     <string name="enable_freeform_support">تفعيل النوافذ الحرة</string>
@@ -519,8 +516,6 @@
     <string name="power_charging_duration">‫%1$s - يتبقّى %2$s حتى اكتمال شحن البطارية</string>
     <string name="power_charging_duration_v2">‏‫‎%1$s - سيكتمل الشحن بحلول %2$s</string>
     <string name="power_charging_future_paused">‫%1$s: جارٍ الشحن</string>
-    <string name="power_charging_limited">‫%1$s: الشحن معلَّق لحماية البطارية</string>
-    <string name="power_charging_on_hold_settings_home_page">‫%1$s - الشحن معلَّق لحماية البطارية</string>
     <string name="power_discharge_by">يُفترض أن تكفي طاقة البطارية حتى حوالي الساعة %1$s (%2$s).</string>
     <string name="power_discharge_by_enhanced">يُفترض أن تكفي طاقة البطارية حتى حوالي الساعة %1$s حسب استخدامك (%2$s).</string>
     <string name="power_discharge_by_only">يُفترض أن تكفي طاقة البطارية حتى حوالي الساعة %1$s.</string>

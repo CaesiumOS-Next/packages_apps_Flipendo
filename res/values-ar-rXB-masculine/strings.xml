@@ -28,14 +28,12 @@
     <string name="battery_info_status_charging_dock">(M)‏‮Charging‬‏</string>
     <string name="battery_info_status_charging_fast">(M)‏‮Charging‬‏ ‏‮rapidly‬‏</string>
     <string name="battery_info_status_charging_fast_v2">(M)‏‮Fast‬‏ ‏‮charging‬‏</string>
-    <string name="battery_info_status_charging_on_hold">(M)‏‮Charging‬‏ ‏‮on‬‏ ‏‮hold‬‏</string>
     <string name="battery_info_status_charging_slow">(M)‏‮Charging‬‏ ‏‮slowly‬‏</string>
     <string name="battery_info_status_charging_v2">(M)‏‮Charging‬‏</string>
     <string name="battery_info_status_charging_wireless">(M)‏‮Charging‬‏ ‏‮wirelessly‬‏</string>
     <string name="battery_info_status_discharging">(M)‏‮Not‬‏ ‏‮charging‬‏</string>
     <string name="battery_info_status_full">(M)‏‮Charged‬‏</string>
     <string name="battery_info_status_full_charged">(M)‏‮Fully‬‏ ‏‮Charged‬‏</string>
-    <string name="battery_info_status_not_charging">(M)‏‮Connected,‬‏ ‏‮but‬‏ ‏‮not‬‏ ‏‮charging‬‏</string>
     <string name="battery_info_status_unknown">(M)‏‮Unknown‬‏</string>
     <string name="battery_meter_very_low_overlay_symbol">(M)‏‮!‬‏</string>
     <string name="blob_expires_text">(M)‏‮Expires‬‏ ‏‮at‬‏ %s</string>
@@ -282,7 +280,6 @@
     <string name="education_screen_label">(M)‏‮Extreme‬‏ ‏‮Battery‬‏ ‏‮Saver‬‏ ‏‮help‬‏</string>
     <string name="education_screen_title">(M)‏‮Most‬‏ ‏‮apps‬‏ ‏‮are‬‏ ‏‮paused‬‏</string>
     <string name="enable_adb">(M)‏‮USB‬‏ ‏‮debugging‬‏</string>
-    <string name="enable_adb_summary">(M)‏‮Debug‬‏ ‏‮mode‬‏ ‏‮when‬‏ ‏‮USB‬‏ ‏‮is‬‏ ‏‮connected‬‏</string>
     <string name="enable_adb_wireless">(M)‏‮Wireless‬‏ ‏‮debugging‬‏</string>
     <string name="enable_adb_wireless_summary">(M)‏‮Debug‬‏ ‏‮mode‬‏ ‏‮when‬‏ ‏‮Wi‑Fi‬‏ ‏‮is‬‏ ‏‮connected‬‏</string>
     <string name="enable_freeform_support">(M)‏‮Enable‬‏ ‏‮freeform‬‏ ‏‮windows‬‏</string>
@@ -533,8 +530,6 @@
     <string name="power_charging_duration">(M)%1$s ‏‮-‬‏ %2$s ‏‮left‬‏ ‏‮until‬‏ ‏‮full‬‏</string>
     <string name="power_charging_duration_v2">(M)%1$s ‏‮-‬‏ ‏‮Fully‬‏ ‏‮charged‬‏ ‏‮by‬‏ %2$s</string>
     <string name="power_charging_future_paused">(M)%1$s ‏‮-‬‏ ‏‮Charging‬‏</string>
-    <string name="power_charging_limited">(M)%1$s ‏‮-‬‏ ‏‮Charging‬‏ ‏‮on‬‏ ‏‮hold‬‏ ‏‮to‬‏ ‏‮protect‬‏ ‏‮battery‬‏</string>
-    <string name="power_charging_on_hold_settings_home_page">(M)%1$s ‏‮-‬‏ ‏‮Charging‬‏ ‏‮on‬‏ ‏‮hold‬‏ ‏‮to‬‏ ‏‮protect‬‏ ‏‮battery‬‏</string>
     <string name="power_discharge_by">(M)‏‮Should‬‏ ‏‮last‬‏ ‏‮until‬‏ ‏‮about‬‏ %1$s ‏‮(‬‏%2$s‏‮)‬‏</string>
     <string name="power_discharge_by_enhanced">(M)‏‮Should‬‏ ‏‮last‬‏ ‏‮until‬‏ ‏‮about‬‏ %1$s ‏‮based‬‏ ‏‮on‬‏ ‏‮your‬‏ ‏‮usage‬‏ ‏‮(‬‏%2$s‏‮)‬‏</string>
     <string name="power_discharge_by_only">(M)‏‮Should‬‏ ‏‮last‬‏ ‏‮until‬‏ ‏‮about‬‏ %1$s</string>

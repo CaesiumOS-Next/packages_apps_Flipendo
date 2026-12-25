@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">Inachaji</string>
     <string name="battery_info_status_charging_fast">Inachaji kwa kasi</string>
     <string name="battery_info_status_charging_fast_v2">Inachaji kwa kasi</string>
-    <string name="battery_info_status_charging_on_hold">Imesitisha kuchaji</string>
     <string name="battery_info_status_charging_slow">Inachaji pole pole</string>
     <string name="battery_info_status_charging_v2">Inachaji</string>
     <string name="battery_info_status_charging_wireless">Inachaji bila kutumia waya</string>
     <string name="battery_info_status_discharging">Haichaji</string>
     <string name="battery_info_status_full">Imechajiwa</string>
     <string name="battery_info_status_full_charged">Imejaa Chaji</string>
-    <string name="battery_info_status_not_charging">Imeunganishwa, lakini haichaji</string>
     <string name="battery_info_status_unknown">Haijulikani</string>
     <string name="blob_expires_text">Muda wake utaisha%s</string>
     <string name="blob_id_text">Kitambulisho cha data iliyoshirikiwa: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">Usaidizi kuhusu Kiokoa Betri kwa Kina</string>
     <string name="education_screen_title">Programu nyingi zimesimamishwa</string>
     <string name="enable_adb">Utatuzi wa USB</string>
-    <string name="enable_adb_summary">Muundo wa kurekebisha wakati USB imeunganishwa</string>
     <string name="enable_adb_wireless">Utatuzi usiotumia waya</string>
     <string name="enable_adb_wireless_summary">Hali ya utatuzi wakati Wi-Fi imeunganishwa</string>
     <string name="enable_freeform_support">Washa madirisha yenye muundo huru</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s - %2$s zimesalia ijae chaji</string>
     <string name="power_charging_duration_v2">%1$s - Betri itajaa chaji kufikia %2$s</string>
     <string name="power_charging_future_paused">%1$s - Inachaji</string>
-    <string name="power_charging_limited">%1$s - Imesitisha kuchaji ili kulinda betri</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s - Imesitisha kuchaji ili kulinda betri yako</string>
     <string name="power_discharge_by">Inapaswa kudumu kwa takribani %1$s (%2$s)</string>
     <string name="power_discharge_by_enhanced">Inapaswa kudumu kwa takribani %1$s kulingana na jinsi unavyoitumia (%2$s)</string>
     <string name="power_discharge_by_only">Inapaswa kudumu hadi %1$s</string>

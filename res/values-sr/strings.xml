@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">Пуњење</string>
     <string name="battery_info_status_charging_fast">Брзо се пуни</string>
     <string name="battery_info_status_charging_fast_v2">Брзо пуњење</string>
-    <string name="battery_info_status_charging_on_hold">Пуњење је на чекању</string>
     <string name="battery_info_status_charging_slow">Споро се пуни</string>
     <string name="battery_info_status_charging_v2">Пуњење</string>
     <string name="battery_info_status_charging_wireless">Бежично пуњење</string>
     <string name="battery_info_status_discharging">Не пуни се</string>
     <string name="battery_info_status_full">Напуњено</string>
     <string name="battery_info_status_full_charged">Напуњено до краја</string>
-    <string name="battery_info_status_not_charging">Уређај је повезан, али се не пуни</string>
     <string name="battery_info_status_unknown">Непознато</string>
     <string name="blob_expires_text">Истиче: %s</string>
     <string name="blob_id_text">ИД дељених података: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">Помоћ за Екстремну уштеду батерије</string>
     <string name="education_screen_title">Већина апликација је паузирана</string>
     <string name="enable_adb">Отклањање USB грешака</string>
-    <string name="enable_adb_summary">Режим отклањања грешака када је USB повезан</string>
     <string name="enable_adb_wireless">Бежично отклањање грешака</string>
     <string name="enable_adb_wireless_summary">Режим за отклањање грешака када је WiFi повезан</string>
     <string name="enable_freeform_support">Омогући прозоре произвољног формата</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s – %2$s до краја пуњења</string>
     <string name="power_charging_duration_v2">%1$s – Потпуно напуњено до %2$s</string>
     <string name="power_charging_future_paused">%1$s – Пуњење</string>
-    <string name="power_charging_limited">%1$s – пуњење је на чекању да би се заштитила батерија</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s – пуњење је на чекању да би се заштитила батерија</string>
     <string name="power_discharge_by">Трајаће приближно до %1$s (%2$s)</string>
     <string name="power_discharge_by_enhanced">Трајаће приближно до %1$s на основу коришћења (%2$s)</string>
     <string name="power_discharge_by_only">Трајаће приближно до %1$s</string>

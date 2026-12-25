@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">درحال شارژ شدن</string>
     <string name="battery_info_status_charging_fast">درحال شارژ شدن سریع</string>
     <string name="battery_info_status_charging_fast_v2">درحال شارژ سریع</string>
-    <string name="battery_info_status_charging_on_hold">شارژ موقتاً متوقف شده است</string>
     <string name="battery_info_status_charging_slow">درحال شارژ شدن آهسته</string>
     <string name="battery_info_status_charging_v2">درحال شارژ شدن</string>
     <string name="battery_info_status_charging_wireless">درحال شارژ بی‌سیم</string>
     <string name="battery_info_status_discharging">شارژ نمی‌شود</string>
     <string name="battery_info_status_full">شارژ کامل شد</string>
     <string name="battery_info_status_full_charged">کاملاً شارژ شده است</string>
-    <string name="battery_info_status_not_charging">متصل است، اما شارژ نمی‌شود</string>
     <string name="battery_info_status_unknown">ناشناس</string>
     <string name="blob_expires_text">تاریخ انقضا %s</string>
     <string name="blob_id_text">شناسه داده‌های هم‌رسانی‌شده: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">راهنمای «نهایت بهینه‌سازی باتری»</string>
     <string name="education_screen_title">اکثر برنامه‌ها موقتاً متوقف می‌شوند</string>
     <string name="enable_adb">‏اشکال‌زدایی USB</string>
-    <string name="enable_adb_summary">‏با اتصال USB، حالت اشکال‌زدایی فعال شود</string>
     <string name="enable_adb_wireless">اشکال‌زدایی بی‌سیم</string>
     <string name="enable_adb_wireless_summary">‏حالت اشکال‌زدایی کردن وقتی Wi‑Fi متصل است</string>
     <string name="enable_freeform_support">فعال کردن پنجره قالب آزاد</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s - %2$s تا شارژ کامل باقی مانده است</string>
     <string name="power_charging_duration_v2">‫%1$s - شارژ تا %2$s کامل می‌شود</string>
     <string name="power_charging_future_paused">%1$s - درحال شارژ</string>
-    <string name="power_charging_limited">‫%1$s - برای محافظت از باتری، شارژ موقتاً متوقف شده است</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s - برای محافظت از باتری، شارژ موقتاً متوقف شده است</string>
     <string name="power_discharge_by">باید حدوداً تا %1$s (%2$s) شارژ داشته باشید</string>
     <string name="power_discharge_by_enhanced">با توجه به میزان مصرفتان (%2$s)، باید حدوداً تا %1$s شارژ داشته باشید</string>
     <string name="power_discharge_by_only">باید حدوداً تا %1$s شارژ داشته باشید</string>

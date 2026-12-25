@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">Şarj oluyor</string>
     <string name="battery_info_status_charging_fast">Hızlı şarj oluyor</string>
     <string name="battery_info_status_charging_fast_v2">Hızlı şarj</string>
-    <string name="battery_info_status_charging_on_hold">Şarj işlemi beklemede</string>
     <string name="battery_info_status_charging_slow">Yavaş şarj oluyor</string>
     <string name="battery_info_status_charging_v2">Şarj</string>
     <string name="battery_info_status_charging_wireless">Kablosuz şarj oluyor</string>
     <string name="battery_info_status_discharging">Şarj olmuyor</string>
     <string name="battery_info_status_full">Şarj oldu</string>
     <string name="battery_info_status_full_charged">Pilin Şarjı Tam</string>
-    <string name="battery_info_status_not_charging">Bağlı ancak şarj olmuyor</string>
     <string name="battery_info_status_unknown">Bilinmiyor</string>
     <string name="blob_expires_text">Son kullanım tarihi: %s</string>
     <string name="blob_id_text">Paylaşılan veri kimliği: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">Ekstra Pil Tasarrufu yardımı</string>
     <string name="education_screen_title">Çoğu uygulama duraklatılır</string>
     <string name="enable_adb">USB hata ayıklaması</string>
-    <string name="enable_adb_summary">USB bağlandığında hata ayıklama modu</string>
     <string name="enable_adb_wireless">Kablosuz hata ayıklama</string>
     <string name="enable_adb_wireless_summary">Kablosuz bağlandığında hata ayıklama modu</string>
     <string name="enable_freeform_support">Serbest biçimli pencereleri etkinleştir</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s - Tamamen şarj olmasına %2$s kaldı</string>
     <string name="power_charging_duration_v2">%1$s - Tamamen şarj olacağı zaman: %2$s</string>
     <string name="power_charging_future_paused">%1$s ‑ Şarj ediliyor</string>
-    <string name="power_charging_limited">%1$s - Pili korumak için şarj beklemede</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s - Pili korumak için şarj beklemede</string>
     <string name="power_discharge_by">Pilin %1$s civarına kadar yeteceği tahmin ediliyor (%2$s)</string>
     <string name="power_discharge_by_enhanced">Kullanımınıza göre pilin %1$s civarına kadar yeteceği tahmin ediliyor (%2$s)</string>
     <string name="power_discharge_by_only">Pilin %1$s civarına kadar yeteceği tahmin ediliyor</string>

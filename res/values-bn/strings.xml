@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">চার্জ হচ্ছে</string>
     <string name="battery_info_status_charging_fast">দ্রুত চার্জ হচ্ছে</string>
     <string name="battery_info_status_charging_fast_v2">ফাস্ট চার্জিং</string>
-    <string name="battery_info_status_charging_on_hold">চার্জিং হোল্ডে আছে</string>
     <string name="battery_info_status_charging_slow">ধীরে চার্জ হচ্ছে</string>
     <string name="battery_info_status_charging_v2">চার্জ হচ্ছে</string>
     <string name="battery_info_status_charging_wireless">কেবল ছাড়া চার্জ হচ্ছে</string>
     <string name="battery_info_status_discharging">চার্জ হচ্ছে না</string>
     <string name="battery_info_status_full">চার্জ হয়েছে</string>
     <string name="battery_info_status_full_charged">সম্পূর্ণ চার্জ আছে</string>
-    <string name="battery_info_status_not_charging">কানেক্ট করা আছে, কিন্তু চার্জ হচ্ছে না</string>
     <string name="battery_info_status_unknown">অজানা</string>
     <string name="blob_expires_text">%s তারিখে শেষ হয়ে যাবে</string>
     <string name="blob_id_text">শেয়ার্ড ডেটা আইডি: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">\'এক্সট্রিম ব্যাটারি সেভার\'-এর সহায়তা</string>
     <string name="education_screen_title">বেশিরভাগ অ্যাপই পজ করা হয়েছে</string>
     <string name="enable_adb">USB ডিবাগিং</string>
-    <string name="enable_adb_summary">USB কানেক্ট থাকাকালীন ডিবাগ মোড</string>
     <string name="enable_adb_wireless">ওয়্যারলেস ডিবাগিং</string>
     <string name="enable_adb_wireless_summary">ওয়াই-ফাই কানেক্ট থাকাকালীন ডিবাগ মোড</string>
     <string name="enable_freeform_support">ফ্রি-ফর্ম উইন্ডো চালু করুন</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s - %2$s-এ ব্যাটারি পুরো চার্জ হয়ে যাবে</string>
     <string name="power_charging_duration_v2">%1$s - %2$s-এর মধ্যে পুরো চার্জ হয়ে যাবে</string>
     <string name="power_charging_future_paused">%1$s - চার্জ করা হচ্ছে</string>
-    <string name="power_charging_limited">%1$s - ব্যাটারিকে সুরক্ষিত রাখতে চার্জিং হোল্ড করা হয়েছে</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s - ব্যাটারিকে সুরক্ষিত রাখতে চার্জিং হোল্ড করা হয়েছে</string>
     <string name="power_discharge_by">আনুমানিক %1$s পর্যন্ত চলবে (%2$s)</string>
     <string name="power_discharge_by_enhanced">বর্তমান ব্যবহার অনুযায়ী আনুমানিক %1$s পর্যন্ত চলবে (%2$s)</string>
     <string name="power_discharge_by_only">আনুমানিক %1$s পর্যন্ত চলবে</string>

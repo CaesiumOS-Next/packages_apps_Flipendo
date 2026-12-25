@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">Nabíja sa</string>
     <string name="battery_info_status_charging_fast">Rýchle nabíjanie</string>
     <string name="battery_info_status_charging_fast_v2">Nabíja sa rýchlo</string>
-    <string name="battery_info_status_charging_on_hold">Nabíjanie je pozastavené</string>
     <string name="battery_info_status_charging_slow">Pomalé nabíjanie</string>
     <string name="battery_info_status_charging_v2">Nabíja sa</string>
     <string name="battery_info_status_charging_wireless">Bezdrôtové nabíjanie</string>
     <string name="battery_info_status_discharging">Nenabíja sa</string>
     <string name="battery_info_status_full">Nabité</string>
     <string name="battery_info_status_full_charged">Úplne nabitá</string>
-    <string name="battery_info_status_not_charging">Pripojené, ale nenabíja sa</string>
     <string name="battery_info_status_unknown">Neznáme</string>
     <string name="blob_expires_text">Platnosť vyprší %s</string>
     <string name="blob_id_text">Identifikátor zdieľaných údajov: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">Pomocník pre super šetrič batérie</string>
     <string name="education_screen_title">Väčšina aplikácií je pozastavená</string>
     <string name="enable_adb">Ladenie cez USB</string>
-    <string name="enable_adb_summary">Povoliť režim ladenia s pripojeným zariadením USB</string>
     <string name="enable_adb_wireless">Bezdrôtové ladenie</string>
     <string name="enable_adb_wireless_summary">Režim ladenia pri zapnutej sieti Wi-Fi</string>
     <string name="enable_freeform_support">Povoliť okná s voľným tvarom</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s – %2$s do úplného nabitia</string>
     <string name="power_charging_duration_v2">%1$s – čas úplného nabitia: %2$s</string>
     <string name="power_charging_future_paused">%1$s – nabíja sa</string>
-    <string name="power_charging_limited">%1$s – nabíjanie je pozastavené, aby sa chránila batéria</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s – nabíjanie je pozastavené, aby sa chránila batéria</string>
     <string name="power_discharge_by">Vydrží asi do %1$s (%2$s)</string>
     <string name="power_discharge_by_enhanced">Podľa vášho využitia (%2$s) vydrží asi do %1$s</string>
     <string name="power_discharge_by_only">Vydrží asi do %1$s</string>

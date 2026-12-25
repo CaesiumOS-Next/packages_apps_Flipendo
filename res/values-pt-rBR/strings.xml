@@ -12,14 +12,12 @@
     <string name="battery_info_status_charging_dock">Carregando</string>
     <string name="battery_info_status_charging_fast">Carregando rápido</string>
     <string name="battery_info_status_charging_fast_v2">Carregamento rápido</string>
-    <string name="battery_info_status_charging_on_hold">Carregamento suspenso</string>
     <string name="battery_info_status_charging_slow">Carregando devagar</string>
     <string name="battery_info_status_charging_v2">Carregamento</string>
     <string name="battery_info_status_charging_wireless">Carregando sem fio</string>
     <string name="battery_info_status_discharging">Não está carregando</string>
     <string name="battery_info_status_full">Carregada</string>
     <string name="battery_info_status_full_charged">Carga completa</string>
-    <string name="battery_info_status_not_charging">Dispositivo conectado, mas não está carregando</string>
     <string name="battery_info_status_unknown">Desconhecido</string>
     <string name="blob_expires_text">Expira em %s</string>
     <string name="blob_id_text">Código dos dados compartilhados: %d</string>
@@ -259,7 +257,6 @@
     <string name="done">Concluído</string>
     <string name="edit_user_info_message">O nome e a foto que você escolher ficarão visíveis para qualquer pessoa que usar este dispositivo.</string>
     <string name="enable_adb">Depuração USB</string>
-    <string name="enable_adb_summary">Modo de depuração quando o USB estiver conectado</string>
     <string name="enable_adb_wireless">Depuração por Wi-Fi</string>
     <string name="enable_adb_wireless_summary">Modo de depuração quando a rede Wi‑Fi estiver conectada</string>
     <string name="enable_freeform_support">Ativar janelas de forma livre</string>
@@ -476,8 +473,6 @@
     <string name="power_charging_duration">%1$s: %2$s até a conclusão</string>
     <string name="power_charging_duration_v2">%1$s - Totalmente carregado até %2$s</string>
     <string name="power_charging_future_paused">%1$s (carregando)</string>
-    <string name="power_charging_limited">%1$s - Carregamento suspenso para proteger a bateria</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s - Carregamento suspenso para proteger a bateria</string>
     <string name="power_discharge_by">Deve durar até por volta de %1$s (%2$s)</string>
     <string name="power_discharge_by_enhanced">Deve durar até por volta de %1$s com base no seu uso (%2$s)</string>
     <string name="power_discharge_by_only">Deve durar até por volta de %1$s</string>

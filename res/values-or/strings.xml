@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">ଚାର୍ଜ ହେଉଛି</string>
     <string name="battery_info_status_charging_fast">ଶୀଘ୍ର ଚାର୍ଜ ହେଉଛି</string>
     <string name="battery_info_status_charging_fast_v2">ଫାଷ୍ଟ ଚାର୍ଜିଂ</string>
-    <string name="battery_info_status_charging_on_hold">ଚାର୍ଜିଂ ହୋଲ୍ଡରେ ଅଛି</string>
     <string name="battery_info_status_charging_slow">ଧୀରେ ଚାର୍ଜ ହେଉଛି</string>
     <string name="battery_info_status_charging_v2">ଚାର୍ଜ ହେଉଛି</string>
     <string name="battery_info_status_charging_wireless">ୱେୟରଲେସ ଭାବେ ଚାର୍ଜିଂ</string>
     <string name="battery_info_status_discharging">ଚାର୍ଜ ହେଉନାହିଁ</string>
     <string name="battery_info_status_full">ଚାର୍ଜ ହୋଇଯାଇଛି</string>
     <string name="battery_info_status_full_charged">ସମ୍ପୂର୍ଣ୍ଣ ଭାବରେ ଚାର୍ଜ ହୋଇଛି</string>
-    <string name="battery_info_status_not_charging">କନେକ୍ଟ ହୋଇଛି, କିନ୍ତୁ ଚାର୍ଜ ହେଉନାହିଁ</string>
     <string name="battery_info_status_unknown">ଅଜ୍ଞାତ</string>
     <string name="blob_expires_text">%sରେ ମିଆଦ ଶେଷ ହେଉଛି</string>
     <string name="blob_id_text">ସେୟାର୍ କରାଯାଇଥିବା ଡାଟା ID: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">ଏକ୍ସଟ୍ରିମ୍ ବ୍ୟାଟେରୀ ସେଭର୍ ସହାୟତା</string>
     <string name="education_screen_title">ଅଧିକାଂଶ ଆପକୁ ବିରତ କରାଯାଇଛି</string>
     <string name="enable_adb">USB ଡିବଗିଂ</string>
-    <string name="enable_adb_summary">USB କନେକ୍ଟ ହେବାବେଳେ ଡିବଗ ମୋଡ</string>
     <string name="enable_adb_wireless">ୱାୟାରଲେସ୍ ଡିବଗିଂ</string>
     <string name="enable_adb_wireless_summary">ୱାଇ-ଫାଇ କନେକ୍ଟ ଥିବା ବେଳେ ଡିବଗ ମୋଡ</string>
     <string name="enable_freeform_support">ଫ୍ରିଫର୍ମ ୱିଣ୍ଡୋକୁ ସକ୍ଷମ କରନ୍ତୁ</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s - ପୂର୍ଣ୍ଣ ହେବାକୁ ଆଉ %2$s ବାକି ଅଛି</string>
     <string name="power_charging_duration_v2">%1$s • %2$s ସୁଦ୍ଧା ସମ୍ପୂର୍ଣ୍ଣ ଭାବେ ଚାର୍ଜ ହୋଇଯିବ</string>
     <string name="power_charging_future_paused">%1$s ‑ ଚାର୍ଜିଂ</string>
-    <string name="power_charging_limited">%1$s - ବେଟେରୀକୁ ସୁରକ୍ଷିତ ରଖିବା ପାଇଁ ଚାର୍ଜିଂ ହୋଲ୍ଡରେ ଅଛି</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s - ବେଟେରୀକୁ ସୁରକ୍ଷିତ ରଖିବା ପାଇଁ ଚାର୍ଜିଂ ହୋଲ୍ଡରେ ଅଛି</string>
     <string name="power_discharge_by">ବ୍ୟାଟେରୀ ପାଖାପାଖି %1$s ଚାଲିବ (%2$s)</string>
     <string name="power_discharge_by_enhanced">ଆପଣଙ୍କର ବ୍ୟବହାରକୁ ଆଧାର କରି ବ୍ୟାଟେରୀ %1$s ପର୍ଯ୍ୟନ୍ତ ଚାଲିବ (%2$s)</string>
     <string name="power_discharge_by_only">ବ୍ୟାଟେରୀ %1$s ପର୍ଯ୍ୟନ୍ତ ଚାଲିବ</string>

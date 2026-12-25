@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">Nagcha-charge</string>
     <string name="battery_info_status_charging_fast">Mabilis na charge</string>
     <string name="battery_info_status_charging_fast_v2">Fast charging</string>
-    <string name="battery_info_status_charging_on_hold">Naka-hold ang pag-charge</string>
     <string name="battery_info_status_charging_slow">Mabagal na charge</string>
     <string name="battery_info_status_charging_v2">Nagcha-charge</string>
     <string name="battery_info_status_charging_wireless">Wireless na nagcha-charge</string>
     <string name="battery_info_status_discharging">Hindi nagcha-charge</string>
     <string name="battery_info_status_full">Charged</string>
     <string name="battery_info_status_full_charged">Puno ang Baterya</string>
-    <string name="battery_info_status_not_charging">Nakakonekta, pero hindi nagcha-charge</string>
     <string name="battery_info_status_unknown">Hindi Kilala</string>
     <string name="blob_expires_text">Mag-e-expire sa %s</string>
     <string name="blob_id_text">ID ng pinaghahatiang data: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">Tulong sa Max na Pantipid ng Baterya</string>
     <string name="education_screen_title">Naka-pause ang karamihan ng app</string>
     <string name="enable_adb">Pag-debug ng USB</string>
-    <string name="enable_adb_summary">Debug mode kapag nakakonekta ang USB</string>
     <string name="enable_adb_wireless">Wireless na pag-debug</string>
     <string name="enable_adb_wireless_summary">Debug mode kapag nakakonekta sa Wi‑Fi</string>
     <string name="enable_freeform_support">I-enable ang mga freeform window</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s - %2$s na lang bago mapuno</string>
     <string name="power_charging_duration_v2">%1$s - Mafu-full charge sa %2$s</string>
     <string name="power_charging_future_paused">%1$s - Nagcha-charge</string>
-    <string name="power_charging_limited">%1$s - Naka-hold ang pag-charge para protektahan ang baterya</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s - Naka-hold ang pag-charge para protektahan ang baterya</string>
     <string name="power_discharge_by">Tatagal dapat nang hanggang humigit-kumulang %1$s (%2$s)</string>
     <string name="power_discharge_by_enhanced">Tatagal dapat nang hanggang humigit-kumulang %1$s batay sa iyong paggamit (%2$s)</string>
     <string name="power_discharge_by_only">Tatagal hanggang mga %1$s</string>

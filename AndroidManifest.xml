@@ -217,8 +217,5 @@
         <uses-library
                 android:name="androidx.window.sidecar"
                 android:required="false"/>
-        <uses-library
-                android:name="org.apache.http.legacy"
-                android:required="false"/>
     </application>
 </manifest>

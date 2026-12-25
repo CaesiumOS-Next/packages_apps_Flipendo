@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">Nabíjení</string>
     <string name="battery_info_status_charging_fast">Rychlé nabíjení</string>
     <string name="battery_info_status_charging_fast_v2">Rychlé nabíjení</string>
-    <string name="battery_info_status_charging_on_hold">Nabíjení pozastaveno</string>
     <string name="battery_info_status_charging_slow">Pomalé nabíjení</string>
     <string name="battery_info_status_charging_v2">Nabíjení</string>
     <string name="battery_info_status_charging_wireless">Bezdrátové nabíjení</string>
     <string name="battery_info_status_discharging">Nenabíjí se</string>
     <string name="battery_info_status_full">Nabito</string>
     <string name="battery_info_status_full_charged">Plně nabito</string>
-    <string name="battery_info_status_not_charging">Připojeno, ale nenabíjí se</string>
     <string name="battery_info_status_unknown">Neznámé</string>
     <string name="blob_expires_text">Platnost skončí %s</string>
     <string name="blob_id_text">ID sdílených dat: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">Nápověda k Super spořiči baterie</string>
     <string name="education_screen_title">Většina aplikací je pozastavena</string>
     <string name="enable_adb">Ladění přes USB</string>
-    <string name="enable_adb_summary">Povolit režim ladění s připojeným zařízením USB</string>
     <string name="enable_adb_wireless">Bezdrátové ladění</string>
     <string name="enable_adb_wireless_summary">Režim ladění při připojení k Wi-Fi</string>
     <string name="enable_freeform_support">Aktivovat okna s volným tvarem</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s – %2$s do úplného nabití</string>
     <string name="power_charging_duration_v2">%1$s – Úplné nabití: %2$s</string>
     <string name="power_charging_future_paused">%1$s – Nabíjení</string>
-    <string name="power_charging_limited">%1$s – Nabíjení je kvůli ochraně baterie pozastaveno</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s – Nabíjení je pozastaveno za účelem ochrany baterie</string>
     <string name="power_discharge_by">Vydrží asi do %1$s (%2$s)</string>
     <string name="power_discharge_by_enhanced">Při vašem obvyklém využití (%2$s) vydrží asi do %1$s</string>
     <string name="power_discharge_by_only">Vydrží asi do %1$s</string>

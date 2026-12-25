@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">சார்ஜாகிறது</string>
     <string name="battery_info_status_charging_fast">வேகமாக சார்ஜாகிறது</string>
     <string name="battery_info_status_charging_fast_v2">விரைவு சார்ஜிங்</string>
-    <string name="battery_info_status_charging_on_hold">சார்ஜிங் இடைநிறுத்தப்பட்டுள்ளது</string>
     <string name="battery_info_status_charging_slow">மெதுவாக சார்ஜாகிறது</string>
     <string name="battery_info_status_charging_v2">சார்ஜாகிறது</string>
     <string name="battery_info_status_charging_wireless">வயரின்றி சார்ஜாகிறது</string>
     <string name="battery_info_status_discharging">சார்ஜ் செய்யப்படவில்லை</string>
     <string name="battery_info_status_full">சார்ஜாகிவிட்டது</string>
     <string name="battery_info_status_full_charged">முழுவதும் சார்ஜாகிவிட்டது</string>
-    <string name="battery_info_status_not_charging">இணைக்கப்பட்டது. ஆனால் சார்ஜ் ஆகவில்லை</string>
     <string name="battery_info_status_unknown">அறியப்படாத</string>
     <string name="blob_expires_text">%s அன்று காலாவதியாகும்</string>
     <string name="blob_id_text">பகிர்ந்த தரவு ஐடி: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">மேம்பட்ட பேட்டரி சேமிப்பான் தொடர்பான உதவி</string>
     <string name="education_screen_title">பெரும்பாலான ஆப்ஸ் இடைநிறுத்தப்பட்டன</string>
     <string name="enable_adb">USB பிழைதிருத்தம்</string>
-    <string name="enable_adb_summary">USB இணைக்கப்பட்டிருக்கும்போது பிழைத்திருத்தப் பயன்முறை இயக்கப்படும்</string>
     <string name="enable_adb_wireless">வைஃபை பிழைதிருத்தம்</string>
     <string name="enable_adb_wireless_summary">வைஃபையை இணைக்கும்போது பிழைதிருத்தப் பயன்முறை இயக்கப்படும்</string>
     <string name="enable_freeform_support">குறிப்பிட்ட வடிவமில்லாத சாளரங்களை இயக்கு</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s - முழுவதும் சார்ஜாக %2$s ஆகும்</string>
     <string name="power_charging_duration_v2">%1$s - %2$sக்கு முழுமையாகச் சார்ஜாகிவிடும்</string>
     <string name="power_charging_future_paused">%1$s ‑ சார்ஜாகிறது</string>
-    <string name="power_charging_limited">%1$s - பேட்டரியைப் பாதுகாப்பதற்காகச் சார்ஜ் ஏற்றுவது நிறுத்தப்பட்டுள்ளது</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s - பேட்டரியைப் பாதுகாப்பதற்காகச் சார்ஜிங் இடைநிறுத்தப்பட்டுள்ளது</string>
     <string name="power_discharge_by">%1$s வரை பயன்படுத்த முடியும் (%2$s)</string>
     <string name="power_discharge_by_enhanced">நீங்கள் பயன்படுத்துவதன் அடிப்படையில், %1$s வரை உபயோகிக்க முடியும் (%2$s)</string>
     <string name="power_discharge_by_only">%1$s வரை பயன்படுத்த முடியும்</string>

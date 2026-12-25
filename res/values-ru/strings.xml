@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">Зарядка</string>
     <string name="battery_info_status_charging_fast">Быстрая зарядка</string>
     <string name="battery_info_status_charging_fast_v2">Быстрая зарядка</string>
-    <string name="battery_info_status_charging_on_hold">Зарядка приостановлена</string>
     <string name="battery_info_status_charging_slow">Медленная зарядка</string>
     <string name="battery_info_status_charging_v2">Зарядка</string>
     <string name="battery_info_status_charging_wireless">Беспроводная зарядка</string>
     <string name="battery_info_status_discharging">Не заряжается</string>
     <string name="battery_info_status_full">Батарея заряжена</string>
     <string name="battery_info_status_full_charged">Батарея заряжена</string>
-    <string name="battery_info_status_not_charging">Устройство подключено, но не заряжается</string>
     <string name="battery_info_status_unknown">Неизвестно</string>
     <string name="blob_expires_text">Срок действия истекает %s</string>
     <string name="blob_id_text">Идентификатор общих данных: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">Справочная информация по режиму экстремального энергосбережения</string>
     <string name="education_screen_title">Большинство приложений приостановлено</string>
     <string name="enable_adb">Отладка по USB</string>
-    <string name="enable_adb_summary">Режим отладки при подключении по USB</string>
     <string name="enable_adb_wireless">Отладка по Wi-Fi</string>
     <string name="enable_adb_wireless_summary">Режим отладки при подключении по Wi‑Fi</string>
     <string name="enable_freeform_support">Разрешить создание окон произвольной формы</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s – %2$s до полной зарядки</string>
     <string name="power_charging_duration_v2">%1$s – полностью зарядится к %2$s</string>
     <string name="power_charging_future_paused">%1$s – заряжается</string>
-    <string name="power_charging_limited">%1$s, зарядка приостановлена для защиты батареи</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s, зарядка приостановлена для защиты батареи</string>
     <string name="power_discharge_by">Заряда (%2$s) хватит примерно до %1$s</string>
     <string name="power_discharge_by_enhanced">При текущем уровне использования (%2$s) заряда хватит примерно до %1$s</string>
     <string name="power_discharge_by_only">Заряда хватит примерно до %1$s</string>

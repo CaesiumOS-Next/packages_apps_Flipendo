@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">Се полни</string>
     <string name="battery_info_status_charging_fast">Брзо полнење</string>
     <string name="battery_info_status_charging_fast_v2">Се полни брзо</string>
-    <string name="battery_info_status_charging_on_hold">Полнењето е паузирано</string>
     <string name="battery_info_status_charging_slow">Бавно полнење</string>
     <string name="battery_info_status_charging_v2">Се полни</string>
     <string name="battery_info_status_charging_wireless">Се полни безжично</string>
     <string name="battery_info_status_discharging">Не се полни</string>
     <string name="battery_info_status_full">Полна</string>
     <string name="battery_info_status_full_charged">Целосно полна</string>
-    <string name="battery_info_status_not_charging">Поврзано, но не се полни</string>
     <string name="battery_info_status_unknown">Непознато</string>
     <string name="blob_expires_text">Истекуваат на %s</string>
     <string name="blob_id_text">ID на споделените податоци: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">Помош за „Екстремен штедач на батерија“</string>
     <string name="education_screen_title">Повеќето апликации се паузирани</string>
     <string name="enable_adb">Отстранување грешки преку USB</string>
-    <string name="enable_adb_summary">Режим за отстранување грешки кога е поврзано USB</string>
     <string name="enable_adb_wireless">Безжично отстранување грешки</string>
     <string name="enable_adb_wireless_summary">Режим за отстранување грешки кога е поврзано Wi‑Fi</string>
     <string name="enable_freeform_support">Овозможи прозорци со слободна форма</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s – %2$s до полна батерија</string>
     <string name="power_charging_duration_v2">%1$s • Ќе се наполни целосно до %2$s</string>
     <string name="power_charging_future_paused">%1$s – се полни</string>
-    <string name="power_charging_limited">%1$s • Полнењето е паузирано за да се заштити батеријата</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s – полнењето е паузирано за да се заштити батеријата</string>
     <string name="power_discharge_by">Треба да трае до околу %1$s (%2$s)</string>
     <string name="power_discharge_by_enhanced">Треба да трае до околу %1$s според вашето користење (%2$s)</string>
     <string name="power_discharge_by_only">Треба да трае до околу %1$s</string>

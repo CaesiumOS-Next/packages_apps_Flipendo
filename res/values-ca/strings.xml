@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">S\'està carregant</string>
     <string name="battery_info_status_charging_fast">Càrrega ràpida</string>
     <string name="battery_info_status_charging_fast_v2">Càrrega ràpida</string>
-    <string name="battery_info_status_charging_on_hold">Càrrega en espera</string>
     <string name="battery_info_status_charging_slow">Carregant lentament</string>
     <string name="battery_info_status_charging_v2">Càrrega</string>
     <string name="battery_info_status_charging_wireless">Càrrega sense fil</string>
     <string name="battery_info_status_discharging">No s\'està carregant</string>
     <string name="battery_info_status_full">Carregada</string>
     <string name="battery_info_status_full_charged">Totalment carregada</string>
-    <string name="battery_info_status_not_charging">Connectat, però sense carregar</string>
     <string name="battery_info_status_unknown">Desconegut</string>
     <string name="blob_expires_text">Caduquen el dia %s</string>
     <string name="blob_id_text">Identificador de dades compartides: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">Ajuda de la funció Estalvi de bateria extrem</string>
     <string name="education_screen_title">La majoria de les aplicacions estan en pausa</string>
     <string name="enable_adb">Depuració per USB</string>
-    <string name="enable_adb_summary">Mode de depuració quan l\'USB està connectat</string>
     <string name="enable_adb_wireless">Depuració sense fil</string>
     <string name="enable_adb_wireless_summary">Mode de depuració quan la Wi‑Fi està connectada</string>
     <string name="enable_freeform_support">Activa les finestres amb format lliure</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s: %2$s per completar la càrrega</string>
     <string name="power_charging_duration_v2">%1$s - Càrrega completa a les %2$s</string>
     <string name="power_charging_future_paused">%1$s: s\'està carregant</string>
-    <string name="power_charging_limited">%1$s: la càrrega s\'ha posat en espera per protegir la bateria</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s: la càrrega s\'ha posat en espera per protegir la bateria</string>
     <string name="power_discharge_by">Hauria de durar aproximadament fins a les %1$s (%2$s)</string>
     <string name="power_discharge_by_enhanced">Hauria de durar aproximadament fins a les %1$s segons l\'ús que en facis (%2$s)</string>
     <string name="power_discharge_by_only">Hauria de durar aproximadament fins a les %1$s</string>

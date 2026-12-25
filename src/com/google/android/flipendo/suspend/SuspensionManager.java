@@ -1,6 +1,6 @@
 package com.google.android.flipendo.suspend;
 
-import android.hardware.google.pixel.vendor.PixelAtoms;
+import com.google.android.flipendo.logging.PixelAtoms;
 import android.app.AlarmManager;
 import android.app.PendingIntent;
 import android.content.Context;
@@ -248,7 +248,7 @@ public final class SuspensionManager {
         Log.d("SuspensionManager", "Unsuspending apps... ");
         LogUtils.logLongMessage(3, "SuspensionManager", Arrays.toString(strArr));
         HistoricalLogUtil.logSuspendState(this.mContext, false);
-        String[] packagesSuspended = context.getPackageManager().setPackagesSuspended(strArr, false, null, null, null);
+        String[] packagesSuspended = context.getPackageManager().setPackagesSuspended(strArr, false, null, null, (android.content.pm.SuspendDialogInfo) null);
         if (packagesSuspended.length != 0) {
             Log.w("SuspensionManager", "Apps not unsuspended...");
             LogUtils.logLongMessage(5, "SuspensionManager", Arrays.toString(packagesSuspended));

@@ -1,6 +1,12 @@
 android_app {
     name: "Flipendo",
-    srcs: ["src/**/*.java"],
+    srcs: [
+        "src/**/*.java",
+        "proto/*.proto",
+    ],
+    proto: {
+        type: "lite",
+    },
     resource_dirs: ["res"],
     manifest: "AndroidManifest.xml",
     platform_apis: true,
@@ -18,6 +24,7 @@ android_app {
         "androidx.recyclerview_recyclerview",
         "guava",
         "libprotobuf-java-lite",
+        "SettingsLibActivityEmbedding",
     ],
     optimize: {
         enabled: false,

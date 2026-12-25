@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">In carica</string>
     <string name="battery_info_status_charging_fast">Ricarica veloce</string>
     <string name="battery_info_status_charging_fast_v2">Ricarica rapida</string>
-    <string name="battery_info_status_charging_on_hold">Ricarica in sospeso</string>
     <string name="battery_info_status_charging_slow">Ricarica lenta</string>
     <string name="battery_info_status_charging_v2">In carica</string>
     <string name="battery_info_status_charging_wireless">In carica, wireless</string>
     <string name="battery_info_status_discharging">Non in carica</string>
     <string name="battery_info_status_full">Carica</string>
     <string name="battery_info_status_full_charged">Batteria completamente carica</string>
-    <string name="battery_info_status_not_charging">Connesso, ma non in carica</string>
     <string name="battery_info_status_unknown">Sconosciuta</string>
     <string name="blob_expires_text">Scadenza: %s</string>
     <string name="blob_id_text">ID dati condivisi: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">Guida al Risparmio Energetico Estremo</string>
     <string name="education_screen_title">La maggior parte delle app è in pausa</string>
     <string name="enable_adb">Debug USB</string>
-    <string name="enable_adb_summary">Modalità debug in caso di connessione USB</string>
     <string name="enable_adb_wireless">Debug wireless</string>
     <string name="enable_adb_wireless_summary">Modalità debug in caso di connessione Wi-Fi</string>
     <string name="enable_freeform_support">Attiva finestre a forma libera</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s - %2$s alla ricarica completa</string>
     <string name="power_charging_duration_v2">%1$s - Batteria completamente carica entro: %2$s</string>
     <string name="power_charging_future_paused">%1$s ‑ In carica</string>
-    <string name="power_charging_limited">%1$s - Ricarica in sospeso per proteggere la batteria</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s - Ricarica in sospeso per proteggere la batteria</string>
     <string name="power_discharge_by">Ora stimata esaurimento batteria: %1$s circa (%2$s)</string>
     <string name="power_discharge_by_enhanced">Ora stimata esaurimento batteria in base al tuo utilizzo: %1$s circa (%2$s)</string>
     <string name="power_discharge_by_only">Ora stimata esaurimento batteria: %1$s circa</string>

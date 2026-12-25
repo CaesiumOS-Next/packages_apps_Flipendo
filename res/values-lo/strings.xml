@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">ກຳລັງສາກໄຟ</string>
     <string name="battery_info_status_charging_fast">ກຳລັງສາກໄຟດ່ວນ</string>
     <string name="battery_info_status_charging_fast_v2">ກຳລັງສາກໄວ</string>
-    <string name="battery_info_status_charging_on_hold">ຢຸດການສາກຊົ່ວຄາວ</string>
     <string name="battery_info_status_charging_slow">ກຳລັງສາກໄຟຊ້າໆ</string>
     <string name="battery_info_status_charging_v2">ກຳລັງສາກ</string>
     <string name="battery_info_status_charging_wireless">ກຳລັງສາກໄຟໄຮ້ສາຍ</string>
     <string name="battery_info_status_discharging">ບໍ່ໄດ້ສາກໄຟ</string>
     <string name="battery_info_status_full">ສາກເຕັມແລ້ວ</string>
     <string name="battery_info_status_full_charged">ສາກເຕັມແລ້ວ</string>
-    <string name="battery_info_status_not_charging">ເຊື່ອມຕໍ່ແລ້ວ, ແຕ່ຍັງບໍ່ສາກ</string>
     <string name="battery_info_status_unknown">ບໍ່ຮູ້ຈັກ</string>
     <string name="blob_expires_text">ໝົດອາຍຸວັນທີ %s</string>
     <string name="blob_id_text">ID ຂໍ້ມູນທີ່ແບ່ງປັນແລ້ວ: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">ການຊ່ວຍເຫຼືອຕົວປະຢັດແບັດເຕີຣີຂັ້ນສຸດຂີດ</string>
     <string name="education_screen_title">ແອັບສ່ວນໃຫຍ່ຖືກຢຸດໄວ້ຊົ່ວຄາວແລ້ວ</string>
     <string name="enable_adb">ການດີບັກຜ່ານ USB</string>
-    <string name="enable_adb_summary">ເປີດໃຊ້ໂໝດດີບັກເມື່ອເຊື່ອມຕໍ່ USB</string>
     <string name="enable_adb_wireless">ການດີບັກໄຮ້ສາຍ</string>
     <string name="enable_adb_wireless_summary">ໂໝດດີບັກເມື່ອເຊື່ອມຕໍ່ Wi‑Fi</string>
     <string name="enable_freeform_support">ເປີດໃຊ້ໜ້າຈໍຮູບແບບອິດສະຫຼະ</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">ຍັງເຫຼືອອີກ %1$s - %2$s ຈຶ່ງຈະສາກເຕັມ</string>
     <string name="power_charging_duration_v2">%1$s - ຈະສາກເຕັມພາຍໃນ %2$s</string>
     <string name="power_charging_future_paused">%1$s - ກຳລັງສາກໄຟ</string>
-    <string name="power_charging_limited">%1$s - ຢຸດການສາກຊົ່ວຄາວເພື່ອປົກປ້ອງແບັດເຕີຣີ</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s - ຢຸດການສາກຊົ່ວຄາວເພື່ອປົກປ້ອງແບັດເຕີຣີ</string>
     <string name="power_discharge_by">ໜ້າຈະໃຊ້ໄດ້ຈົນຮອດປະມານ %1$s (%2$s)</string>
     <string name="power_discharge_by_enhanced">ໜ້າຈະໃຊ້ໄດ້ຈົນຮອດປະມານ %1$s ໂດຍອ້າງອີງຈາກການນຳໃຊ້ຂອງທ່ານ (%2$s)</string>
     <string name="power_discharge_by_only">ໜ້າຈະໃຊ້ໄດ້ຈົນຮອດປະມານ %1$s</string>

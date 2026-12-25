@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">充電中</string>
     <string name="battery_info_status_charging_fast">急速充電中</string>
     <string name="battery_info_status_charging_fast_v2">急速充電中</string>
-    <string name="battery_info_status_charging_on_hold">充電を一時停止しています</string>
     <string name="battery_info_status_charging_slow">低速充電中</string>
     <string name="battery_info_status_charging_v2">充電中</string>
     <string name="battery_info_status_charging_wireless">ワイヤレス充電中</string>
     <string name="battery_info_status_discharging">充電していません</string>
     <string name="battery_info_status_full">充電完了</string>
     <string name="battery_info_status_full_charged">充電完了</string>
-    <string name="battery_info_status_not_charging">接続済み（充電していません）</string>
     <string name="battery_info_status_unknown">不明</string>
     <string name="blob_expires_text">有効期限: %s</string>
     <string name="blob_id_text">共有データ ID: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">スーパー バッテリー セーバーのヘルプ</string>
     <string name="education_screen_title">ほとんどのアプリが一時停止しています</string>
     <string name="enable_adb">USB デバッグ</string>
-    <string name="enable_adb_summary">USB 接続時にデバッグモードにする</string>
     <string name="enable_adb_wireless">ワイヤレス デバッグ</string>
     <string name="enable_adb_wireless_summary">Wi-Fi 接続時にデバッグモードにする</string>
     <string name="enable_freeform_support">フリーフォーム ウィンドウを有効にする</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s - 完了まであと %2$s</string>
     <string name="power_charging_duration_v2">%1$s - %2$sまでに充電完了</string>
     <string name="power_charging_future_paused">%1$s - 充電中</string>
-    <string name="power_charging_limited">%1$s - バッテリーを保護するため、充電を一時停止しています</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s - バッテリーを保護するため、充電を一時停止しています</string>
     <string name="power_discharge_by">電池が切れる推定時刻: %1$s（%2$s）</string>
     <string name="power_discharge_by_enhanced">電池が切れる推定時刻: %1$s（使用状況に基づく）（%2$s）</string>
     <string name="power_discharge_by_only">電池が切れる推定時刻: %1$s</string>

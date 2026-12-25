@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">چارج ہو رہی ہے</string>
     <string name="battery_info_status_charging_fast">تیزی سے چارج ہو رہا ہے</string>
     <string name="battery_info_status_charging_fast_v2">فاسٹ چارجنگ</string>
-    <string name="battery_info_status_charging_on_hold">چارجنگ ہولڈ پر ہے</string>
     <string name="battery_info_status_charging_slow">آہستہ چارج ہو رہی ہے</string>
     <string name="battery_info_status_charging_v2">چارج ہو رہی ہے</string>
     <string name="battery_info_status_charging_wireless">وائرلیس طریقے سے چارج ہو رہی ہے</string>
     <string name="battery_info_status_discharging">چارج نہیں ہو رہا ہے</string>
     <string name="battery_info_status_full">چارج ہو گئی</string>
     <string name="battery_info_status_full_charged">مکمل طور پر چارج ہو گئی</string>
-    <string name="battery_info_status_not_charging">منسلک ہے، لیکن چارج نہیں ہو رہا ہے</string>
     <string name="battery_info_status_unknown">نامعلوم</string>
     <string name="blob_expires_text">میعاد کے اختتام کی تاریخ %s</string>
     <string name="blob_id_text">‏اشتراک کردہ ڈیٹا کی ID: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">انتہائی بیٹری سیور مدد</string>
     <string name="education_screen_title">زیادہ تر ایپس کو موقوف کردیا گیا ہے</string>
     <string name="enable_adb">‏USB ڈیبگنگ</string>
-    <string name="enable_adb_summary">‏USB مربوط ہونے پر ڈيبگ کرنے کی وضع</string>
     <string name="enable_adb_wireless">وائرلیس ڈیبگنگ</string>
     <string name="enable_adb_wireless_summary">‏Wi-Fi سے منسلک ہونے پر ڈیبگ موڈ</string>
     <string name="enable_freeform_support">‏freeform ونڈوز فعال کریں</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">مکمل چارج ہونے میں %1$s - %2$s باقی ہے</string>
     <string name="power_charging_duration_v2">%1$s - %2$s تک مکمل چارج ہو جائے گی</string>
     <string name="power_charging_future_paused">%1$s - چارج ہو رہی ہے</string>
-    <string name="power_charging_limited">%1$s - بیٹری کی حفاظت کرنے کے لیے چارجنگ ہولڈ پر ہے</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s - بیٹری کی حفاظت کرنے کے لیے چارجنگ ہولڈ پر ہے</string>
     <string name="power_discharge_by">تقریباً %1$s تک بیٹری چلے گی (%2$s)</string>
     <string name="power_discharge_by_enhanced">آپ کے استعمال کی بنیاد پر تقریباً %1$s تک بیٹری چلے گی (%2$s)</string>
     <string name="power_discharge_by_only">تقریباً %1$s تک بیٹری چلے گی</string>

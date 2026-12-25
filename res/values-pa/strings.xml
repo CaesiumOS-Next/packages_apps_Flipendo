@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">ਚਾਰਜ ਹੋ ਰਿਹਾ ਹੈ</string>
     <string name="battery_info_status_charging_fast">ਤੇਜ਼ ਚਾਰਜ ਹੋ ਰਹੀ ਹੈ</string>
     <string name="battery_info_status_charging_fast_v2">ਤੇਜ਼ ਚਾਰਜਿੰਗ</string>
-    <string name="battery_info_status_charging_on_hold">ਚਾਰਜਿੰਗ ਨੂੰ ਰੋਕਿਆ ਗਿਆ ਹੈ</string>
     <string name="battery_info_status_charging_slow">ਹੌਲੀ ਚਾਰਜ ਹੋ ਰਹੀ ਹੈ</string>
     <string name="battery_info_status_charging_v2">ਚਾਰਜ ਹੋ ਰਹੀ ਹੈ</string>
     <string name="battery_info_status_charging_wireless">ਬਿਨਾਂ ਤਾਰ ਤੋਂ ਚਾਰਜ ਹੋ ਰਹੀ ਹੈ</string>
     <string name="battery_info_status_discharging">ਚਾਰਜ ਨਹੀਂ ਹੋ ਰਿਹਾ</string>
     <string name="battery_info_status_full">ਬੈਟਰੀ ਚਾਰਜ ਹੋ ਗਈ</string>
     <string name="battery_info_status_full_charged">ਪੂਰੀ ਚਾਰਜ ਹੋ ਗਈ ਹੈ</string>
-    <string name="battery_info_status_not_charging">ਕਨੈਕਟ ਹੋ ਗਿਆ, ਪਰ ਚਾਰਜ ਨਹੀਂ ਹੋ ਰਿਹਾ ਹੈ</string>
     <string name="battery_info_status_unknown">ਅਗਿਆਤ</string>
     <string name="blob_expires_text">ਮਿਆਦ %s ਨੂੰ ਮੁੱਕ ਜਾਵੇਗੀ</string>
     <string name="blob_id_text">ਸਾਂਝਾ ਕੀਤੇ ਡਾਟੇ ਦੀ ਆਈਡੀ: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">ਐਕਸਟ੍ਰੀਮ ਬੈਟਰੀ ਸੇਵਰ ਮਦਦ</string>
     <string name="education_screen_title">ਜ਼ਿਆਦਾਤਰ ਐਪਾਂ ਨੂੰ ਰੋਕਿਆ ਗਿਆ ਹੈ</string>
     <string name="enable_adb">USB ਡੀਬੱਗਿੰਗ</string>
-    <string name="enable_adb_summary">USB ਕਨੈਕਟ ਕੀਤੇ ਜਾਣ \'ਤੇ ਡੀਬੱਗ ਮੋਡ</string>
     <string name="enable_adb_wireless">ਵਾਇਰਲੈੱਸ ਡੀਬੱਗਿੰਗ</string>
     <string name="enable_adb_wireless_summary">ਵਾਈ-ਫਾਈ ਕਨੈਕਟ ਹੋਣ \'ਤੇ ਡੀਬੱਗ ਮੋਡ</string>
     <string name="enable_freeform_support">ਫ੍ਰੀਫਾਰਮ ਵਿੰਡੋਜ਼ ਨੂੰ ਚਾਲੂ ਕਰੋ</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s - ਬੈਟਰੀ ਪੂਰੀ ਚਾਰਜ ਹੋਣ ਵਿੱਚ %2$s ਬਾਕੀ</string>
     <string name="power_charging_duration_v2">%1$s - %2$s ਤੱਕ ਪੂਰੀ ਤਰ੍ਹਾਂ ਚਾਰਜ ਹੋ ਜਾਵੇਗੀ</string>
     <string name="power_charging_future_paused">%1$s - ਚਾਰਜ ਹੋ ਰਹੀ ਹੈ</string>
-    <string name="power_charging_limited">%1$s - ਬੈਟਰੀ ਦੀ ਸੁਰੱਖਿਆ ਲਈ ਚਾਰਜਿੰਗ ਨੂੰ ਰੋਕਿਆ ਗਿਆ ਹੈ</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s - ਬੈਟਰੀ ਦੀ ਸੁਰੱਖਿਆ ਲਈ ਚਾਰਜਿੰਗ ਨੂੰ ਰੋਕਿਆ ਗਿਆ ਹੈ</string>
     <string name="power_discharge_by">ਲਗਭਗ %1$s ਚੱਲੇਗਾ (%2$s)</string>
     <string name="power_discharge_by_enhanced">ਤੁਹਾਡੀ ਵਰਤੋਂ ਦੇ ਆਧਾਰ \'ਤੇ ਲਗਭਗ %1$s ਚੱਲੇਗਾ (%2$s)</string>
     <string name="power_discharge_by_only">ਲਗਭਗ %1$s ਤੱਕ ਚੱਲੇਗੀ</string>

@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">Įkraunama</string>
     <string name="battery_info_status_charging_fast">Greitai įkraunama</string>
     <string name="battery_info_status_charging_fast_v2">Spartusis įkrovimas</string>
-    <string name="battery_info_status_charging_on_hold">Įkrovimas pristabdytas</string>
     <string name="battery_info_status_charging_slow">Lėtai įkraunama</string>
     <string name="battery_info_status_charging_v2">Įkraunama</string>
     <string name="battery_info_status_charging_wireless">Kraunama be laidų</string>
     <string name="battery_info_status_discharging">Nekraunama</string>
     <string name="battery_info_status_full">Įkrauta</string>
     <string name="battery_info_status_full_charged">Visiškai įkrautas</string>
-    <string name="battery_info_status_not_charging">Prijungta, bet nekraunama</string>
     <string name="battery_info_status_unknown">Nežinomas</string>
     <string name="blob_expires_text">Galiojimas baigiasi %s</string>
     <string name="blob_id_text">Bendrinamų duomenų ID: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">„Extreme Battery Saver“ pagalba</string>
     <string name="education_screen_title">Dauguma programų yra pristabdytos</string>
     <string name="enable_adb">USB derinimas</string>
-    <string name="enable_adb_summary">Derinimo režimas, kai prijungtas USB</string>
     <string name="enable_adb_wireless">Belaidžio ryšio derin.</string>
     <string name="enable_adb_wireless_summary">Derinimo režimas, kai prisijungta prie „Wi‑Fi“</string>
     <string name="enable_freeform_support">Įgalinti laisvos formos langus</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s – liko %2$s, kol bus visiškai įkrauta</string>
     <string name="power_charging_duration_v2">%1$s – bus visiškai įkrauta %2$s</string>
     <string name="power_charging_future_paused">%1$s – įkraunama</string>
-    <string name="power_charging_limited">%1$s – įkrovimas pristabdytas, siekiant apsaugoti akumuliatorių</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s – įkrovimas pristabdytas, siekiant apsaugoti akumuliatorių</string>
     <string name="power_discharge_by">Turėtų išsikrauti maždaug po %1$s (%2$s)</string>
     <string name="power_discharge_by_enhanced">Pagal tai, kaip naudojama, turėtų išsikrauti maždaug po %1$s (%2$s)</string>
     <string name="power_discharge_by_only">Turėtų išsikrauti maždaug po %1$s</string>

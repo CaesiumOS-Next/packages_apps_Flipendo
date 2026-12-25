@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">ఛార్జ్ అవుతోంది</string>
     <string name="battery_info_status_charging_fast">వేగవంతమైన ఛార్జింగ్</string>
     <string name="battery_info_status_charging_fast_v2">ఫాస్ట్ ఛార్జింగ్</string>
-    <string name="battery_info_status_charging_on_hold">ఛార్జింగ్ హోల్డ్‌లో ఉంది</string>
     <string name="battery_info_status_charging_slow">నెమ్మదిగా ఛార్జింగ్</string>
     <string name="battery_info_status_charging_v2">ఛార్జ్ అవుతోంది</string>
     <string name="battery_info_status_charging_wireless">వైర్‌లెస్ ఛార్జింగ్</string>
     <string name="battery_info_status_discharging">ఛార్జ్ కావడం లేదు</string>
     <string name="battery_info_status_full">ఛార్జ్ అయింది</string>
     <string name="battery_info_status_full_charged">పూర్తి ఛార్జ్ అయింది</string>
-    <string name="battery_info_status_not_charging">కనెక్ట్ అయి ఉంది, కానీ ఛార్జ్ అవ్వడం లేదు</string>
     <string name="battery_info_status_unknown">తెలియదు</string>
     <string name="blob_expires_text">%sన గడువు ముగుస్తుంది</string>
     <string name="blob_id_text">షేర్ చేసిన డేటా ID: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">అధునాతన బ్యాటరీ సేవర్ సహాయం</string>
     <string name="education_screen_title">చాలా యాప్‌లు పాజ్ చేయబడ్డాయి</string>
     <string name="enable_adb">USB డీబగ్గింగ్</string>
-    <string name="enable_adb_summary">USB కనెక్ట్ చేయబడినప్పుడు డీబగ్ మోడ్</string>
     <string name="enable_adb_wireless">వైర్‌లెస్ డీబగ్గింగ్</string>
     <string name="enable_adb_wireless_summary">Wi-Fi కనెక్ట్ అయి ఉన్నప్పుడు, డీబగ్ మోడ్‌లో ఉంచు</string>
     <string name="enable_freeform_support">స్వతంత్ర రూప విండోలను ఎనేబుల్ చేయండి</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s - %2$sలో పూర్తిగా ఛార్జ్ అవుతుంది</string>
     <string name="power_charging_duration_v2">%1$s - %2$sకు పూర్తిగా ఛార్జ్ అవుతుంది</string>
     <string name="power_charging_future_paused">%1$s - ఛార్జ్ అవుతోంది</string>
-    <string name="power_charging_limited">%1$s - బ్యాటరీని రక్షించడానికి ఛార్జింగ్ హోల్డ్‌లో ఉంచబడింది</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s - బ్యాటరీని రక్షించడానికి ఛార్జింగ్ హోల్డ్‌లో ఉంచబడింది</string>
     <string name="power_discharge_by">దాదాపు %1$s వరకు వస్తుంది (%2$s)</string>
     <string name="power_discharge_by_enhanced">మీ వినియోగం ఆధారంగా %1$s వరకు ఉండాలి (%2$s)</string>
     <string name="power_discharge_by_only">దాదాపు %1$s వరకు వస్తుంది</string>

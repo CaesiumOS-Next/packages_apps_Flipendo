@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">ආරෝපණය වේ</string>
     <string name="battery_info_status_charging_fast">ශීඝ්‍ර ආරෝපණය</string>
     <string name="battery_info_status_charging_fast_v2">වේගවත් ආරෝපණය</string>
-    <string name="battery_info_status_charging_on_hold">ආරෝපණය රදවාගෙන ඇත</string>
     <string name="battery_info_status_charging_slow">සෙමින් ආරෝපණය</string>
     <string name="battery_info_status_charging_v2">ආරෝපණ කෙරේ</string>
     <string name="battery_info_status_charging_wireless">නොරැහැන්ව ආරෝපණය වේ</string>
     <string name="battery_info_status_discharging">ආරෝපණය නොවේ</string>
     <string name="battery_info_status_full">අරෝපිතයි</string>
     <string name="battery_info_status_full_charged">සම්පූර්ණයෙන් ආරෝපණ වී ඇත</string>
-    <string name="battery_info_status_not_charging">සම්බන්ධයි, නමුත් ආරෝපණය නොවේ</string>
     <string name="battery_info_status_unknown">නොදනී</string>
     <string name="blob_expires_text">%s දින කල් ඉකුත් වේ</string>
     <string name="blob_id_text">බෙදා ගත් දත්ත ID: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">අතිශය බැටරි සුරැකුම් සහාය</string>
     <string name="education_screen_title">බොහෝ යෙදුම් විරාම කර ඇත</string>
     <string name="enable_adb">USB නිදොස්කරණය</string>
-    <string name="enable_adb_summary">USB සම්බන්ධ විට නිදොස් ආකාරය</string>
     <string name="enable_adb_wireless">නොරැහැන් දෝෂාවේක්ෂණය</string>
     <string name="enable_adb_wireless_summary">Wi-Fi සම්බන්ධ විට දෝෂාවේක්ෂණ ප්‍රකාරය</string>
     <string name="enable_freeform_support">අනියම් හැඩැති කවුළු සබල කරන්න</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s - සම්පූර්ණ වීමට %2$sක් ඉතිරියි</string>
     <string name="power_charging_duration_v2">%1$s - %2$s හට පෙර සම්පූර්ණයෙන් ආරෝපණ වෙයි</string>
     <string name="power_charging_future_paused">%1$s - ආරෝපණය වේ</string>
-    <string name="power_charging_limited">%1$s - බැටරිය ආරක්ෂා කිරීම සඳහා ආරෝපණය රඳවා තබා ඇත</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s - බැටරිය ආරක්ෂා කිරීම සඳහා ආරෝපණය රඳවා තබා ඇත</string>
     <string name="power_discharge_by">%1$s (%2$s) පමණ වන තෙක් තිබිය යුතුය</string>
     <string name="power_discharge_by_enhanced">%1$s පමණ වන තෙක් (%2$s) ඔබේ භාවිතය මත පදනම්ව තිබිය යුුතුය</string>
     <string name="power_discharge_by_only">%1$s පමණ වන තෙක් තිබිය යුතුය</string>

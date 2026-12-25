@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">Charging</string>
     <string name="battery_info_status_charging_fast">Charging rapidly</string>
     <string name="battery_info_status_charging_fast_v2">Fast charging</string>
-    <string name="battery_info_status_charging_on_hold">Charging on hold</string>
     <string name="battery_info_status_charging_slow">Charging slowly</string>
     <string name="battery_info_status_charging_v2">Charging</string>
     <string name="battery_info_status_charging_wireless">Charging wirelessly</string>
     <string name="battery_info_status_discharging">Not charging</string>
     <string name="battery_info_status_full">Charged</string>
     <string name="battery_info_status_full_charged">Fully charged</string>
-    <string name="battery_info_status_not_charging">Connected, but not charging</string>
     <string name="battery_info_status_unknown">Unknown</string>
     <string name="blob_expires_text">Expires on %s</string>
     <string name="blob_id_text">Shared data ID: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">Extreme Battery Saver help</string>
     <string name="education_screen_title">Most apps are paused</string>
     <string name="enable_adb">USB debugging</string>
-    <string name="enable_adb_summary">Debug mode when USB is connected</string>
     <string name="enable_adb_wireless">Wireless debugging</string>
     <string name="enable_adb_wireless_summary">Debug mode when Wi‑Fi is connected</string>
     <string name="enable_freeform_support">Enable freeform windows</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s – %2$s left until full</string>
     <string name="power_charging_duration_v2">%1$s - Fully charged by %2$s</string>
     <string name="power_charging_future_paused">%1$s – charging</string>
-    <string name="power_charging_limited">%1$s – charging on hold to protect battery</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s – Charging on hold to protect battery</string>
     <string name="power_discharge_by">Should last until about %1$s (%2$s)</string>
     <string name="power_discharge_by_enhanced">Should last until about %1$s based on your usage (%2$s)</string>
     <string name="power_discharge_by_only">Should last until about %1$s</string>

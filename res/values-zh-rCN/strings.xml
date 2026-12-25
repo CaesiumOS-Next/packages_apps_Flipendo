@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">正在充电</string>
     <string name="battery_info_status_charging_fast">正在快速充电</string>
     <string name="battery_info_status_charging_fast_v2">正在快速充电</string>
-    <string name="battery_info_status_charging_on_hold">充电已暂停</string>
     <string name="battery_info_status_charging_slow">正在慢速充电</string>
     <string name="battery_info_status_charging_v2">正在充电</string>
     <string name="battery_info_status_charging_wireless">正在无线充电</string>
     <string name="battery_info_status_discharging">未在充电</string>
     <string name="battery_info_status_full">已充满电</string>
     <string name="battery_info_status_full_charged">已充满电</string>
-    <string name="battery_info_status_not_charging">已连接，但未充电</string>
     <string name="battery_info_status_unknown">未知</string>
     <string name="blob_expires_text">到期时间是 %s</string>
     <string name="blob_id_text">共享数据 ID：%d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">超级省电模式帮助</string>
     <string name="education_screen_title">系统会暂停运行大多数应用</string>
     <string name="enable_adb">USB 调试</string>
-    <string name="enable_adb_summary">连接 USB 后启用调试模式</string>
     <string name="enable_adb_wireless">无线调试</string>
     <string name="enable_adb_wireless_summary">连接到 Wi-Fi 后启用调试模式</string>
     <string name="enable_freeform_support">启用可自由调整的窗口</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s - 还需%2$s充满</string>
     <string name="power_charging_duration_v2">%1$s - %2$s 前充满</string>
     <string name="power_charging_future_paused">%1$s - 正在充电</string>
-    <string name="power_charging_limited">%1$s - 为保护电池，已暂停充电</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s - 为保护电池，已暂停充电</string>
     <string name="power_discharge_by">目前电量为 %2$s，估计能用到%1$s</string>
     <string name="power_discharge_by_enhanced">根据您的使用情况，估计能用到%1$s（目前电量为 %2$s）</string>
     <string name="power_discharge_by_only">估计能用到%1$s</string>

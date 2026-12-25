@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">Зарядталып жатыр.</string>
     <string name="battery_info_status_charging_fast">Жылдам зарядтау</string>
     <string name="battery_info_status_charging_fast_v2">Жылдам зарядтау</string>
-    <string name="battery_info_status_charging_on_hold">Зарядтау кідіртілді.</string>
     <string name="battery_info_status_charging_slow">Баяу зарядталуда</string>
     <string name="battery_info_status_charging_v2">Зарядталып жатыр.</string>
     <string name="battery_info_status_charging_wireless">Сымсыз зарядталып жатыр</string>
     <string name="battery_info_status_discharging">Зарядталу орындалып жатқан жоқ</string>
     <string name="battery_info_status_full">Зарядталды</string>
     <string name="battery_info_status_full_charged">Толық зарядталды.</string>
-    <string name="battery_info_status_not_charging">Құрылғы жалғанған, бірақ зарядталып жатқан жоқ.</string>
     <string name="battery_info_status_unknown">Белгісіз</string>
     <string name="blob_expires_text">Аяқталу мерзімі: %s</string>
     <string name="blob_id_text">Ортақ деректер идентификаторы: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">Батареяны барынша үнемдеу режимі анықтамасы</string>
     <string name="education_screen_title">Қолданбалардың көбісі кідіртілді</string>
     <string name="enable_adb">USB арқылы түзету</string>
-    <string name="enable_adb_summary">USB жалғанғандағы түзету режимі</string>
     <string name="enable_adb_wireless">Сымсыз түзету</string>
     <string name="enable_adb_wireless_summary">Wi‑Fi желісіне жалғанған кездегі түзету режимі</string>
     <string name="enable_freeform_support">Еркін пішінді терезелерге рұқсат беру</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s: толық зарядталуға %2$s қалды</string>
     <string name="power_charging_duration_v2">%1$s - Толық заряд алуға қалған уақыт: %2$s</string>
     <string name="power_charging_future_paused">%1$s – Зарядталып жатыр</string>
-    <string name="power_charging_limited">%1$s: батареяны қорғау үшін зарядтау кідіртілді.</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s: батареяны қорғау үшін зарядтау кідіртіледі.</string>
     <string name="power_discharge_by">Шамамен %1$s (%2$s) дейін жетеді</string>
     <string name="power_discharge_by_enhanced">Пайдалануға байланысты шамамен %1$s дейін жетеді (%2$s)</string>
     <string name="power_discharge_by_only">Шамамен %1$s дейін жетеді</string>

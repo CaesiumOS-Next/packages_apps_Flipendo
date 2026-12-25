@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">Цэнэглэж байна</string>
     <string name="battery_info_status_charging_fast">Хурдан цэнэглэж байна</string>
     <string name="battery_info_status_charging_fast_v2">Шуурхай цэнэглэх</string>
-    <string name="battery_info_status_charging_on_hold">Цэнэглэхийг хүлээлгэд оруулсан</string>
     <string name="battery_info_status_charging_slow">Удаан цэнэглэж байна</string>
     <string name="battery_info_status_charging_v2">Цэнэглэж байна</string>
     <string name="battery_info_status_charging_wireless">Утасгүй цэнэглэж байна</string>
     <string name="battery_info_status_discharging">Цэнэглэхгүй байна</string>
     <string name="battery_info_status_full">Цэнэглэсэн</string>
     <string name="battery_info_status_full_charged">Бүрэн цэнэглэсэн</string>
-    <string name="battery_info_status_not_charging">Холбогдсон ч цэнэглэхгүй байна</string>
     <string name="battery_info_status_unknown">Тодорхойгүй</string>
     <string name="blob_expires_text">Хугацаа нь %s-д дуусна</string>
     <string name="blob_id_text">Хуваалцсан өгөгдлийн ID: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">Дээд зэргээр батарей хэмнэгчийн тусламж</string>
     <string name="education_screen_title">Ихэнх аппыг түр зогсоосон</string>
     <string name="enable_adb">USB дебаг</string>
-    <string name="enable_adb_summary">USB холбогдсон үеийн согог засах горим</string>
     <string name="enable_adb_wireless">Wireless debugging</string>
     <string name="enable_adb_wireless_summary">Wi-Fi холбогдсон үед дебаг хийх горим</string>
     <string name="enable_freeform_support">Чөлөөт хэлбэрийн цонхыг идэвхжүүлэх</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s - дүүрэх хүртэл %2$s үлдсэн</string>
     <string name="power_charging_duration_v2">%1$s - %2$s гэхэд бүрэн цэнэглэгдэнэ</string>
     <string name="power_charging_future_paused">%1$s - Цэнэглэж байна</string>
-    <string name="power_charging_limited">%1$s - Батарейг хамгаалахын тулд цэнэглэхийг хүлээлгэсэн</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s - Батарейг хамгаалахын тулд цэнэглэхийг хүлээлгэсэн</string>
     <string name="power_discharge_by">Ойролцоогоор %1$s хүртэл барих ёстой (%2$s)</string>
     <string name="power_discharge_by_enhanced">Таны хэрэглээнд (%2$s) тулгуурлан ойролцоогоор %1$s хүртэл барих ёстой</string>
     <string name="power_discharge_by_only">Ойролцоогоор %1$s хүртэл барих ёстой</string>

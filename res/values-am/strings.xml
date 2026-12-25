@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">ኃይል በመሙላት ላይ</string>
     <string name="battery_info_status_charging_fast">ኃይል በፍጥነት በመሙላት ላይ</string>
     <string name="battery_info_status_charging_fast_v2">ፈጣን መሙያ</string>
-    <string name="battery_info_status_charging_on_hold">ኃይል መሙላት በይቆይ ላይ</string>
     <string name="battery_info_status_charging_slow">ኃይል በዝግታ በመሙላት ላይ</string>
     <string name="battery_info_status_charging_v2">ኃይል በመሙላት ላይ</string>
     <string name="battery_info_status_charging_wireless">በገመድ-አልባ ኃይል በመሙላት ላይ</string>
     <string name="battery_info_status_discharging">ባትሪ እየሞላ አይደለም</string>
     <string name="battery_info_status_full">ባትሪ ሞልቷል</string>
     <string name="battery_info_status_full_charged">ሙሉ ለሙሉ ኃይል ተሞልቷል</string>
-    <string name="battery_info_status_not_charging">ተገናኝቷል፣ ነገር ግን ኃይል እየሞላ አይደለም</string>
     <string name="battery_info_status_unknown">ያልታወቀ</string>
     <string name="blob_expires_text">በ%s ላይ የአገልግሎት ጊዜው ያበቃል</string>
     <string name="blob_id_text">የተጋራ ውሂብ መታወቂያ፦ %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">ከፍተኛ የባትሪ ቆጣቢ እገዛ</string>
     <string name="education_screen_title">አብዛኛዎቹ መተግበሪያዎች ባሉበት ቆመዋል</string>
     <string name="enable_adb">የUSB አራሚ</string>
-    <string name="enable_adb_summary">USB ሲያያዝ የአርም ሁኔታ</string>
     <string name="enable_adb_wireless">ገመድ-አልባ debugging</string>
     <string name="enable_adb_wireless_summary">Wi-Fi ሲገናኝ የማረም ሁነታ</string>
     <string name="enable_freeform_support">የነጻ ቅርጽ መስኮቶችን ያንቁ</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s - እስኪሞላ ድረስ %2$s ይቀራል</string>
     <string name="power_charging_duration_v2">%1$s - እስከ %2$s ሙሉ ለሙሉ ይሞላል</string>
     <string name="power_charging_future_paused">%1$s - ኃይል በመሙላት ላይ</string>
-    <string name="power_charging_limited">%1$s - ባትሪን ለመጠበቅ ኃይል መሙላት በይቆይ ላይ</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s - ባትሪን ለመጠበቅ ኃይል መሙላት በይቆይ ላይ</string>
     <string name="power_discharge_by">እስከ %1$s (%2$s) ገደማ ድረስ መቆየት አለበት</string>
     <string name="power_discharge_by_enhanced">በአጠቃቀምዎ (%2$s) መሠረት እስከ %1$s ገደማ መቆየት አለበት</string>
     <string name="power_discharge_by_only">እስከ %1$s ገደማ መቆየት አለበት</string>

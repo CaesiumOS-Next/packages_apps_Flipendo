@@ -28,14 +28,12 @@
     <string name="battery_info_status_charging_dock">(M)[Çĥåŕĝîñĝ one two]</string>
     <string name="battery_info_status_charging_fast">(M)[Çĥåŕĝîñĝ ŕåþîðļý one two three]</string>
     <string name="battery_info_status_charging_fast_v2">(M)[Fåšţ çĥåŕĝîñĝ one two]</string>
-    <string name="battery_info_status_charging_on_hold">(M)[Çĥåŕĝîñĝ öñ ĥöļð one two three]</string>
     <string name="battery_info_status_charging_slow">(M)[Çĥåŕĝîñĝ šļöŵļý one two three]</string>
     <string name="battery_info_status_charging_v2">(M)[Çĥåŕĝîñĝ one two]</string>
     <string name="battery_info_status_charging_wireless">(M)[Çĥåŕĝîñĝ ŵîŕéļéššļý one two three]</string>
     <string name="battery_info_status_discharging">(M)[Ñöţ çĥåŕĝîñĝ one two]</string>
     <string name="battery_info_status_full">(M)[Çĥåŕĝéð one two]</string>
     <string name="battery_info_status_full_charged">(M)[Fûļļý Çĥåŕĝéð one two]</string>
-    <string name="battery_info_status_not_charging">(M)[Çöññéçţéð, ɓûţ ñöţ çĥåŕĝîñĝ one two three four]</string>
     <string name="battery_info_status_unknown">(M)[Ûñķñöŵñ one two]</string>
     <string name="battery_meter_very_low_overlay_symbol">(M)[¡ one]</string>
     <string name="blob_expires_text">(M)[Éхþîŕéš åţ %s one two]</string>
@@ -282,7 +280,6 @@
     <string name="education_screen_label">(M)[Éхţŕéḿé βåţţéŕý ŠåVéŕ ĥéļþ one two three four]</string>
     <string name="education_screen_title">(M)[Ḿöšţ åþþš åŕé þåûšéð one two three]</string>
     <string name="enable_adb">(M)[ÛŠβ ðéɓûĝĝîñĝ one two]</string>
-    <string name="enable_adb_summary">(M)[Ðéɓûĝ ḿöðé ŵĥéñ ÛŠβ îš çöññéçţéð one two three four]</string>
     <string name="enable_adb_wireless">(M)[Ŵîŕéļéšš ðéɓûĝĝîñĝ one two three]</string>
     <string name="enable_adb_wireless_summary">(M)[Ðéɓûĝ ḿöðé ŵĥéñ Ŵî‑Fî îš çöññéçţéð one two three four five]</string>
     <string name="enable_freeform_support">(M)[Éñåɓļé ƒŕééƒöŕḿ ŵîñðöŵš one two three]</string>
@@ -533,8 +530,6 @@
     <string name="power_charging_duration">(M)[%1$s - %2$s ļéƒţ ûñţîļ ƒûļļ one two three]</string>
     <string name="power_charging_duration_v2">(M)[%1$s - Fûļļý çĥåŕĝéð ɓý %2$s one two three]</string>
     <string name="power_charging_future_paused">(M)[%1$s - Çĥåŕĝîñĝ one two]</string>
-    <string name="power_charging_limited">(M)[%1$s - Çĥåŕĝîñĝ öñ ĥöļð ţö þŕöţéçţ ɓåţţéŕý one two three four five]</string>
-    <string name="power_charging_on_hold_settings_home_page">(M)[%1$s - Çĥåŕĝîñĝ öñ ĥöļð ţö þŕöţéçţ ɓåţţéŕý one two three four five]</string>
     <string name="power_discharge_by">(M)[Šĥöûļð ļåšţ ûñţîļ åɓöûţ %1$s (%2$s) one two three four]</string>
     <string name="power_discharge_by_enhanced">(M)[Šĥöûļð ļåšţ ûñţîļ åɓöûţ %1$s ɓåšéð öñ ýöûŕ ûšåĝé (%2$s) one two three four five six]</string>
     <string name="power_discharge_by_only">(M)[Šĥöûļð ļåšţ ûñţîļ åɓöûţ %1$s one two three]</string>

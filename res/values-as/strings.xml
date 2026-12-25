@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">চাৰ্জ কৰি থকা হৈছে</string>
     <string name="battery_info_status_charging_fast">দ্ৰুততাৰে চাৰ্জ হৈছে</string>
     <string name="battery_info_status_charging_fast_v2">দ্ৰুত চাৰ্জিং</string>
-    <string name="battery_info_status_charging_on_hold">চাৰ্জিং স্থগিত ৰখা হৈছে</string>
     <string name="battery_info_status_charging_slow">লাহে লাহে চাৰ্জ হৈছে</string>
     <string name="battery_info_status_charging_v2">চাৰ্জ হৈ আছে</string>
     <string name="battery_info_status_charging_wireless">বেতাঁৰৰ মাধ্যমেৰে চাৰ্জ হৈ আছে</string>
     <string name="battery_info_status_discharging">চাৰ্জ কৰা নাই</string>
     <string name="battery_info_status_full">চাৰ্জ হ’ল</string>
     <string name="battery_info_status_full_charged">সম্পূৰ্ণ চাৰ্জ হৈছে</string>
-    <string name="battery_info_status_not_charging">সংযোজিত হৈছে, কিন্তু চাৰ্জ হৈ থকা নাই</string>
     <string name="battery_info_status_unknown">অজ্ঞাত</string>
     <string name="blob_expires_text">%sত ম্যাদ উকলিব</string>
     <string name="blob_id_text">শ্বেয়াৰ কৰা ডেটাৰ আইডি: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">চৰম বেটাৰী সঞ্চয়কাৰী সম্পৰ্কীয় সহায়</string>
     <string name="education_screen_title">অধিকাংশ এপ্‌ পজ কৰি দিয়া হয়</string>
     <string name="enable_adb">ইউএছবি ডিবাগিং</string>
-    <string name="enable_adb_summary">ইউএছবি সংযোগ হৈ থকাৰ অৱস্থাত ডিবাগ ম\'ড</string>
     <string name="enable_adb_wireless">ৱায়াৰলেচ ডি\'বাগিং</string>
     <string name="enable_adb_wireless_summary">ৱাই-ফাই সংযোজিত হৈ থকা সময়ত ডিবাগ ম’ড</string>
     <string name="enable_freeform_support">ফ্ৰিফৰ্ম ৱিণ্ড\'জ সক্ষম কৰক</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">সম্পূৰ্ণ হ’বলৈ %1$s - %2$s বাকী আছে</string>
     <string name="power_charging_duration_v2">%1$s - %2$sৰ ভিতৰত সম্পূৰ্ণৰূপে চাৰ্জ হ’ব</string>
     <string name="power_charging_future_paused">%1$s ‑ চাৰ্জ হৈ আছে</string>
-    <string name="power_charging_limited">%1$s - বেটাৰী সুৰক্ষিত কৰিবলৈ চাৰ্জিং স্থগিত ৰখা হৈছে</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s - বেটাৰী সুৰক্ষিত কৰিবলৈ চাৰ্জিং স্থগিত ৰখা হৈছে</string>
     <string name="power_discharge_by">বেটাৰি আনুমানিকভাৱে %1$s লৈকে চলিব (%2$s)</string>
     <string name="power_discharge_by_enhanced">আপোনাৰ ব্যৱহাৰৰ ওপৰত ভিত্তি কৰি বেটাৰি আনুমানিকভাৱে %1$s লৈকে চলিব (%2$s)</string>
     <string name="power_discharge_by_only">বেটাৰি আনুমানিকভাৱে %1$s লৈকে চলিব</string>

@@ -1,6 +1,6 @@
 package com.google.android.flipendo.receiver;
 
-import android.hardware.google.pixel.vendor.PixelAtoms;
+import com.google.android.flipendo.logging.PixelAtoms;
 import android.app.Notification;
 import android.app.Service;
 import android.content.Context;

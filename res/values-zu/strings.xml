@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">Iyashaja</string>
     <string name="battery_info_status_charging_fast">Ishaja ngokushesha</string>
     <string name="battery_info_status_charging_fast_v2">Ishaja ngokushesha</string>
-    <string name="battery_info_status_charging_on_hold">Ukushaja kumisiwe</string>
     <string name="battery_info_status_charging_slow">Ishaja kancane</string>
     <string name="battery_info_status_charging_v2">Iyashaja</string>
     <string name="battery_info_status_charging_wireless">Iyashaja ngaphandle kwentambo</string>
     <string name="battery_info_status_discharging">Ayishaji</string>
     <string name="battery_info_status_full">Kushajiwe</string>
     <string name="battery_info_status_full_charged">Ishaje Ngokuphelele</string>
-    <string name="battery_info_status_not_charging">Ixhunyiwe, kodwa ayishaji</string>
     <string name="battery_info_status_unknown">Akwaziwa</string>
     <string name="blob_expires_text">Iphelelwa yisikhathi ngo-%s</string>
     <string name="blob_id_text">Idatha ye-ID eyabiwe: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">Usizo Lokonga Ibhethri Okuthuthukisiwe</string>
     <string name="education_screen_title">Izinhlelo zokusebenza eziningi ziphunyuziwe</string>
     <string name="enable_adb">Ukulungisa iphutha le-USB</string>
-    <string name="enable_adb_summary">Lungisa iphutha lemodi lapho i-USB ixhunyiwe</string>
     <string name="enable_adb_wireless">Ukulungisa amaphutha okungenantambo</string>
     <string name="enable_adb_wireless_summary">Imodi yokususa iphutha lapho i-Wi-Fi ixhunyiwe</string>
     <string name="enable_freeform_support">Nika amandla amawindi e-freeform</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s - %2$s okusele kuze kugcwale</string>
     <string name="power_charging_duration_v2">%1$s • Ishajwe ngokugcwele ngo-%2$s</string>
     <string name="power_charging_future_paused">Iku-%1$s ‑ Iyashaja</string>
-    <string name="power_charging_limited">%1$s - Ukushaja kumisiwe ukuze kuvikelwe ibhethri</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s - Ukushaja kumisiwe ukuze kuvikelwe ibhethri</string>
     <string name="power_discharge_by">Kumele ihlale cishe kube ngu-%1$s (%2$s)</string>
     <string name="power_discharge_by_enhanced">Kumele ihlale cishe kube ngu-%1$s kusukela ekusetshenzisweni kwakho (%2$s)</string>
     <string name="power_discharge_by_only">Kumele ihlale cishe kube ngu-%1$s</string>

@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">Заряджання</string>
     <string name="battery_info_status_charging_fast">Швидке заряджання</string>
     <string name="battery_info_status_charging_fast_v2">Швидке заряджання</string>
-    <string name="battery_info_status_charging_on_hold">Заряджання призупинено</string>
     <string name="battery_info_status_charging_slow">Повільне заряджання</string>
     <string name="battery_info_status_charging_v2">Заряджання</string>
     <string name="battery_info_status_charging_wireless">Бездротове заряджання</string>
     <string name="battery_info_status_discharging">Не заряджається</string>
     <string name="battery_info_status_full">Заряджено</string>
     <string name="battery_info_status_full_charged">Повністю заряджено</string>
-    <string name="battery_info_status_not_charging">Пристрій підключено, але він не заряджається</string>
     <string name="battery_info_status_unknown">Невідомо</string>
     <string name="blob_expires_text">Термін дії завершується %s</string>
     <string name="blob_id_text">Ідентифікатор спільних даних: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">Довідка для режиму екстремального енергозбереження</string>
     <string name="education_screen_title">Більшість додатків призупинено</string>
     <string name="enable_adb">Налагодження USB</string>
-    <string name="enable_adb_summary">Вмикати налагодження, коли телефон підключено через USB</string>
     <string name="enable_adb_wireless">Налагодження через Wi-Fi</string>
     <string name="enable_adb_wireless_summary">Вмикати режим налагодження, коли пристрій підключено до мережі Wi-Fi</string>
     <string name="enable_freeform_support">Увімкнути вікна довільного формату</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s – %2$s до повного заряду</string>
     <string name="power_charging_duration_v2">%1$s - Повністю зарядиться до %2$s</string>
     <string name="power_charging_future_paused">%1$s – заряджається</string>
-    <string name="power_charging_limited">%1$s – заряджання призупинено, щоб захистити акумулятор</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s – заряджання призупинено, щоб захистити акумулятор</string>
     <string name="power_discharge_by">Вистачить приблизно до %1$s (%2$s)</string>
     <string name="power_discharge_by_enhanced">На основі даних про використання (%2$s), вистачить приблизно до %1$s</string>
     <string name="power_discharge_by_only">Вистачить приблизно до %1$s</string>

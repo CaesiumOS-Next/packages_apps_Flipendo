@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">កំពុងសាកថ្ម</string>
     <string name="battery_info_status_charging_fast">កំពុងសាកថ្មយ៉ាងឆាប់រហ័ស</string>
     <string name="battery_info_status_charging_fast_v2">ការសាកថ្មរហ័ស</string>
-    <string name="battery_info_status_charging_on_hold">កំពុងផ្អាកការសាកថ្ម</string>
     <string name="battery_info_status_charging_slow">កំពុង​សាកថ្មយឺត</string>
     <string name="battery_info_status_charging_v2">កំពុងសាកថ្ម</string>
     <string name="battery_info_status_charging_wireless">កំពុង​សាកថ្ម​ឥតខ្សែ</string>
     <string name="battery_info_status_discharging">មិនកំពុង​សាក​ថ្ម</string>
     <string name="battery_info_status_full">បាន​សាក​ថ្មពេញ</string>
     <string name="battery_info_status_full_charged">បានសាក​ថ្មពេញ</string>
-    <string name="battery_info_status_not_charging">បានភ្ជាប់ តែមិនកំពុងសាកថ្មទេ</string>
     <string name="battery_info_status_unknown">មិន​ស្គាល់</string>
     <string name="blob_expires_text">ផុតកំណត់​នៅថ្ងៃទី %s</string>
     <string name="blob_id_text">លេខសម្គាល់​ទិន្នន័យ​ដែលបាន​ចែករំលែក៖ %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">ជំនួយ​មុខងារ​សន្សំ​ថ្មខ្លាំងបំផុត</string>
     <string name="education_screen_title">កម្មវិធីភាគច្រើន​ត្រូវបានផ្អាក</string>
     <string name="enable_adb">ការ​ជួសជុលតាម USB</string>
-    <string name="enable_adb_summary">មុខងារជួសជុល នៅពេលភ្ជាប់ USB</string>
     <string name="enable_adb_wireless">ការជួសជុល​ដោយឥតខ្សែ</string>
     <string name="enable_adb_wireless_summary">មុខងារ​ជួសជុល នៅពេល​ភ្ជាប់ Wi‑Fi</string>
     <string name="enable_freeform_support">បើកដំណើរការផ្ទាំងវិនដូទម្រង់សេរី</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s - នៅសល់ %2$s ទៀតទើបពេញ</string>
     <string name="power_charging_duration_v2">%1$s - សាកថ្មពេញនៅម៉ោង %2$s</string>
     <string name="power_charging_future_paused">%1$s - កំពុងសាកថ្ម</string>
-    <string name="power_charging_limited">%1$s - កំពុងផ្អាកការសាកថ្ម ដើម្បីការពារថ្ម</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s - កំពុងផ្អាកការសាកថ្ម ដើម្បីការពារថ្ម</string>
     <string name="power_discharge_by">គួរ​តែ​អាច​ប្រើបាន​រហូតដល់​ម៉ោងប្រហែល %1$s (%2$s)</string>
     <string name="power_discharge_by_enhanced">គួរ​តែ​អាច​ប្រើបាន​រហូតដល់​ម៉ោងប្រហែល %1$s ដោយផ្អែក​លើការ​ប្រើប្រាស់​របស់អ្នក (%2$s)</string>
     <string name="power_discharge_by_only">គួរ​តែ​អាច​ប្រើបាន​រហូតដល់​ម៉ោងប្រហែល %1$s</string>

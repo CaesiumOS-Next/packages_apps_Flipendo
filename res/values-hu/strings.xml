@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">Töltés…</string>
     <string name="battery_info_status_charging_fast">Gyorstöltés</string>
     <string name="battery_info_status_charging_fast_v2">Gyors töltés…</string>
-    <string name="battery_info_status_charging_on_hold">A töltés szünetel</string>
     <string name="battery_info_status_charging_slow">Lassú töltés</string>
     <string name="battery_info_status_charging_v2">Töltés…</string>
     <string name="battery_info_status_charging_wireless">Vezeték nélküli töltés</string>
     <string name="battery_info_status_discharging">Nem tölt</string>
     <string name="battery_info_status_full">Feltöltve</string>
     <string name="battery_info_status_full_charged">Teljesen feltöltve</string>
-    <string name="battery_info_status_not_charging">Csatlakoztatva, de nem tölt</string>
     <string name="battery_info_status_unknown">Ismeretlen</string>
     <string name="blob_expires_text">Lejárat időpontja: %s</string>
     <string name="blob_id_text">Megosztott adat azonosítója: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">Extrém akkumulátorkímélő mód súgója</string>
     <string name="education_screen_title">A legtöbb alkalmazás szüneteltetve van</string>
     <string name="enable_adb">USB hibakeresés</string>
-    <string name="enable_adb_summary">Hibakeresés mód USB csatlakoztatásakor</string>
     <string name="enable_adb_wireless">Vezeték nélküli hibakeresés</string>
     <string name="enable_adb_wireless_summary">Hibakeresési mód, amikor van Wi-Fi-kapcsolat</string>
     <string name="enable_freeform_support">Szabad formájú ablakok engedélyezése</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s – %2$s a teljes töltöttségig</string>
     <string name="power_charging_duration_v2">%1$s – Teljes feltöltés eddig: %2$s</string>
     <string name="power_charging_future_paused">%1$s – Töltés…</string>
-    <string name="power_charging_limited">%1$s – Az akkumulátor védelme érdekében a töltés szünetel</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s – Az akkumulátor védelme érdekében a töltés szünetel</string>
     <string name="power_discharge_by">Nagyjából eddig bírja: %1$s (%2$s)</string>
     <string name="power_discharge_by_enhanced">A használat alapján nagyjából eddig bírja: %1$s (%2$s)</string>
     <string name="power_discharge_by_only">Nagyjából eddig bírja: %1$s</string>

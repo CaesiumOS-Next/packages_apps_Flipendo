@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">Laddas</string>
     <string name="battery_info_status_charging_fast">Laddas snabbt</string>
     <string name="battery_info_status_charging_fast_v2">Snabbladdning</string>
-    <string name="battery_info_status_charging_on_hold">Laddningen har pausats</string>
     <string name="battery_info_status_charging_slow">Laddas långsamt</string>
     <string name="battery_info_status_charging_v2">Laddning</string>
     <string name="battery_info_status_charging_wireless">Laddas trådlöst</string>
     <string name="battery_info_status_discharging">Laddar inte</string>
     <string name="battery_info_status_full">Laddat</string>
     <string name="battery_info_status_full_charged">Fulladdad</string>
-    <string name="battery_info_status_not_charging">Ansluten men laddas inte</string>
     <string name="battery_info_status_unknown">Okänd</string>
     <string name="blob_expires_text">Upphör den %s</string>
     <string name="blob_id_text">Id för delad data: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">Hjälp med det effektivare batterisparläget</string>
     <string name="education_screen_title">De flesta appar har pausats</string>
     <string name="enable_adb">USB-felsökning</string>
-    <string name="enable_adb_summary">Felsökningsläge när USB har anslutits</string>
     <string name="enable_adb_wireless">Trådlös felsökning</string>
     <string name="enable_adb_wireless_summary">Felsökningsläge vid wifi-anslutning</string>
     <string name="enable_freeform_support">Aktivera frihandsfönster</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s – %2$s kvar tills fulladdat</string>
     <string name="power_charging_duration_v2">%1$s – fulladdad till %2$s</string>
     <string name="power_charging_future_paused">%1$s – laddas</string>
-    <string name="power_charging_limited">%1$s - Laddningen har pausats för att skydda batteriet</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s - Laddningen har pausats för att skydda batteriet</string>
     <string name="power_discharge_by">Bör räcka ungefär till klockan %1$s (%2$s)</string>
     <string name="power_discharge_by_enhanced">Bör räcka ungefär till klockan %1$s utifrån din användning (%2$s)</string>
     <string name="power_discharge_by_only">Bör räcka ungefär till klockan %1$s</string>

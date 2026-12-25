@@ -51,7 +51,7 @@ class FlipendoAppStateRecentlyUsedBridge extends FlipendoAppStateBaseBridge {
     private final SharedPreferences mSharedPreferences;
     private final Map mUnsuspendable;
     IUsageStatsManager mUsageStatsManager;
-    final List mUserIds;
+    final List<Integer> mUserIds;
     private final Map mUserToContextMap;
     private final SharedPreferences mWorkProfileSharedPreferences;
     private final String mWorkProfileSharedPreferencesKey;
@@ -122,8 +122,8 @@ class FlipendoAppStateRecentlyUsedBridge extends FlipendoAppStateBaseBridge {
     };
 
     FlipendoAppStateRecentlyUsedBridge(Context context, ApplicationsState applicationsState, FlipendoAppStateBaseBridge.Callback callback, boolean z) {
-        int workProfileUserId;
         super(applicationsState, callback);
+        int workProfileUserId;
         this.mUnsuspendable = new ArrayMap();
         this.mUserToContextMap = new ArrayMap();
         ArrayList arrayList = new ArrayList();
@@ -169,7 +169,7 @@ class FlipendoAppStateRecentlyUsedBridge extends FlipendoAppStateBaseBridge {
             arraySet.addAll(queryForUnsuspendablePackages(allApps, iIntValue));
             this.mUnsuspendable.put(num, arraySet);
         }
-        allApps.stream().filter(obj -> !isSystemAppWithoutLauncherIntent(((ApplicationsState.AppEntry) obj).info)).forEach(objValue -> FlipendoAppStateRecentlyUsedBridge.this.updateRecentlyUsedState(usageEvents, (ApplicationsState.AppEntry) objValue));
+        allApps.stream().filter(obj -> !isSystemAppWithoutLauncherIntent(((ApplicationsState.AppEntry) obj).info)).forEach(objValue -> FlipendoAppStateRecentlyUsedBridge.this.updateRecentlyUsedState((ApplicationsState.AppEntry) objValue, usageEvents));
     }
 
     @Override // com.google.android.flipendo.settings.FlipendoAppStateBaseBridge
@@ -209,15 +209,15 @@ class FlipendoAppStateRecentlyUsedBridge extends FlipendoAppStateBaseBridge {
         while (it.hasNext()) {
             final int iIntValue = ((Integer) it.next()).intValue();
             IUsageStatsManager iUsageStatsManager = this.mUsageStatsManager;
-            if (str == null) {
-                try {
+            try {
+                if (str == null) {
                     usageEventsQueryEventsForUser = iUsageStatsManager.queryEventsForUser(j2, jCurrentTimeMillis, iIntValue, this.mContext.getPackageName());
-                } catch (RemoteException e) {
-                    Log.e("EBSRecentlyUsedBridge", "Error fetching usage events: ", e);
-                    usageEventsQueryEventsForUser = null;
+                } else {
+                    usageEventsQueryEventsForUser = iUsageStatsManager.queryEventsForPackageForUser(j2, jCurrentTimeMillis, iIntValue, str, this.mContext.getPackageName());
                 }
-            } else {
-                usageEventsQueryEventsForUser = iUsageStatsManager.queryEventsForPackageForUser(j2, jCurrentTimeMillis, iIntValue, str, this.mContext.getPackageName());
+            } catch (RemoteException e) {
+                Log.e("EBSRecentlyUsedBridge", "Error fetching usage events: ", e);
+                usageEventsQueryEventsForUser = null;
             }
             if (usageEventsQueryEventsForUser != null) {
                 UsageEvents.Event event2 = new UsageEvents.Event();
@@ -405,7 +405,7 @@ class FlipendoAppStateRecentlyUsedBridge extends FlipendoAppStateBaseBridge {
         return appEntry.info.packageName;
     }
 
-    final class RecentlyUsedState {
+    static final class RecentlyUsedState {
         boolean mIsChecked;
         boolean mIsSystemApp;
         boolean mIsWorkProfile;

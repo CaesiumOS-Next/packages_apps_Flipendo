@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">Polnjenje</string>
     <string name="battery_info_status_charging_fast">Hitro polnjenje</string>
     <string name="battery_info_status_charging_fast_v2">Hitro polnjenje</string>
-    <string name="battery_info_status_charging_on_hold">Polnjenje je na čakanju</string>
     <string name="battery_info_status_charging_slow">Počasno polnjenje</string>
     <string name="battery_info_status_charging_v2">Polnjenje</string>
     <string name="battery_info_status_charging_wireless">Brezžično polnjenje</string>
     <string name="battery_info_status_discharging">Se ne polni</string>
     <string name="battery_info_status_full">Napolnjeno</string>
     <string name="battery_info_status_full_charged">Popolnoma napolnjena</string>
-    <string name="battery_info_status_not_charging">Naprava je povezana, vendar se ne polni</string>
     <string name="battery_info_status_unknown">Neznano</string>
     <string name="blob_expires_text">Poteče dne %s</string>
     <string name="blob_id_text">ID deljenih podatkov: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">Pomoč za strogo varčevanje z energijo baterije</string>
     <string name="education_screen_title">Večina aplikacij je začasno zaustavljenih</string>
     <string name="enable_adb">Odpravljanje napak prek USB-ja</string>
-    <string name="enable_adb_summary">Način za odpravljanje napak, ko je vzpostavljena povezava USB.</string>
     <string name="enable_adb_wireless">Brezžično odpravljanje napak</string>
     <string name="enable_adb_wireless_summary">Način za odpravljanje napak, ko je vzpostavljena povezava Wi‑Fi.</string>
     <string name="enable_freeform_support">Omogoči okna svobodne oblike</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s – še %2$s do napolnjenosti</string>
     <string name="power_charging_duration_v2">%1$s – popolnoma napolnjena do %2$s</string>
     <string name="power_charging_future_paused">%1$s – polnjenje</string>
-    <string name="power_charging_limited">%1$s – Zaradi zaščite baterije je polnjenje na čakanju</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s – Zaradi zaščite baterije je polnjenje na čakanju</string>
     <string name="power_discharge_by">Naprava bi morala delovati do približno %1$s (%2$s)</string>
     <string name="power_discharge_by_enhanced">Naprava bi morala glede na način uporabe (%2$s) delovati do približno %1$s</string>
     <string name="power_discharge_by_only">Moralo bi zadostovati do približno %1$s</string>

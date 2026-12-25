@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">Đang sạc</string>
     <string name="battery_info_status_charging_fast">Đang sạc nhanh</string>
     <string name="battery_info_status_charging_fast_v2">Đang sạc nhanh</string>
-    <string name="battery_info_status_charging_on_hold">Đang tạm ngưng sạc</string>
     <string name="battery_info_status_charging_slow">Đang sạc chậm</string>
     <string name="battery_info_status_charging_v2">Đang sạc</string>
     <string name="battery_info_status_charging_wireless">Đang sạc không dây</string>
     <string name="battery_info_status_discharging">Hiện không sạc</string>
     <string name="battery_info_status_full">Đã sạc</string>
     <string name="battery_info_status_full_charged">Đã sạc đầy</string>
-    <string name="battery_info_status_not_charging">Đã kết nối, nhưng không sạc</string>
     <string name="battery_info_status_unknown">Không xác định</string>
     <string name="blob_expires_text">Hết hạn vào %s</string>
     <string name="blob_id_text">Mã dữ liệu được chia sẻ: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">Trợ giúp về Trình siêu tiết kiệm pin</string>
     <string name="education_screen_title">Hầu hết ứng dụng đã bị tạm dừng</string>
     <string name="enable_adb">Gỡ lỗi qua USB</string>
-    <string name="enable_adb_summary">Bật chế độ gỡ lỗi khi kết nối USB</string>
     <string name="enable_adb_wireless">Gỡ lỗi qua Wi-Fi</string>
     <string name="enable_adb_wireless_summary">Bật chế độ gỡ lỗi khi có kết nối Wi-Fi</string>
     <string name="enable_freeform_support">Bật cửa sổ dạng tự do</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s – %2$s nữa là pin đầy</string>
     <string name="power_charging_duration_v2">%1$s – Đến %2$s pin sẽ đầy</string>
     <string name="power_charging_future_paused">%1$s – Đang sạc</string>
-    <string name="power_charging_limited">%1$s – Đang tạm ngưng sạc để bảo vệ pin</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s – Đang tạm ngưng sạc để bảo vệ pin</string>
     <string name="power_discharge_by">Pin sẽ hết vào khoảng %1$s (%2$s)</string>
     <string name="power_discharge_by_enhanced">Pin sẽ hết vào khoảng %1$s dựa trên mức sử dụng của bạn (%2$s)</string>
     <string name="power_discharge_by_only">Pin sẽ hết vào khoảng %1$s</string>

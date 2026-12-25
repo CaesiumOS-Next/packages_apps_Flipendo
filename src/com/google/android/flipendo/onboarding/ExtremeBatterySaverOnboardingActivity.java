@@ -1,6 +1,6 @@
 package com.google.android.flipendo.onboarding;
 
-import android.hardware.google.pixel.vendor.PixelAtoms;
+import com.google.android.flipendo.logging.PixelAtoms;
 import android.content.Context;
 import android.content.Intent;
 import android.os.AsyncTask;

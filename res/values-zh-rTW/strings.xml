@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">充電中</string>
     <string name="battery_info_status_charging_fast">快速充電中</string>
     <string name="battery_info_status_charging_fast_v2">快速充電</string>
-    <string name="battery_info_status_charging_on_hold">目前暫停充電</string>
     <string name="battery_info_status_charging_slow">慢速充電中</string>
     <string name="battery_info_status_charging_v2">充電中</string>
     <string name="battery_info_status_charging_wireless">正在無線充電</string>
     <string name="battery_info_status_discharging">非充電中</string>
     <string name="battery_info_status_full">充電完成</string>
     <string name="battery_info_status_full_charged">充電完成</string>
-    <string name="battery_info_status_not_charging">已連接，但未充電</string>
     <string name="battery_info_status_unknown">不明</string>
     <string name="blob_expires_text">到期時間：%s</string>
     <string name="blob_id_text">共用資料 ID：%d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">超級省電模式說明</string>
     <string name="education_screen_title">系統會暫停大多數的應用程式</string>
     <string name="enable_adb">USB 偵錯</string>
-    <string name="enable_adb_summary">連接 USB 時進入偵錯模式</string>
     <string name="enable_adb_wireless">無線偵錯</string>
     <string name="enable_adb_wireless_summary">連上 Wi-Fi 時啟用偵錯模式</string>
     <string name="enable_freeform_support">啟用自由形式視窗</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s - %2$s後充飽</string>
     <string name="power_charging_duration_v2">%1$s - %2$s 前充飽</string>
     <string name="power_charging_future_paused">%1$s - 充電中</string>
-    <string name="power_charging_limited">%1$s - 為保護電池，目前暫停充電</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s - 為保護電池，目前暫停充電</string>
     <string name="power_discharge_by">目前電量 %2$s，預估可用到%1$s</string>
     <string name="power_discharge_by_enhanced">根據你的使用情形，目前電量為 %2$s，預估可持續使用到%1$s</string>
     <string name="power_discharge_by_only">預估電力大約可使用到%1$s</string>

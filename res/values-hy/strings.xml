@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">Լիցքավորում</string>
     <string name="battery_info_status_charging_fast">Արագ լիցքավորում</string>
     <string name="battery_info_status_charging_fast_v2">Արագ լիցքավորում</string>
-    <string name="battery_info_status_charging_on_hold">Լրցքավորումը դադարեցված է</string>
     <string name="battery_info_status_charging_slow">Դանդաղ լիցքավորում</string>
     <string name="battery_info_status_charging_v2">Լիցքավորում</string>
     <string name="battery_info_status_charging_wireless">Անլար լիցքավորում</string>
     <string name="battery_info_status_discharging">Չի լիցքավորվում</string>
     <string name="battery_info_status_full">Լիցքավորված է</string>
     <string name="battery_info_status_full_charged">Լրիվ լիցքավորված է</string>
-    <string name="battery_info_status_not_charging">Սարքը միացած է, սակայն չի լիցքավորվում</string>
     <string name="battery_info_status_unknown">Անհայտ</string>
     <string name="blob_expires_text">Ժամկետը լրանում է՝ %s</string>
     <string name="blob_id_text">Հասանելի դարձված տվյալների ID՝ %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">Մարտկոցի առավելագույն տնտեսման հետ կապված օգնություն</string>
     <string name="education_screen_title">Հավելվածների մեծ մասը դադարեցված է</string>
     <string name="enable_adb">USB-ով վրիպազերծում</string>
-    <string name="enable_adb_summary">Միացնել վրիպազերծման ռեժիմը, երբ USB-ն միացված է</string>
     <string name="enable_adb_wireless">Անլար վրիպազերծում</string>
     <string name="enable_adb_wireless_summary">Ակտիվացնել վրիպազերծման ռեժիմը, երբ Wi-Fi-ը միացված է</string>
     <string name="enable_freeform_support">Թույլատրել կամայական ձևի պատուհանների ստեղծումը</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s – %2$s մինչև լրիվ լիցքավորումը</string>
     <string name="power_charging_duration_v2">%1$s – Ամբողջովին կլիցքավորվի մինչև %2$s</string>
     <string name="power_charging_future_paused">%1$s — Լիցքավորում</string>
-    <string name="power_charging_limited">%1$s – Լիցքավորումը դադարեցվել է՝ մարտկոցը պաշտպանելու համար</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s – Լիցքավորումը դադարեցվել է՝ մարտկոցը պաշտպանելու համար</string>
     <string name="power_discharge_by">Լիցքը (%2$s) պետք է որ բավականացնի մինչև %1$s</string>
     <string name="power_discharge_by_enhanced">Լիցքը (%2$s) պետք է որ բավականացնի մինչև %1$s՝ կախված օգտագործումից</string>
     <string name="power_discharge_by_only">Լիցքը պետք է որ բավականացնի մինչև %1$s</string>

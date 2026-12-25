@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">Í hleðslu</string>
     <string name="battery_info_status_charging_fast">Hröð hleðsla</string>
     <string name="battery_info_status_charging_fast_v2">Hraðhleðsla</string>
-    <string name="battery_info_status_charging_on_hold">Hleðsla í bið</string>
     <string name="battery_info_status_charging_slow">Hæg hleðsla</string>
     <string name="battery_info_status_charging_v2">Í hleðslu</string>
     <string name="battery_info_status_charging_wireless">Hleður þráðlaust</string>
     <string name="battery_info_status_discharging">Ekki í hleðslu</string>
     <string name="battery_info_status_full">Fullhlaðin</string>
     <string name="battery_info_status_full_charged">Full hleðsla</string>
-    <string name="battery_info_status_not_charging">Tækið er tengt en hleðst ekki</string>
     <string name="battery_info_status_unknown">Óþekkt</string>
     <string name="blob_expires_text">Rennur út þann %s</string>
     <string name="blob_id_text">Deilt gagnaauðkenni: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">Hjálp fyrir ofurrafhlöðusparnað</string>
     <string name="education_screen_title">Flest forrit eru í bið</string>
     <string name="enable_adb">USB-villuleit</string>
-    <string name="enable_adb_summary">Villuleitarstilling þegar USB er tengt.</string>
     <string name="enable_adb_wireless">Þráðlaus villuleit</string>
     <string name="enable_adb_wireless_summary">Villuleitarstilling þegar Wi-Fi er tengt</string>
     <string name="enable_freeform_support">Virkja glugga með frjálsu sniði</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s - %2$s fram að fullri hleðslu</string>
     <string name="power_charging_duration_v2">%1$s - Fullhlaðið kl. %2$s</string>
     <string name="power_charging_future_paused">%1$s ‑ Í hleðslu</string>
-    <string name="power_charging_limited">%1$s – Hleðsla í bið til að vernda rafhlöðuna</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s – Hleðsla í bið til að vernda rafhlöðuna</string>
     <string name="power_discharge_by">Ætti að endast til u.þ.b. %1$s (%2$s)</string>
     <string name="power_discharge_by_enhanced">Ætti að endast til u.þ.b. %1$s miðað við notkun þína (%2$s)</string>
     <string name="power_discharge_by_only">Ætti að endast til u.þ.b. %1$s</string>

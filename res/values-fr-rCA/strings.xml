@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">Recharge en cours…</string>
     <string name="battery_info_status_charging_fast">Recharge rapide</string>
     <string name="battery_info_status_charging_fast_v2">Recharge rapide</string>
-    <string name="battery_info_status_charging_on_hold">Recharge en pause</string>
     <string name="battery_info_status_charging_slow">Recharge lente</string>
     <string name="battery_info_status_charging_v2">Recharge</string>
     <string name="battery_info_status_charging_wireless">En recharge sans fil</string>
     <string name="battery_info_status_discharging">N\'est pas en charge</string>
     <string name="battery_info_status_full">Chargée</string>
     <string name="battery_info_status_full_charged">Complètement rechargée</string>
-    <string name="battery_info_status_not_charging">Appareil connecté, mais pas en cours de recharge</string>
     <string name="battery_info_status_unknown">Inconnu</string>
     <string name="blob_expires_text">Expirent le %s</string>
     <string name="blob_id_text">Identifiant de données partagées : %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">Aide pour le niveau Extrême de l\'économiseur de pile</string>
     <string name="education_screen_title">La plupart des applis sont interrompues</string>
     <string name="enable_adb">Débogage USB</string>
-    <string name="enable_adb_summary">Mode Débogage lorsqu\'un câble USB est connecté</string>
     <string name="enable_adb_wireless">Débogage sans fil</string>
     <string name="enable_adb_wireless_summary">Mode Débogage lorsque le Wi-Fi est connecté</string>
     <string name="enable_freeform_support">Activer les fenêtres de forme libre</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s (%2$s jusqu\'à la recharge complète)</string>
     <string name="power_charging_duration_v2">%1$s – Recharge complète d\'ici %2$s</string>
     <string name="power_charging_future_paused">%1$s – Recharge en cours…</string>
-    <string name="power_charging_limited">%1$s – La recharge a été mise en pause pour protéger la pile</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s – La recharge a été mise en pause pour protéger la pile</string>
     <string name="power_discharge_by">Devrait durer jusqu\'à environ %1$s (%2$s)</string>
     <string name="power_discharge_by_enhanced">Devrait durer jusqu\'à environ %1$s, en fonction de votre usage (%2$s)</string>
     <string name="power_discharge_by_only">Devrait durer jusqu\'à environ %1$s</string>

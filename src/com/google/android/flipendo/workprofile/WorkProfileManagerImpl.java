@@ -108,6 +108,7 @@ public final class WorkProfileManagerImpl implements WorkProfileManager {
         try {
             return ((UserHandle) workProfile.get()).getIdentifier() == this.mActivityTaskManager.getLastResumedActivityUserId();
         } catch (RemoteException unused) {
+            return false;
         }
     }
 

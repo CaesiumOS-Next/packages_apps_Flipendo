@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">Laai tans</string>
     <string name="battery_info_status_charging_fast">Laai tans vinnig</string>
     <string name="battery_info_status_charging_fast_v2">Laai vinnig</string>
-    <string name="battery_info_status_charging_on_hold">Laai wag tans</string>
     <string name="battery_info_status_charging_slow">Laai tans stadig</string>
     <string name="battery_info_status_charging_v2">Laai tans</string>
     <string name="battery_info_status_charging_wireless">Laai tans draadloos</string>
     <string name="battery_info_status_discharging">Laai nie</string>
     <string name="battery_info_status_full">Gelaai</string>
     <string name="battery_info_status_full_charged">Volgelaai</string>
-    <string name="battery_info_status_not_charging">Gekoppel, maar laai nie</string>
     <string name="battery_info_status_unknown">Onbekend</string>
     <string name="blob_expires_text">Verval op %s</string>
     <string name="blob_id_text">Gedeelde data-ID: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">Superbatterybespaarder-hulp</string>
     <string name="education_screen_title">Die meeste programme is onderbreek</string>
     <string name="enable_adb">USB-ontfouting</string>
-    <string name="enable_adb_summary">In ontfoutmodus wanneer USB gekoppel is</string>
     <string name="enable_adb_wireless">Draadlose ontfouting</string>
     <string name="enable_adb_wireless_summary">Ontfoutingmodus wanneer wi-fi gekoppel is</string>
     <string name="enable_freeform_support">Aktiveer vormvrye vensters</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s – %2$s oor tot vol</string>
     <string name="power_charging_duration_v2">%1$s – Volgelaai teen %2$s</string>
     <string name="power_charging_future_paused">%1$s – Laai tans</string>
-    <string name="power_charging_limited">%1$s – Laaiproses is onderbreek om battery te beskerm</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s – Laaiproses is onderbreek om battery te beskerm</string>
     <string name="power_discharge_by">Sal waarskynlik hou tot omtrent %1$s (%2$s)</string>
     <string name="power_discharge_by_enhanced">Sal op grond van jou gebruik waarskynlik hou tot omtrent %1$s (%2$s)</string>
     <string name="power_discharge_by_only">Sal waarskynlik hou tot omtrent %1$s</string>

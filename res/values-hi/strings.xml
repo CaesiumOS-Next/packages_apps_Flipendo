@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">चार्ज हो रहा है</string>
     <string name="battery_info_status_charging_fast">तेज़ी से चार्ज हो रही है</string>
     <string name="battery_info_status_charging_fast_v2">फ़ास्ट चार्जिंग</string>
-    <string name="battery_info_status_charging_on_hold">फ़ोन को चार्ज होने से रोक दिया गया है</string>
     <string name="battery_info_status_charging_slow">धीरे चार्ज हो रही है</string>
     <string name="battery_info_status_charging_v2">चार्ज हो रही है</string>
     <string name="battery_info_status_charging_wireless">वायरलेस चार्जिंग</string>
     <string name="battery_info_status_discharging">चार्ज नहीं हो रही है</string>
     <string name="battery_info_status_full">चार्ज हो गई</string>
     <string name="battery_info_status_full_charged">बैटरी पूरी चार्ज है</string>
-    <string name="battery_info_status_not_charging">फ़ोन कनेक्ट है, लेकिन चार्ज नहीं हो रहा</string>
     <string name="battery_info_status_unknown">अज्ञात</string>
     <string name="blob_expires_text">डेटा का ऐक्सेस %s को खत्म हो जाएगा</string>
     <string name="blob_id_text">शेयर किए गए डेटा का आईडी: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">एक्स्ट्रीम बैटरी सेवर के बारे में सहायता</string>
     <string name="education_screen_title">ज़्यादातर ऐप्लिकेशन रोक दिए गए हैं</string>
     <string name="enable_adb">यूएसबी डीबग करना</string>
-    <string name="enable_adb_summary">डीबग मोड जब यूएसबी कनेक्‍ट किया गया हो</string>
     <string name="enable_adb_wireless">वायरलेस डीबगिंग</string>
     <string name="enable_adb_wireless_summary">डिवाइस के वाई-फ़ाई से कनेक्ट हाेने पर, डीबग मोड चालू करें</string>
     <string name="enable_freeform_support">फ़्रीफ़ॉर्म विंडो (एक साथ कई विंडो दिखाना) चालू करें</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s - %2$s में बैटरी पूरी चार्ज हो जाएगी</string>
     <string name="power_charging_duration_v2">%1$s - बैटरी %2$s में पूरी चार्ज हो जाएगी</string>
     <string name="power_charging_future_paused">%1$s - चार्ज हो रही है</string>
-    <string name="power_charging_limited">%1$s - बैटरी को सुरक्षित रखने के लिए, फ़ोन को चार्ज होने से रोक दिया गया है</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s - बैटरी को सुरक्षित रखने के लिए, फ़ोन को चार्ज होने से रोक दिया गया है</string>
     <string name="power_discharge_by">बैटरी करीब %1$s चलेगी (%2$s)</string>
     <string name="power_discharge_by_enhanced">आपके इस्तेमाल के हिसाब से बैटरी करीब %1$s तक चलेगी (%2$s)</string>
     <string name="power_discharge_by_only">बैटरी करीब %1$s तक चलेगी</string>

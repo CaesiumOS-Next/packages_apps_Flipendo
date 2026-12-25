@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">ચાર્જ થઈ રહ્યું છે</string>
     <string name="battery_info_status_charging_fast">ઝડપથી ચાર્જ થાય છે</string>
     <string name="battery_info_status_charging_fast_v2">ઝડપી ચાર્જિંગ</string>
-    <string name="battery_info_status_charging_on_hold">ચાર્જિંગ હોલ્ડ પર રાખવામાં આવ્યું</string>
     <string name="battery_info_status_charging_slow">ધીમેથી ચાર્જ થાય છે</string>
     <string name="battery_info_status_charging_v2">ચાર્જ થઈ રહ્યું છે</string>
     <string name="battery_info_status_charging_wireless">વાયરલેસથી ચાર્જિંગ</string>
     <string name="battery_info_status_discharging">ચાર્જ થઈ રહ્યું નથી</string>
     <string name="battery_info_status_full">ચાર્જ થયું</string>
     <string name="battery_info_status_full_charged">સંપૂર્ણપણે ચાર્જ છે</string>
-    <string name="battery_info_status_not_charging">કનેક્ટેડ છે, પરંતુ ચાર્જ થઈ રહ્યું નથી</string>
     <string name="battery_info_status_unknown">અજાણ્યું</string>
     <string name="blob_expires_text">%sના રોજ સમયસીમા સમાપ્ત થશે</string>
     <string name="blob_id_text">શેર કરેલા ડેટાનું ID: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">એક્સ્ટ્રીમ બૅટરી સેવર માટેની સહાય</string>
     <string name="education_screen_title">મોટા ભાગની ઍપ થોભાવવામાં આવી છે</string>
     <string name="enable_adb">USB ડિબગીંગ</string>
-    <string name="enable_adb_summary">જ્યારે USB કનેક્ટ કરેલું હોય ત્યારે ડિબગ મોડ</string>
     <string name="enable_adb_wireless">વાયરલેસ ડિબગીંગ</string>
     <string name="enable_adb_wireless_summary">વાઇ-ફાઇ કનેક્ટ કરેલું હોય ત્યારે ડિબગ મોડ</string>
     <string name="enable_freeform_support">ફ્રીફોર્મ વિન્ડો ચાલુ કરો</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s - પૂર્ણ ચાર્જ થવામાં %2$s બાકી છે</string>
     <string name="power_charging_duration_v2">%1$s - %2$s સુધીમાં સંપૂર્ણ ચાર્જ થશે</string>
     <string name="power_charging_future_paused">%1$s - ચાર્જિંગ</string>
-    <string name="power_charging_limited">%1$s - બૅટરીને સુરક્ષિત રાખવા માટે, ચાર્જિંગ હોલ્ડ પર રાખવામાં આવ્યું છે</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s - બૅટરીને સુરક્ષિત રાખવા માટે, ચાર્જિંગ હોલ્ડ પર રાખવામાં આવ્યું છે</string>
     <string name="power_discharge_by">લગભગ %1$s સુધી ચાલવી જોઈએ (%2$s)</string>
     <string name="power_discharge_by_enhanced">તમારા વપરાશના આધારે લગભગ %1$s સુધી ચાલવી જોઈએ (%2$s)</string>
     <string name="power_discharge_by_only">લગભગ %1$s સુધી ચાલવી જોઈએ</string>

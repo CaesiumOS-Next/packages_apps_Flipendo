@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">चार्ज होत आहे</string>
     <string name="battery_info_status_charging_fast">वेगाने चार्ज होत आहे</string>
     <string name="battery_info_status_charging_fast_v2">फास्ट चार्जिंग</string>
-    <string name="battery_info_status_charging_on_hold">चार्जिंग थांबवले आहे</string>
     <string name="battery_info_status_charging_slow">हळू चार्ज होत आहे</string>
     <string name="battery_info_status_charging_v2">चार्ज होत आहे</string>
     <string name="battery_info_status_charging_wireless">वायरलेसने चार्ज होत आहे</string>
     <string name="battery_info_status_discharging">चार्ज होत नाही</string>
     <string name="battery_info_status_full">चार्ज झाली</string>
     <string name="battery_info_status_full_charged">पूर्ण चार्ज झाली</string>
-    <string name="battery_info_status_not_charging">कनेक्ट केलेले आहे, पण चार्ज होत नाही</string>
     <string name="battery_info_status_unknown">अज्ञात</string>
     <string name="blob_expires_text">%s रोजी एक्स्पायर होईल</string>
     <string name="blob_id_text">शेअर केलेल्या डेटाचा आयडी: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">एक्स्ट्रीम बॅटरी सेव्हर मदत</string>
     <string name="education_screen_title">बहुतेक ॲप्स थांबवलेली आहेत</string>
     <string name="enable_adb">USB डीबग करणे</string>
-    <string name="enable_adb_summary">USB कनेक्ट केलेले असताना डीबग मोड</string>
     <string name="enable_adb_wireless">वायरलेस डीबगिंग</string>
     <string name="enable_adb_wireless_summary">वाय-फाय कनेक्ट केलेले असताना डीबग मोड</string>
     <string name="enable_freeform_support">freeform windows सुरू करा</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s - %2$s या वेळेत बॅटरी पूर्ण चार्ज होईल</string>
     <string name="power_charging_duration_v2">%1$s - बॅटरी %2$s पर्यंत पूर्ण चार्ज होईल</string>
     <string name="power_charging_future_paused">%1$s ‑ चार्ज होत आहे</string>
-    <string name="power_charging_limited">%1$s - बॅटरीचे संरक्षण करण्यासाठी चार्जिंग थांबवले आहे</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s - बॅटरीचे संरक्षण करण्यासाठी चार्जिंग थांबवले आहे</string>
     <string name="power_discharge_by">सुमारे %1$s पर्यंत टिकेल (%2$s)</string>
     <string name="power_discharge_by_enhanced">तुमच्या वापरावर अवलंबून सुमारे %1$s पर्यंत टिकावी (%2$s)</string>
     <string name="power_discharge_by_only">सुमारे %1$s पर्यंत टिकावी</string>

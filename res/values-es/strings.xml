@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">Cargando</string>
     <string name="battery_info_status_charging_fast">Carga rápida</string>
     <string name="battery_info_status_charging_fast_v2">Carga rápida</string>
-    <string name="battery_info_status_charging_on_hold">Carga pausada</string>
     <string name="battery_info_status_charging_slow">Carga lenta</string>
     <string name="battery_info_status_charging_v2">Cargando</string>
     <string name="battery_info_status_charging_wireless">Carga inalámbrica</string>
     <string name="battery_info_status_discharging">No se está cargando</string>
     <string name="battery_info_status_full">Cargada</string>
     <string name="battery_info_status_full_charged">Carga completa</string>
-    <string name="battery_info_status_not_charging">Conectado, pero sin cargar</string>
     <string name="battery_info_status_unknown">Desconocido</string>
     <string name="blob_expires_text">Caduca el %s</string>
     <string name="blob_id_text">ID de datos compartidos: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">Ayuda de Ahorro de batería extremo</string>
     <string name="education_screen_title">La mayoría de las aplicaciones están pausadas</string>
     <string name="enable_adb">Depuración por USB</string>
-    <string name="enable_adb_summary">Activa el modo de depuración cuando el dispositivo esté conectado por USB</string>
     <string name="enable_adb_wireless">Depuración inalámbrica</string>
     <string name="enable_adb_wireless_summary">Activa el modo de depuración cuando haya conexión Wi‑Fi</string>
     <string name="enable_freeform_support">Habilitar ventanas de forma libre</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s - %2$s hasta la carga completa</string>
     <string name="power_charging_duration_v2">%1$s - Carga completa a las %2$s</string>
     <string name="power_charging_future_paused">%1$s ‑ Cargar</string>
-    <string name="power_charging_limited">%1$s - Carga pausada para proteger la batería</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s - Carga pausada para proteger la batería</string>
     <string name="power_discharge_by">Debería durar aproximadamente hasta %1$s (%2$s)</string>
     <string name="power_discharge_by_enhanced">Debería durar aproximadamente hasta %1$s según el uso (%2$s)</string>
     <string name="power_discharge_by_only">Debería durar hasta las %1$s</string>

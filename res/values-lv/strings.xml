@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">Notiek uzlāde</string>
     <string name="battery_info_status_charging_fast">Notiek ātrā uzlāde</string>
     <string name="battery_info_status_charging_fast_v2">Ātrā uzlāde</string>
-    <string name="battery_info_status_charging_on_hold">Uzlāde apturēta</string>
     <string name="battery_info_status_charging_slow">Notiek lēnā uzlāde</string>
     <string name="battery_info_status_charging_v2">Notiek uzlāde</string>
     <string name="battery_info_status_charging_wireless">Bezvadu uzlāde</string>
     <string name="battery_info_status_discharging">Nenotiek uzlāde</string>
     <string name="battery_info_status_full">Uzlādēts</string>
     <string name="battery_info_status_full_charged">Pilnībā uzlādēts</string>
-    <string name="battery_info_status_not_charging">Savienota, taču netiek uzlādēta</string>
     <string name="battery_info_status_unknown">Nezināms</string>
     <string name="blob_expires_text">Termiņš beigsies: %s</string>
     <string name="blob_id_text">Koplietotu datu ID: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">Akumulatora enerģijas maksimālas taupīšanas režīms — palīdzība</string>
     <string name="education_screen_title">Apturēta lielākā daļa lietotņu</string>
     <string name="enable_adb">USB atkļūdošana</string>
-    <string name="enable_adb_summary">Atkļūdošanas režīms, kad ir pievienota kopne USB</string>
     <string name="enable_adb_wireless">Bezvadu atkļūdošana</string>
     <string name="enable_adb_wireless_summary">Atkļūdošanas režīms, kad Wi-Fi savienojums ir izslēgts</string>
     <string name="enable_freeform_support">Iespējot brīvās formas logus</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s — %2$s līdz pilnai uzlādei</string>
     <string name="power_charging_duration_v2">%1$s — tiks pilnībā uzlādēts līdz plkst. %2$s</string>
     <string name="power_charging_future_paused">%1$s — notiek uzlāde</string>
-    <string name="power_charging_limited">%1$s — uzlāde apturēta, lai aizsargātu akumulatoru</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s — uzlāde apturēta, lai aizsargātu akumulatoru</string>
     <string name="power_discharge_by">Darbosies aptuveni līdz %1$s (%2$s)</string>
     <string name="power_discharge_by_enhanced">Ņemot vērā lietojumu (%2$s), darbosies aptuveni līdz %1$s.</string>
     <string name="power_discharge_by_only">Darbosies aptuveni līdz %1$s</string>

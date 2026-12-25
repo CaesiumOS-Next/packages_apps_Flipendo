@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">ಚಾರ್ಜ್ ಆಗುತ್ತಿದೆ</string>
     <string name="battery_info_status_charging_fast">ವೇಗದ ಚಾರ್ಜಿಂಗ್</string>
     <string name="battery_info_status_charging_fast_v2">ಫಾಸ್ಟ್ ಚಾರ್ಜಿಂಗ್</string>
-    <string name="battery_info_status_charging_on_hold">ಚಾರ್ಜಿಂಗ್ ಅನ್ನು ಹೋಲ್ಡ್ ಮಾಡಲಾಗಿದೆ</string>
     <string name="battery_info_status_charging_slow">ನಿಧಾನ ಗತಿಯ ಚಾರ್ಜಿಂಗ್</string>
     <string name="battery_info_status_charging_v2">ಚಾರ್ಜ್ ಆಗುತ್ತಿದೆ</string>
     <string name="battery_info_status_charging_wireless">ವೈರ್‌ಲೆಸ್ ಚಾರ್ಜಿಂಗ್</string>
     <string name="battery_info_status_discharging">ಚಾರ್ಜ್‌ ಆಗುತ್ತಿಲ್ಲ</string>
     <string name="battery_info_status_full">ಚಾರ್ಜ್ ಆಗಿದೆ</string>
     <string name="battery_info_status_full_charged">ಪೂರ್ಣವಾಗಿ ಚಾರ್ಜ್ ಆಗಿದೆ</string>
-    <string name="battery_info_status_not_charging">ಕನೆಕ್ಟ್ ಮಾಡಲಾಗಿದೆ, ಆದರೆ ಚಾರ್ಜಿಂಗ್ ಆಗುತ್ತಿಲ್ಲ</string>
     <string name="battery_info_status_unknown">ಅಪರಿಚಿತ</string>
     <string name="blob_expires_text">%s ರಂದು ಅವಧಿ ಮುಕ್ತಾಯವಾಗಲಿದೆ</string>
     <string name="blob_id_text">ಹಂಚಿಕೊಳ್ಳಲಾದ ಡೇಟಾ ID: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">ತೀವ್ರ ಮಟ್ಟದ ಬ್ಯಾಟರಿ ಸೇವರ್ ಸಹಾಯ</string>
     <string name="education_screen_title">ಹೆಚ್ಚಿನ ಆ್ಯಪ್‌ಗಳನ್ನು ವಿರಾಮಗೊಳಿಸಲಾಗಿದೆ</string>
     <string name="enable_adb">USB ಡೀಬಗ್ ಮಾಡುವಿಕೆ</string>
-    <string name="enable_adb_summary">USB ಸಂಪರ್ಕಗೊಂಡಾಗ ಡೀಬಗ್ ಮೋಡ್</string>
     <string name="enable_adb_wireless">ವೈರ್‌ಲೆಸ್ ಡೀಬಗಿಂಗ್</string>
     <string name="enable_adb_wireless_summary">ವೈ-ಫೈ ಕನೆಕ್ಟ್ ಆದಾಗ ಡೀಬಗ್ ಮೋಡ್</string>
     <string name="enable_freeform_support">ಮುಕ್ತಸ್ವರೂಪದ ವಿಂಡೊಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s - %2$s ಸಮಯದಲ್ಲಿ ಪೂರ್ತಿ ಚಾರ್ಜ್ ಆಗುತ್ತದೆ</string>
     <string name="power_charging_duration_v2">%1$s - %2$s ವೇಳೆಗೆ ಸಂಪೂರ್ಣವಾಗಿ ಚಾರ್ಜ್ ಆಗುತ್ತದೆ</string>
     <string name="power_charging_future_paused">%1$s - ಚಾರ್ಜಿಂಗ್ ಆಗುತ್ತಿದೆ</string>
-    <string name="power_charging_limited">%1$s - ಬ್ಯಾಟರಿಯನ್ನು ರಕ್ಷಿಸಲು ಚಾರ್ಜಿಂಗ್ ಅನ್ನು ಹೋಲ್ಡ್‌ ಮಾಡಲಾಗಿದೆ</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s - ಬ್ಯಾಟರಿಯನ್ನು ರಕ್ಷಿಸಲು ಚಾರ್ಜಿಂಗ್ ಅನ್ನು ಹೋಲ್ಡ್‌ ಮಾಡಲಾಗಿದೆ</string>
     <string name="power_discharge_by">%1$s (%2$s) ಸಮಯದವರೆಗೆ ರನ್ ಆಗಲಿದೆ</string>
     <string name="power_discharge_by_enhanced">ನಿಮ್ಮ ಬಳಕೆ (%2$s) ಆಧರಿಸಿ %1$s ವರೆಗೆ ರನ್ ಆಗಲಿದೆ</string>
     <string name="power_discharge_by_only">%1$s ಸಮಯದವರೆಗೆ ರನ್ ಆಗಲಿದೆ</string>

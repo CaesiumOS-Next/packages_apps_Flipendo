@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">အားသွင်းနေသည်</string>
     <string name="battery_info_status_charging_fast">အမြန် အားသွင်းနေသည်</string>
     <string name="battery_info_status_charging_fast_v2">အမြန်အားသွင်းခြင်း</string>
-    <string name="battery_info_status_charging_on_hold">အားသွင်းခြင်းကို ခဏရပ်ထားသည်</string>
     <string name="battery_info_status_charging_slow">နှေးကွေးစွာ အားသွင်း</string>
     <string name="battery_info_status_charging_v2">အားသွင်းနေသည်</string>
     <string name="battery_info_status_charging_wireless">ကြိုးမဲ့ အားသွင်းနေသည်</string>
     <string name="battery_info_status_discharging">အားသွင်းမနေပါ</string>
     <string name="battery_info_status_full">အားသွင်းပြီးပါပြီ</string>
     <string name="battery_info_status_full_charged">အားအပြည့်သွင်းထားသည်</string>
-    <string name="battery_info_status_not_charging">ချိတ်ဆက်ထားသော်လည်း အားသွင်းမနေပါ</string>
     <string name="battery_info_status_unknown">မသိ</string>
     <string name="blob_expires_text">%s တွင် သက်တမ်းကုန်ပါမည်</string>
     <string name="blob_id_text">မျှဝေထားသော ဒေတာ ID- %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">\'လွန်ကဲ ဘက်ထရီ အားထိန်း\' အကူအညီ</string>
     <string name="education_screen_title">အက်ပ်အများစုကို ခဏရပ်သည်</string>
     <string name="enable_adb">USB အမှားရှာခြင်း</string>
-    <string name="enable_adb_summary">USB နှင့်ချိတ်ထားလျှင် အမှားရှာဖွေဖယ်ရှားမှုမုဒ်တွင် ရှိသည်</string>
     <string name="enable_adb_wireless">ကြိုးမဲ့ အမှားရှာပြင်ရန်</string>
     <string name="enable_adb_wireless_summary">Wi-Fi ချိတ်ဆက်ထားစဉ် အမှားရှာပြင်မုဒ်တွင် ရှိသည်</string>
     <string name="enable_freeform_support">ပုံစံမျိုးစုံ ဝင်းဒိုးများ ဖွင့်ရန်</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s - အားပြည့်ရန် %2$s လိုသည်</string>
     <string name="power_charging_duration_v2">%1$s - %2$s တွင် အားပြည့်မည်</string>
     <string name="power_charging_future_paused">%1$s - အားသွင်းနေသည်</string>
-    <string name="power_charging_limited">%1$s - ဘက်ထရီကာကွယ်ရန် အားသွင်းခြင်းကို ခဏရပ်ထားသည်</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s - ဘက်ထရီကာကွယ်ရန် အားသွင်းခြင်းကို ခဏရပ်ထားသည်</string>
     <string name="power_discharge_by">%1$s ခန့်အထိ သုံးနိုင်သည် (%2$s)</string>
     <string name="power_discharge_by_enhanced">သင်၏ အသုံးပြုမှုအပေါ် မူတည်၍ %1$s ခန့်အထိ သုံးနိုင်သည် (%2$s)</string>
     <string name="power_discharge_by_only">%1$s ခန့်အထိ သုံးနိုင်သည်</string>

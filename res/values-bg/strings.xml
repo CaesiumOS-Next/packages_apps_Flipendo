@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">Зареждане</string>
     <string name="battery_info_status_charging_fast">Зарежда се бързо</string>
     <string name="battery_info_status_charging_fast_v2">Зарежда се бързо</string>
-    <string name="battery_info_status_charging_on_hold">Зареждането е поставено на пауза</string>
     <string name="battery_info_status_charging_slow">Зарежда се бавно</string>
     <string name="battery_info_status_charging_v2">Зарежда се</string>
     <string name="battery_info_status_charging_wireless">Зарежда се безжично</string>
     <string name="battery_info_status_discharging">Не се зарежда</string>
     <string name="battery_info_status_full">Заредена</string>
     <string name="battery_info_status_full_charged">Напълно заредено</string>
-    <string name="battery_info_status_not_charging">Свързано, но не се зарежда</string>
     <string name="battery_info_status_unknown">Неизвестно</string>
     <string name="blob_expires_text">Изтича на %s</string>
     <string name="blob_id_text">Идентификатор на споделените данни: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">Помощ за екстремния режим за запазване на батерията</string>
     <string name="education_screen_title">Повечето приложения са на пауза</string>
     <string name="enable_adb">През USB</string>
-    <string name="enable_adb_summary">Режим за отстраняване на грешки, когато е свързано USB</string>
     <string name="enable_adb_wireless">Безжично отстраняване на грешки</string>
     <string name="enable_adb_wireless_summary">Режим за отстраняване на грешки при връзка с Wi-Fi</string>
     <string name="enable_freeform_support">Активиране на прозорците в свободна форма</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s – Оставащо време до пълно зареждане: %2$s</string>
     <string name="power_charging_duration_v2">%1$s – ще се зареди напълно до %2$s</string>
     <string name="power_charging_future_paused">%1$s – зарежда се</string>
-    <string name="power_charging_limited">%1$s – Зареждането е поставено на пауза с цел запазване на батерията</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s – Зареждането е поставено на пауза с цел запазване на батерията</string>
     <string name="power_discharge_by">Следва да издържи приблизително до %1$s (%2$s)</string>
     <string name="power_discharge_by_enhanced">Следва да издържи приблизително до %1$s въз основа на използването (%2$s)</string>
     <string name="power_discharge_by_only">Следва да издържи до около %1$s</string>

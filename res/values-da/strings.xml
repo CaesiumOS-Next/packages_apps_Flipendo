@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">Oplader</string>
     <string name="battery_info_status_charging_fast">Oplader hurtigt</string>
     <string name="battery_info_status_charging_fast_v2">Lynopladning</string>
-    <string name="battery_info_status_charging_on_hold">Opladningen er blevet sat på pause</string>
     <string name="battery_info_status_charging_slow">Oplader langsomt</string>
     <string name="battery_info_status_charging_v2">Opladning</string>
     <string name="battery_info_status_charging_wireless">Trådløs opladning</string>
     <string name="battery_info_status_discharging">Oplader ikke</string>
     <string name="battery_info_status_full">Opladet</string>
     <string name="battery_info_status_full_charged">Fuldt opladet</string>
-    <string name="battery_info_status_not_charging">Forbundet, men oplader ikke</string>
     <string name="battery_info_status_unknown">Ukendt</string>
     <string name="blob_expires_text">Udløber %s</string>
     <string name="blob_id_text">Id for delte data: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">Hjælp til Ekstrem batterisparefunktion</string>
     <string name="education_screen_title">De fleste apps er sat på pause</string>
     <string name="enable_adb">USB-fejlretning</string>
-    <string name="enable_adb_summary">Fejlretningstilstand, når USB er tilsluttet</string>
     <string name="enable_adb_wireless">Trådløs fejlretning</string>
     <string name="enable_adb_wireless_summary">Fejlfindingstilstand, når der er Wi-Fi-forbindelse</string>
     <string name="enable_freeform_support">Aktivér vinduer i frit format</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s – fuldt opladet om %2$s</string>
     <string name="power_charging_duration_v2">%1$s – Fuldt opladet senest kl. %2$s</string>
     <string name="power_charging_future_paused">%1$s – oplades</string>
-    <string name="power_charging_limited">%1$s – Opladningen er sat på pause for at beskytte batteriet</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s – Opladningen er sat på pause for at beskytte batteriet</string>
     <string name="power_discharge_by">Bør holde indtil ca. %1$s (%2$s)</string>
     <string name="power_discharge_by_enhanced">Bør holde indtil ca. %1$s baseret på dit forbrug (%2$s)</string>
     <string name="power_discharge_by_only">Bør holde indtil ca. %1$s</string>

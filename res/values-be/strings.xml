@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">Ідзе зарадка</string>
     <string name="battery_info_status_charging_fast">Хуткая зарадка</string>
     <string name="battery_info_status_charging_fast_v2">Ідзе хуткая зарадка</string>
-    <string name="battery_info_status_charging_on_hold">Зарадка прыпынена</string>
     <string name="battery_info_status_charging_slow">Павольная зарадка</string>
     <string name="battery_info_status_charging_v2">Ідзе зарадка</string>
     <string name="battery_info_status_charging_wireless">Бесправадная зарадка</string>
     <string name="battery_info_status_discharging">Не зараджаецца</string>
     <string name="battery_info_status_full">Зараджаны</string>
     <string name="battery_info_status_full_charged">Акумулятар поўнасцю зараджаны</string>
-    <string name="battery_info_status_not_charging">Прылада падключана, але не зараджаецца</string>
     <string name="battery_info_status_unknown">Невядома</string>
     <string name="blob_expires_text">Тэрмін дзеяння заканчваецца %s</string>
     <string name="blob_id_text">Ідэнтыфікатар абагуленых даных: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">Даведка пра рэжым экстрэмальнага энергазберажэння</string>
     <string name="education_screen_title">Большасць праграм прыпынена</string>
     <string name="enable_adb">Адладка па USB</string>
-    <string name="enable_adb_summary">Рэжым адладкі, калі USB падключаны</string>
     <string name="enable_adb_wireless">Адладка па Wi-Fi</string>
     <string name="enable_adb_wireless_summary">Рэжым адладкі з падключанай сеткай Wi‑Fi</string>
     <string name="enable_freeform_support">Уключыць адвольную форму вокнаў</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s – да поўнай зарадкі засталося: %2$s</string>
     <string name="power_charging_duration_v2">%1$s – Прылада зарадзіцца поўнасцю да %2$s</string>
     <string name="power_charging_future_paused">%1$s – зараджаецца</string>
-    <string name="power_charging_limited">%1$s – зарадка прыпынена, каб абараніць акумулятар</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s – зарадка прыпынена, каб абараніць акумулятар</string>
     <string name="power_discharge_by">Зараду (%2$s) хопіць прыблізна да %1$s</string>
     <string name="power_discharge_by_enhanced">Зараду (%2$s) хопіць прыблізна да %1$s пры цяперашнім узроўні выкарыстання</string>
     <string name="power_discharge_by_only">Зараду хопіць прыблізна да %1$s</string>

@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">Mengisi daya</string>
     <string name="battery_info_status_charging_fast">Mengisi daya cepat</string>
     <string name="battery_info_status_charging_fast_v2">Pengisian daya cepat</string>
-    <string name="battery_info_status_charging_on_hold">Pengisian daya dihentikan sementara</string>
     <string name="battery_info_status_charging_slow">Mengisi daya lambat</string>
     <string name="battery_info_status_charging_v2">Mengisi daya</string>
     <string name="battery_info_status_charging_wireless">Mengisi daya nirkabel</string>
     <string name="battery_info_status_discharging">Tidak mengisi daya</string>
     <string name="battery_info_status_full">Terisi</string>
     <string name="battery_info_status_full_charged">Baterai Terisi Penuh</string>
-    <string name="battery_info_status_not_charging">Terhubung, tetapi tidak mengisi daya</string>
     <string name="battery_info_status_unknown">Tidak diketahui</string>
     <string name="blob_expires_text">Berlaku sampai %s</string>
     <string name="blob_id_text">ID data bersama: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">Bantuan Penghemat Baterai Super</string>
     <string name="education_screen_title">Sebagian besar aplikasi dijeda</string>
     <string name="enable_adb">Mode debug USB</string>
-    <string name="enable_adb_summary">Mode debug ketika USB terhubung</string>
     <string name="enable_adb_wireless">Proses debug nirkabel</string>
     <string name="enable_adb_wireless_summary">Mode debug saat Wi-Fi terhubung</string>
     <string name="enable_freeform_support">Aktifkan jendela berbentuk bebas</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s - %2$s lagi sampai penuh</string>
     <string name="power_charging_duration_v2">%1$s - Terisi penuh pada %2$s</string>
     <string name="power_charging_future_paused">%1$s - Mengisi daya</string>
-    <string name="power_charging_limited">%1$s - Pengisian daya dihentikan sementara untuk melindungi baterai</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s - Pengisian daya dihentikan sementara untuk melindungi baterai</string>
     <string name="power_discharge_by">Akan bertahan kira-kira sampai pukul %1$s (%2$s)</string>
     <string name="power_discharge_by_enhanced">Akan bertahan kira-kira sampai %1$s berdasarkan penggunaan Anda (%2$s)</string>
     <string name="power_discharge_by_only">Akan bertahan kira-kira sampai pukul %1$s</string>

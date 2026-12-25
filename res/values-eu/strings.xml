@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">Kargatzen</string>
     <string name="battery_info_status_charging_fast">Bizkor kargatzen</string>
     <string name="battery_info_status_charging_fast_v2">Kargatze bizkorra</string>
-    <string name="battery_info_status_charging_on_hold">Kargatze-prozesua zain dago</string>
     <string name="battery_info_status_charging_slow">Mantso kargatzen</string>
     <string name="battery_info_status_charging_v2">Kargatzen ari da</string>
     <string name="battery_info_status_charging_wireless">Hari gabe kargatzen</string>
     <string name="battery_info_status_discharging">Ez da kargatzen ari</string>
     <string name="battery_info_status_full">Kargatuta</string>
     <string name="battery_info_status_full_charged">Erabat kargatuta</string>
-    <string name="battery_info_status_not_charging">Konektatuta dago, baina ez da kargatzen ari</string>
     <string name="battery_info_status_unknown">Ezezaguna</string>
     <string name="blob_expires_text">Iraungitze-data: %s</string>
     <string name="blob_id_text">Partekatutako datuenidentifikatzailea: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">Muturreko bateria-aurreztaileari buruzko laguntza</string>
     <string name="education_screen_title">Aplikazio gehienak pausatzen dira</string>
     <string name="enable_adb">USB bidezko arazketa</string>
-    <string name="enable_adb_summary">Gaitu arazketa modua USBa konektatzean</string>
     <string name="enable_adb_wireless">Hari gabeko arazketa</string>
     <string name="enable_adb_wireless_summary">Arazketa modua wifi-konexioa aktibatuta dagoenean</string>
     <string name="enable_freeform_support">Gaitu estilo libreko leihoak</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s - %2$s guztiz kargatu arte</string>
     <string name="power_charging_duration_v2">%1$s - Ordu honetan egongo da guztiz kargatuta: %2$s</string>
     <string name="power_charging_future_paused">%1$s ‑ Kargatzen</string>
-    <string name="power_charging_limited">%1$s: kargatze-prozesua zain dago bateria babesteko</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s: kargatze-prozesua zain dago bateria babesteko</string>
     <string name="power_discharge_by">Ordu honetara arte iraungo du, gutxi gorabehera: %1$s (%2$s)</string>
     <string name="power_discharge_by_enhanced">Erabileraren arabera, ordu honetara arte iraungo du, gutxi gorabehera: %1$s (%2$s)</string>
     <string name="power_discharge_by_only">Ordu honetara arte iraungo du, gutxi gorabehera: %1$s</string>

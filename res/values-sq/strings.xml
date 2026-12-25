@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">Po karikohet</string>
     <string name="battery_info_status_charging_fast">Karikim i shpejtë</string>
     <string name="battery_info_status_charging_fast_v2">Karikim i shpejtë</string>
-    <string name="battery_info_status_charging_on_hold">Karikimi në pritje</string>
     <string name="battery_info_status_charging_slow">Po karikohet ngadalë</string>
     <string name="battery_info_status_charging_v2">Po karikohet</string>
     <string name="battery_info_status_charging_wireless">Po karikohet wireless</string>
     <string name="battery_info_status_discharging">Nuk po karikohet</string>
     <string name="battery_info_status_full">Karikuar</string>
     <string name="battery_info_status_full_charged">Karikuar plotësisht</string>
-    <string name="battery_info_status_not_charging">Është lidhur, por nuk po karikohet</string>
     <string name="battery_info_status_unknown">I panjohur</string>
     <string name="blob_expires_text">Skadon më %s</string>
     <string name="blob_id_text">ID-ja e të dhënave të ndara: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">Ndihma e \&quot;Kursyesit ekstrem të baterisë\&quot;</string>
     <string name="education_screen_title">Shumica e aplikacioneve janë vendosur në pauzë</string>
     <string name="enable_adb">Korrigjimi përmes USB-së</string>
-    <string name="enable_adb_summary">Korrigjo gabimet e modalitetit kur UBS-ja është e lidhur</string>
     <string name="enable_adb_wireless">Korrigjimi përmes Wi-Fi</string>
     <string name="enable_adb_wireless_summary">Modaliteti i korrigjimit kur Wi‑Fi është i lidhur</string>
     <string name="enable_freeform_support">Aktivizo dritaret me formë të lirë</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s - %2$s derisa të mbushet</string>
     <string name="power_charging_duration_v2">%1$s - Karikohet plotësisht deri në %2$s</string>
     <string name="power_charging_future_paused">%1$s - Po karikohet</string>
-    <string name="power_charging_limited">%1$s - Karikimi është vendosur në pritje për të mbrojtur baterinë</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s - Karikimi është vendosur në pritje për të mbrojtur baterinë</string>
     <string name="power_discharge_by">Duhet të zgjasë deri në rreth %1$s (%2$s)</string>
     <string name="power_discharge_by_enhanced">Duhet të zgjasë deri në rreth %1$s bazuar në përdorimin tënd (%2$s)</string>
     <string name="power_discharge_by_only">Duhet të zgjasë deri në rreth %1$s</string>

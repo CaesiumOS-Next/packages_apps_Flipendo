@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">טעינה</string>
     <string name="battery_info_status_charging_fast">הסוללה נטענת מהר</string>
     <string name="battery_info_status_charging_fast_v2">טעינה מהירה</string>
-    <string name="battery_info_status_charging_on_hold">הטעינה הושהתה</string>
     <string name="battery_info_status_charging_slow">הסוללה נטענת לאט</string>
     <string name="battery_info_status_charging_v2">טעינה</string>
     <string name="battery_info_status_charging_wireless">בטעינה אלחוטית</string>
     <string name="battery_info_status_discharging">לא בטעינה</string>
     <string name="battery_info_status_full">הסוללה טעונה</string>
     <string name="battery_info_status_full_charged">טעונה במלואה</string>
-    <string name="battery_info_status_not_charging">המכשיר מחובר אבל לא נטען</string>
     <string name="battery_info_status_unknown">לא ידוע</string>
     <string name="blob_expires_text">התוקף יפוג ב-%s</string>
     <string name="blob_id_text">מזהה נתונים משותפים: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">עזרה בנושא חיסכון משמעותי בסוללה</string>
     <string name="education_screen_title">רוב האפליקציות מושהות</string>
     <string name="enable_adb">‏ניפוי באגים ב-USB</string>
-    <string name="enable_adb_summary">‏מצב ניפוי באגים כאשר USB מחובר</string>
     <string name="enable_adb_wireless">ניפוי באגים אלחוטי</string>
     <string name="enable_adb_wireless_summary">‏מצב ניפוי באגים כשיש חיבור Wi-Fi</string>
     <string name="enable_freeform_support">הפעלת מצב חופשי (חלונות צפים)</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s – הזמן הנותר לטעינה מלאה: %2$s</string>
     <string name="power_charging_duration_v2">‫%1$s – טעינה מלאה עד %2$s</string>
     <string name="power_charging_future_paused">‫%1$s – בטעינה</string>
-    <string name="power_charging_limited">‫%1$s – הטעינה הושהתה כדי להגן על הסוללה</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s – הטעינה הושהתה כדי להגן על הסוללה</string>
     <string name="power_discharge_by">אמורה להחזיק מעמד בערך עד %1$s (%2$s)</string>
     <string name="power_discharge_by_enhanced">אמורה להחזיק מעמד בערך עד %1$s על סמך השימוש במכשיר (%2$s)</string>
     <string name="power_discharge_by_only">אמורה להחזיק מעמד בערך עד %1$s</string>

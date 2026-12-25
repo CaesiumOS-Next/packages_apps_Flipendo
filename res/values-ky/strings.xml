@@ -25,14 +25,12 @@
     <string name="battery_info_status_charging_dock">Кубатталууда</string>
     <string name="battery_info_status_charging_fast">Ыкчам кубатталууда</string>
     <string name="battery_info_status_charging_fast_v2">Ыкчам кубаттоо</string>
-    <string name="battery_info_status_charging_on_hold">Кубаттоо күтүү режиминде</string>
     <string name="battery_info_status_charging_slow">Жай кубатталууда</string>
     <string name="battery_info_status_charging_v2">Кубатталууда</string>
     <string name="battery_info_status_charging_wireless">Зымсыз кубатталууда</string>
     <string name="battery_info_status_discharging">Кубат алган жок</string>
     <string name="battery_info_status_full">Кубатталды</string>
     <string name="battery_info_status_full_charged">Толук кубатталды</string>
-    <string name="battery_info_status_not_charging">Туташкан, бирок кубатталбай жатат</string>
     <string name="battery_info_status_unknown">Белгисиз</string>
     <string name="blob_expires_text">Мөөнөтү %s бүтөт</string>
     <string name="blob_id_text">Бөлүшүлгөн маалыматты идентификатору: %d</string>
@@ -276,7 +274,6 @@
     <string name="education_screen_label">Батареяны кескин үнөмдөө режими боюнча жардам</string>
     <string name="education_screen_title">Көбүнчө колдонмолор тындырылат</string>
     <string name="enable_adb">USB аркылуу мүчүлүштүктөрдү аныктоо</string>
-    <string name="enable_adb_summary">USB компьютерге сайылганда мүчүлүштүктөрдү оңдоо режими иштейт</string>
     <string name="enable_adb_wireless">Мүчүлүштүктөрдү Wi-Fi аркылуу аныктоо</string>
     <string name="enable_adb_wireless_summary">Wi‑Fi\'га туташканда, мүчүлүштүктөрдү аныктоо режими иштейт</string>
     <string name="enable_freeform_support">Эркин формадагы терезелерди түзүүнү иштетүү</string>
@@ -518,8 +515,6 @@
     <string name="power_charging_duration">%1$s – %2$s кийин толук кубатталат</string>
     <string name="power_charging_duration_v2">%1$s - %2$s чейин толук кубатталат</string>
     <string name="power_charging_future_paused">%1$s - Кубатталууда</string>
-    <string name="power_charging_limited">%1$s - Батареяны коргоо үчүн кубаттоо тындырылды</string>
-    <string name="power_charging_on_hold_settings_home_page">%1$s - Батареяны коргоо үчүн кубаттоо тындырылды</string>
     <string name="power_discharge_by">Болжол менен саат %1$s өчөт, (%2$s)</string>
     <string name="power_discharge_by_enhanced">Колдонгонуңузга караганда болжол менен %1$s (%2$s) кийин өчөт</string>
     <string name="power_discharge_by_only">Болжол менен саат %1$s өчөт</string>
